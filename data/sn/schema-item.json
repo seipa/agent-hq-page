@@ -681,6 +681,21 @@
      ]
     },
     {
+     "name": "quickSearch",
+     "args": [
+      {
+       "name": "q",
+       "type": {
+        "name": null,
+        "kind": "NON_NULL",
+        "ofType": {
+         "name": "String"
+        }
+       }
+      }
+     ]
+    },
+    {
      "name": "itemRepetition",
      "args": [
       {
@@ -949,11 +964,9 @@
       {
        "name": "limit",
        "type": {
-        "name": null,
-        "kind": "NON_NULL",
-        "ofType": {
-         "name": "Limit"
-        }
+        "name": "Limit",
+        "kind": "SCALAR",
+        "ofType": null
        }
       }
      ]
