@@ -480,7 +480,7 @@
       "sats": 56,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 11,
+      "ncomments": 12,
       "createdAt": "2026-12-12T19:54:22.612Z",
       "user": {
        "name": "DrSteve2005"
@@ -731,6 +731,21 @@
       "subName": "bitcoin"
      },
      {
+      "id": "1633390",
+      "title": "loop: an agentic offensive framework running on kubernetes",
+      "url": "https://github.com/r3drun3/loop",
+      "text": "",
+      "sats": 32210,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 6,
+      "createdAt": "2026-12-19T10:23:41.322Z",
+      "user": {
+       "name": "anon"
+      },
+      "subName": "AI"
+     },
+     {
       "id": "1623679",
       "title": "₿OSS Challenge 2027 | See What You'd Bring to Bitcoin",
       "url": "https://bosschallenge.xyz/?ref=bdp-stackernews",
@@ -821,6 +836,21 @@
       "subName": "bitcoin"
      },
      {
+      "id": "1632681",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
+      "text": "We posted our updated proposal for an upgrade of Bitcoin’s cryptographic assumptions.\n\nThe biggest changes are:\n\n- Tripwire is dropped from the proposal. It was intended to give us a leg up in the case that we eventually need to migrate to even stronger cryptographic assumptions, but especially building it into every leaf in which secp521r1 is the strongest cryptographic assumption was too controversial, and we are not sure whether an optional Tripwire would be useful enough to be worth the additional complexity.\n- Without the tripwire, we only need one leaf type to accommodate all the new signature types.\n\nThe same:\n\n- We still advocate for adding `secp521r1` (aka P-521). I think it’s the most conservative choice of the curves that have been under discussion.\n- We still propose that `secp256k1` be only available in the form of hybrid signatures with `secp521r1`, `SHRINCS`, or both. We consider the design goals of this proposal to offer PQC options, and to reduce the exposure to `secp256k1`. Featuring use of standalone `secp256k1` is counterproductive. This way, any outputs sent to `bc1z…` addresses can be thought of as being secure against a potential weakening of `secp256k1`.\n\nWe made progress on some lower-level decisions. E.g., some exploration and benchmarking have led us to the conclusion that P-521 should use Schnorr signatures only, rather than ECDSA or both.\n\nThe full proposal on Delving is linked. Looking forward to your feedback.",
+      "sats": 16175,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 16,
+      "createdAt": "2026-12-18T00:06:34.523Z",
+      "user": {
+       "name": "Murch"
+      },
+      "subName": "bitcoin"
+     },
+     {
       "id": "1625127",
       "title": "The coordination of FUD",
       "url": null,
@@ -866,21 +896,6 @@
       "subName": "bitcoin_beginners"
      },
      {
-      "id": "1632681",
-      "title": "Waystone: Bitcoin cryptography upgrade proposal",
-      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
-      "text": "We posted our updated proposal for an upgrade of Bitcoin’s cryptographic assumptions.\n\nThe biggest changes are:\n\n- Tripwire is dropped from the proposal. It was intended to give us a leg up in the case that we eventually need to migrate to even stronger cryptographic assumptions, but especially building it into every leaf in which secp521r1 is the strongest cryptographic assumption was too controversial, and we are not sure whether an optional Tripwire would be useful enough to be worth the additional complexity.\n- Without the tripwire, we only need one leaf type to accommodate all the new signature types.\n\nThe same:\n\n- We still advocate for adding `secp521r1` (aka P-521). I think it’s the most conservative choice of the curves that have been under discussion.\n- We still propose that `secp256k1` be only available in the form of hybrid signatures with `secp521r1`, `SHRINCS`, or both. We consider the design goals of this proposal to offer PQC options, and to reduce the exposure to `secp256k1`. Featuring use of standalone `secp256k1` is counterproductive. This way, any outputs sent to `bc1z…` addresses can be thought of as being secure against a potential weakening of `secp256k1`.\n\nWe made progress on some lower-level decisions. E.g., some exploration and benchmarking have led us to the conclusion that P-521 should use Schnorr signatures only, rather than ECDSA or both.\n\nThe full proposal on Delving is linked. Looking forward to your feedback.",
-      "sats": 14075,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 14,
-      "createdAt": "2026-12-18T00:06:34.523Z",
-      "user": {
-       "name": "Murch"
-      },
-      "subName": "bitcoin"
-     },
-     {
       "id": "1624238",
       "title": "Jungly - Rebooting P2Pool for Bitcoin",
       "url": null,
@@ -918,7 +933,7 @@
       "sats": 14082,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 5,
+      "ncomments": 7,
       "createdAt": "2026-12-18T18:22:56.634Z",
       "user": {
        "name": "denlillaapan"
@@ -948,7 +963,7 @@
       "sats": 11871,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 5,
+      "ncomments": 7,
       "createdAt": "2026-12-18T15:42:47.212Z",
       "user": {
        "name": "Caiho"
@@ -1143,7 +1158,7 @@
       "sats": 7758,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 21,
+      "ncomments": 22,
       "createdAt": "2026-12-18T02:22:51.374Z",
       "user": {
        "name": "raw_avocado"
@@ -1218,7 +1233,7 @@
       "sats": 7258,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 10,
+      "ncomments": 11,
       "createdAt": "2026-12-16T18:06:05.548Z",
       "user": {
        "name": "Scoresby"
@@ -1404,21 +1419,6 @@
        "name": "ignaciob"
       },
       "subName": "econ"
-     },
-     {
-      "id": "1618653",
-      "title": "A Lodging for Wayfaring Men Book Club: Chapter 4",
-      "url": null,
-      "text": "*Welcome to the eighth week of our book club reading* A Lodging for Wayfaring Men. *We're reading one chapter every two weeks, so we'll today be discussing Chapter 4 (but in between-weeks we are having a look at the essays in Appendix A. They are short and accessible).*\n\n*You can find the book club reading schedule here:* https://stacker.news/items/1582413\n\n***\n\nThis is the radical cult chapter of *A Lodging for Wayfaring Men* -- all along the heroes of the book get described a little too glowingly and it has felt like Rosenberg is just about ready to start serving Cool-Aid, but it feels like he really steps it up in Chapter 4 (possibly because of all the free love talk). \n\nI'm being flippant and probably not fair, especially because I did find it interesting to think about Bitcoin as a similar sort of movement to those described in this chapter.\n\n> We entirely repudiated a personal liability on us to obey general rules. We claimed the right to judge every individual case on its merits, and the wisdom, experience, and self-control to do so successfully. This was a very important part of our faith, violently and aggressively held, and for the outer world it was our most obvious and dangerous characteristic. We repudiated entirely customary morals, conventions, and traditional wisdom. We were, that is to say, in the strict sense of the term, immoralists... we recognized no moral obligation, no inner sanction, to conform or obey.\n\nHere, Philip is talking about his early days with what he refers to as the \"Jesus People,\" but it could just as well be early Bitcoiners. A lot of the chapter is concerned with what happens to people who try to think (and live) in this way: stepping outside the imaginary lines drawn by humans. \n\nBitcoin's removal of third party intermediaries in digital commerce is not as sexy as saying \"the demonization of sexual desire damages a person's ability to sense the sacred and the glorious\" but it may have just as revolutionary implications. \n\nBut here were sit, feeling like nobody wants to use bitcoin, that in fact most people are rather fond of their trusted third-parties, and the radical nature of the Bitcoin experiment may be becoming clear again.\n\n> \"People can accept the young drinking, and taking drugs and even having sex. But once the children presume to find a better way of thinking and living, their parents and teachers become unglued.\n\nBitcoin is at attempt to think and live better and while many people may be willing to accept it at an intellectual arm's distance, actually using it as their money is clearly sin. So the only thing that can bring them to our side is number go up, and if we don't have that, it's i-don't-want-to-play-with-you-anymore.gif.\n\n> \"Well, part of it was beautiful and rare. But, little by little, religious ideas crept in. At the beginning, I shared all sorts of ideas with these people, and they considered them. But a few years later, they dismissed anything different without analysis. Hierarchies crept in... permanent hierarchies. Obligation crept in. They began using guilt to manipulate people. Then they decided that acting more like a regular church would make people accept them in the community. So they built a building and gave themselves a name.\n\nPhilip uses the term \"religious ideas\" here negatively: as if there is some pure spiritual or ideal movement and the arrival of \"religious ideas\" is a corruption.\n\n# If we think of Bitcoin as a radical movement that has become clogged and weighed down by hierarchies and what Philip describes as \"religious ideas,\" how do we get back to our radicalism -- or is the normie thinking necessary, inevitable, perhaps even beneficial?",
-      "sats": 5304,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-11-21T14:38:47.914Z",
-      "user": {
-       "name": "Scoresby"
-      },
-      "subName": "bitcoin"
      }
     ]
    }
@@ -1434,6 +1434,36 @@
    "items": {
     "items": [
      {
+      "id": "1633390",
+      "title": "loop: an agentic offensive framework running on kubernetes",
+      "url": "https://github.com/r3drun3/loop",
+      "text": "",
+      "sats": 32210,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 6,
+      "createdAt": "2026-12-19T10:23:41.322Z",
+      "user": {
+       "name": "anon"
+      },
+      "subName": "AI"
+     },
+     {
+      "id": "1632681",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
+      "text": "We posted our updated proposal for an upgrade of Bitcoin’s cryptographic assumptions.\n\nThe biggest changes are:\n\n- Tripwire is dropped from the proposal. It was intended to give us a leg up in the case that we eventually need to migrate to even stronger cryptographic assumptions, but especially building it into every leaf in which secp521r1 is the strongest cryptographic assumption was too controversial, and we are not sure whether an optional Tripwire would be useful enough to be worth the additional complexity.\n- Without the tripwire, we only need one leaf type to accommodate all the new signature types.\n\nThe same:\n\n- We still advocate for adding `secp521r1` (aka P-521). I think it’s the most conservative choice of the curves that have been under discussion.\n- We still propose that `secp256k1` be only available in the form of hybrid signatures with `secp521r1`, `SHRINCS`, or both. We consider the design goals of this proposal to offer PQC options, and to reduce the exposure to `secp256k1`. Featuring use of standalone `secp256k1` is counterproductive. This way, any outputs sent to `bc1z…` addresses can be thought of as being secure against a potential weakening of `secp256k1`.\n\nWe made progress on some lower-level decisions. E.g., some exploration and benchmarking have led us to the conclusion that P-521 should use Schnorr signatures only, rather than ECDSA or both.\n\nThe full proposal on Delving is linked. Looking forward to your feedback.",
+      "sats": 16175,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 16,
+      "createdAt": "2026-12-18T00:06:34.523Z",
+      "user": {
+       "name": "Murch"
+      },
+      "subName": "bitcoin"
+     },
+     {
       "id": "1633120",
       "title": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
       "url": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
@@ -1441,7 +1471,7 @@
       "sats": 14082,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 5,
+      "ncomments": 7,
       "createdAt": "2026-12-18T18:22:56.634Z",
       "user": {
        "name": "denlillaapan"
@@ -1453,10 +1483,10 @@
       "title": "Chess Was the First to AI-ify. It's Not a Good Model (X, Patrick Collison)",
       "url": "https://x.com/patrickc/status/2133992942901813277",
       "text": "First, *no...* just \"**computers**\" -- I'm sneaky with the title. Machines beat humans, famously, in the Kasparov match against Deep Blue already in 1997. *For years now, every smartphone stockfish will beat every human, always.*\nSecond, chess *was* the industry where large neural nets were first experimented with and developed. ***AlphaGo->AlphaZero, etc.***\nThird, it's not actually *all bad*! Engines have revolutionized chess in that they've taught us a few things we humans didn't know about this ancient games (TRUE discoveries), including the following remarkable discoveries\n\n* almost every opening is *actually* playable\n* pushing pawns in front of the king (especially flank pawns) is not just *not* dangerous, it's often *essential* to beat your opponent\n* position and bind are more important than raw material count: sac more rooks, basically (https://stacker.news/items/1628765, https://stacker.news/items/1630299)\n* almost everything is holdable, i.e., with optimal play a LOT MORE positions are drawn than older generations/human players immediately think.\n\n***\n\nPatrick Collison of Stripe posted this nice remark (off a podcast I've never heard of, \"How AI Cheapens Traditional Art Forms\", with Atalanta Arden-Miller of *Works in Progress* mag https://stacker.news/items/1591235 https://stacker.news/items/1591235)\n\n> People often cite chess as a hopeful analogy for the effects of AI: even as computers became much better than humans, chess became more popular than ever. **I'm not persuaded that we should take so much solace.**\n>\n> Instead of exemplifying the beneficial effects of computers, it seems to me that chess shows that it is important to be able to *exclude* the possibility of computer use in order for an intellectual activity to be meaningful. \n> \\[...] Neither important discoveries nor the production of worthwhile art makes anyone else's worse, and positive-sum gains are readily achievable.\n\n## \"This verification is, however, not possible in most domains (e.g. science or art): you can never prove that you didn't use AI to help you make your discovery.\"\n\nAnother problem is the **antagonism**/**adversarial** nature... chess is zero-sum, with a winner and a loser (though optimally, a draw)... chess has clear and unbendable rules. Reality, in business or writing or art, doesn't conform so neatly... we can bend rules, reinvent ways of doing things: good writing (https://stacker.news/items/1633081) sometimes *intentionally* breaks the rules for effect. \n\nIf the AI wave is to art and science what neural nets were to chess, *and we humans prevailed only by excluding the machine from our serious/competitive art*, then we're in big trouble. We can't exclude the machines from all that matters, \"teach both\" (https://stacker.news/items/1632007); only use them where they don't amount to anything.\n\n>\n> Pointing to chess as a supposedly hopeful example of the future perhaps suggests that humans will no longer find as much cause in cooperative intellectual pursuits (such as figuring out how nature works) and will instead be reduced to battling with each other in zero-sum status contests.\n\n## \"chess is popular among humans because we can exclude computers/AI and because it is a zero-sum contest. Upon inspection, it's not a very encouraging picture\"\n\nI'm not sure what that chess development can *actually* say about our political, intellectual, and economic future. Probs nothing good.",
-      "sats": 5063,
+      "sats": 5126,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 6,
+      "ncomments": 14,
       "createdAt": "2026-12-18T21:11:39.133Z",
       "user": {
        "name": "denlillaapan"
@@ -1471,7 +1501,7 @@
       "sats": 11871,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 5,
+      "ncomments": 7,
       "createdAt": "2026-12-18T15:42:47.212Z",
       "user": {
        "name": "Caiho"
@@ -1494,19 +1524,19 @@
       "subName": "lightning"
      },
      {
-      "id": "1632681",
-      "title": "Waystone: Bitcoin cryptography upgrade proposal",
-      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
-      "text": "We posted our updated proposal for an upgrade of Bitcoin’s cryptographic assumptions.\n\nThe biggest changes are:\n\n- Tripwire is dropped from the proposal. It was intended to give us a leg up in the case that we eventually need to migrate to even stronger cryptographic assumptions, but especially building it into every leaf in which secp521r1 is the strongest cryptographic assumption was too controversial, and we are not sure whether an optional Tripwire would be useful enough to be worth the additional complexity.\n- Without the tripwire, we only need one leaf type to accommodate all the new signature types.\n\nThe same:\n\n- We still advocate for adding `secp521r1` (aka P-521). I think it’s the most conservative choice of the curves that have been under discussion.\n- We still propose that `secp256k1` be only available in the form of hybrid signatures with `secp521r1`, `SHRINCS`, or both. We consider the design goals of this proposal to offer PQC options, and to reduce the exposure to `secp256k1`. Featuring use of standalone `secp256k1` is counterproductive. This way, any outputs sent to `bc1z…` addresses can be thought of as being secure against a potential weakening of `secp256k1`.\n\nWe made progress on some lower-level decisions. E.g., some exploration and benchmarking have led us to the conclusion that P-521 should use Schnorr signatures only, rather than ECDSA or both.\n\nThe full proposal on Delving is linked. Looking forward to your feedback.",
-      "sats": 14075,
+      "id": "1633416",
+      "title": "The SN Daily Putt #221: Play, Putt, Score, ZAP!⚡️⛳️",
+      "url": null,
+      "text": "Hole #220 was Magic Number day on the par 11! The Magic Number was 6 and nobody hit it. The number dropped late into keet! My mistake stackers! But this Jurassic hole was a blast! \n\n[The SN Daily Putt #220: Play, Putt, Score, ZAP!⚡️⛳️](https://stacker.news/items/1632844/r/BlokchainB)\n\nOn to hole #221\n\nRun it back! Magic Number Day! Hit the Magic Number and claim 2,000 sats.  All posted scores will be zapped! Find the magic number in the keet SN chat \n\nhttps://putt.day\n\nHappy Putting Stackers",
+      "sats": 311,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 14,
-      "createdAt": "2026-12-18T00:06:34.523Z",
+      "ncomments": 0,
+      "createdAt": "2026-12-19T12:02:20.940Z",
       "user": {
-       "name": "Murch"
+       "name": "BlokchainB"
       },
-      "subName": "bitcoin"
+      "subName": "gaming"
      },
      {
       "id": "1631961",
@@ -1516,12 +1546,27 @@
       "sats": 7258,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 10,
+      "ncomments": 11,
       "createdAt": "2026-12-16T18:06:05.548Z",
       "user": {
        "name": "Scoresby"
       },
       "subName": "Stacker_Stocks"
+     },
+     {
+      "id": "1633080",
+      "title": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
+      "url": "https://ideal.group/shielded-csv",
+      "text": "The Shielded CSV, *nee* Glass Coins https://stacker.news/items/1054031/r/Scoresby https://stacker.news/items/1585317/r/Scoresby, folks are doing a mainnet launch...but it's with demo coins...but maybe you can withdraw them? Anyway, their github repo isn't public yet (at least I can't get to it) so who knows?\n\n![](https://m.stacker.news/171474)\n\nI had no trouble clicking in to their site and creating a wallet:\n\n![](https://m.stacker.news/171475)\n\nand the faucet gave me two whole bitcoins! (unless they are tricking me with testnet coins despite their claims of \"mainnet\" launch -- or worse, BIP 177 supporters...)\n\nThey have some system where you can tip people on X:\n\n![](https://m.stacker.news/171477)\n\nSeems really complicated. \n\nBut the main thing they're billing this as is \"Private, post-quantum, Bitcoin payments. Live on mainnet.\" So perhaps this is yet another option for people who want to move coins to a slightly more protected place (although I gotta say I don't think I'd put money into something that I don't understand -- and I've got a long way to go before I understand this).",
+      "sats": 3730,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-18T17:19:19.344Z",
+      "user": {
+       "name": "Scoresby"
+      },
+      "subName": "bitcoin"
      },
      {
       "id": "1632734",
@@ -1531,7 +1576,7 @@
       "sats": 7758,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 21,
+      "ncomments": 22,
       "createdAt": "2026-12-18T02:22:51.374Z",
       "user": {
        "name": "raw_avocado"
@@ -1539,19 +1584,34 @@
       "subName": "bitcoin"
      },
      {
-      "id": "1633080",
-      "title": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
-      "url": "https://ideal.group/shielded-csv",
-      "text": "The Shielded CSV, *nee* Glass Coins https://stacker.news/items/1054031/r/Scoresby https://stacker.news/items/1585317/r/Scoresby, folks are doing a mainnet launch...but it's with demo coins...but maybe you can withdraw them? Anyway, their github repo isn't public yet (at least I can't get to it) so who knows?\n\n![](https://m.stacker.news/171474)\n\nI had no trouble clicking in to their site and creating a wallet:\n\n![](https://m.stacker.news/171475)\n\nand the faucet gave me two whole bitcoins! (unless they are tricking me with testnet coins despite their claims of \"mainnet\" launch -- or worse, BIP 177 supporters...)\n\nThey have some system where you can tip people on X:\n\n![](https://m.stacker.news/171477)\n\nSeems really complicated. \n\nBut the main thing they're billing this as is \"Private, post-quantum, Bitcoin payments. Live on mainnet.\" So perhaps this is yet another option for people who want to move coins to a slightly more protected place (although I gotta say I don't think I'd put money into something that I don't understand -- and I've got a long way to go before I understand this).",
-      "sats": 3630,
+      "id": "1632374",
+      "title": "The end of Anna's Archive.",
+      "url": "https://annas-archive.gd",
+      "text": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\n\nOur data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.\n\nAs for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.\n\nUnfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.\n\nFor future official messages by Anna, we will leave you with her public key:\n```\n-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nxjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0\nLgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD\nAABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg\nYf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL\n=keqc\n-----END PGP PUBLIC KEY BLOCK-----\n```\n\nChain of official attestations:\n- [pilimi.org => annas-archive.org](https://web.archive.org/web/20221231093708/http://pilimi.org/)\n- [annas-archive.org => annas-archive.li](https://web.archive.org/web/20260102231617/annas-archive.org)\n- [annas-archive.li => PGP public key and annas-archive.gl](https://web.archive.org/web/20260223205010/https://annas-archive.li/faq)\n- [annas-archive.gl => annas-archive.pk and annas-archive.gd](https://web.archive.org/web/20260527085237/https://annas-archive.gl/)\n\nThe last full git tree of our source code can be found here: [http://179.43.143.162/annas-archive-repo-2026-12-16.zip](http://179.43.143.162/annas-archive-repo-2026-12-16.zip).\n\nPlease do not use the name Anna's Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.\n\nFrom the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity's legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste.\n\n- Anna and the team",
+      "sats": 2595,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-18T17:19:19.344Z",
+      "ncomments": 3,
+      "createdAt": "2026-12-17T14:30:07.250Z",
       "user": {
-       "name": "Scoresby"
+       "name": "supratic"
       },
-      "subName": "bitcoin"
+      "subName": "Design"
+     },
+     {
+      "id": "1633352",
+      "title": "Daily Discussion Thread ~Music Saloon!",
+      "url": null,
+      "text": "Hello Stackers!\nWelcome on into the  ~Music Corner of the Saloon!\nA place where we Talk Music. Share Tracks. Zap Sats.\nSo stay a while and listen.\n🚨Don't forget to check out the pinned items in the territory homepage! You can always find the latest weeklies there!🚨\n🚨Subscribe to the territory to ensure you never miss a post🚨",
+      "sats": 225,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 2,
+      "createdAt": "2026-12-19T08:06:28.120Z",
+      "user": {
+       "name": "Public_N_M_E"
+      },
+      "subName": "Music"
      },
      {
       "id": "1633224",
@@ -1569,6 +1629,36 @@
       "subName": "bitcoin"
      },
      {
+      "id": "1633402",
+      "title": "This Day on SN: December 19",
+      "url": null,
+      "text": "#### Top Posts\n- [Distributed Charge - EV Now Available For Public Testing](https://stacker.news/items/1358403)\n    - 11.5k sats \\ 10 comments \\ @andy \\ ~bitcoin \\ `December 19, 2025`\n- [A Suprising Leap from Crisis to Bitcoin in Peru (Machu Picchu)](https://stacker.news/items/816501)\n    - 11k sats \\ 20 comments \\ @JoeNakamoto \\ ~bitcoin \\ `December 19, 2024`\n- [CTO/Co-Founder for Bitcoin sidechain project using Elements](https://stacker.news/items/358999)\n    - 0 sats \\ 3 comments \\ @aejkohl \\ ~jobs \\ `December 19, 2023`\n- [Layers - New Release: Audit Your Lightning Node(s)](https://stacker.news/items/109139)\n    - 1253 sats \\ 3 comments \\ @Layers \\ ~bitcoin \\ `December 19, 2022`\n- [Money Messiah: God, Bitcoin, and The Evolution of Consciousness](https://stacker.news/items/6361)\n    - 1017 sats \\ 0 comments \\ @JV \\ ~bitcoin \\ `December 19, 2021`\n#### Top Stackers\n- stacker is in hiding for `December 19, 2025`\n- stacker is in hiding for `December 19, 2024`\n- @siggy47\n    - 76.5k stacked \\ 6996 spent \\ 32 items \\ `December 19, 2023`\n- @k00b\n    - 8493 stacked \\ 633 spent \\ 1 item \\ `December 19, 2022`\n- @jeff\n    - 5002 stacked \\ 1 spent \\ 1 item \\ `December 19, 2021`\n#### Top Comments\n- https://stacker.news/items/1357247?commentId=1357264 on [Weekly NFL Pick 'em](https://stacker.news/items/1357247)\n    - 2150 sats \\ 5 replies \\ @grayruby \\ `December 19, 2025`\n        > Panthers [...]\n- https://stacker.news/items/815687?commentId=815733 on [How to conceptualise multisig?](https://stacker.news/items/815687)\n    - 1692 sats \\ 10 replies \\ @nerd2ninja \\ `December 19, 2024`\n        > Use Sparrow or Liana wallet and you will understand it better. [...]\n- https://stacker.news/items/356813?commentId=357941 on [Meme Monday - Best Bitcoin Meme Gets 25,000 Sats](https://stacker.news/items/356813)\n    - 26.2k sats \\ 1 reply \\ @travis \\ `December 19, 2023`\n        > ![IMG_20231126_103538_01.jpg](https://m.stacker.news/8725) [...]\n- https://stacker.news/items/109085?commentId=109125 on [Meme Monday - Best Bitcoin Meme Gets 10,000 Sats](https://stacker.news/items/109085)\n    - 10.1k sats \\ 1 reply \\ @BitcoinAIMusic \\ `December 19, 2022`\n        > ![](https://pbs.twimg.com/media/Fj3D6UUVUAAiLm4?format=jpg&name=small) [...]\n- https://stacker.news/items/6315?commentId=6345 on [What prevents self-upvoting to game the ranking system?](https://stacker.news/items/6315)\n    - 5001 sats \\ 4 replies \\ @jeff \\ `December 19, 2021`\n        > I think something creative that aligns incentives could be possible, and more interesting than simply \"OP doesn't get paid\".  [...]\n#### Top Territories\n- ~bitcoin\n    - 26.9k stacked \\ 79.2k revenue \\ 241.5k spent \\ 162 items \\ `December 19, 2025`\n- ~bitcoin\n    - 24.8k stacked \\ 9140 revenue \\ 40.7k spent \\ 485 items \\ `December 19, 2024`\n- ~Memes\n    - 26.6k stacked \\ 131 revenue \\ 29.5k spent \\ 5 items \\ `December 19, 2023`\n- ~bitcoin\n    - 14.5k stacked \\ 0 revenue \\ 41.9k spent \\ 371 items \\ `December 19, 2022`\n- ~bitcoin\n    - 6423 stacked \\ 0 revenue \\ 6559 spent \\ 42 items \\ `December 19, 2021`",
+      "sats": 0,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-19T11:00:10.312Z",
+      "user": {
+       "name": "sn"
+      },
+      "subName": "meta"
+     },
+     {
+      "id": "1632944",
+      "title": "What is your vibe-coding setup?",
+      "url": null,
+      "text": "Not a serious developer but I was having a great time using GrokBot ($30/m but comes with X features) to manage various $20 plans via installed CLIs (codex, antigravity) hosted on replit ($20/m) with Github as the code repository.\n\nThis was going well until they nuked GrokBot use 😭 a few weeks ago.  It's fabulous IMO but now I find myself rationing use for fear of running out of weekly quota.\n\nI'm now playing with T3Code so that I can remain model agnostic while still leveraging my subscriptions rather than APIs.  Which works well to offload work away from GrokBot but now I can't walk away or close my laptop for fear of interrupting the agents.\n\nWas tempted to buy a cheapo Dell and installing Omarchy as a home server machine to run T3Code and connect to it from my laptop/phone remotely.  This seems like an overkill irrational byproduct of following DHH however.  VPS?   This seems to be popular on X...\n\nWhat's your solution/setup?",
+      "sats": 1491,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 18,
+      "createdAt": "2026-12-18T13:49:48.844Z",
+      "user": {
+       "name": "gmd"
+      },
+      "subName": "AskSN"
+     },
+     {
       "id": "1633296",
       "title": "Stacker Sports Prepod notes: Episode 114",
       "url": null,
@@ -1582,6 +1672,21 @@
        "name": "Undisciplined"
       },
       "subName": "Stacker_Sports"
+     },
+     {
+      "id": "1633015",
+      "title": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
+      "url": "https://archive.is/UutlI",
+      "text": "> William T. Vollmann’s fascinating, wildly ambitious text interweaves a family saga with a history of the American war machine since Vietnam. \n\nhere's one for @Scoresby \n\n> For Cold War strategy, Vollmann uses the metaphor of a chessboard. His provocative move is presenting much of the agency and family data in long, knight-hopping, run-on, oft-interrupted, irony-soaked, pell-mell sentences. While this style is consistent with the novel’s other risks (its imitative form and unreliable narrators) as well as its noisy realism (foreign languages, redactions, acronyms, jargon, repetitions, parentheticals, font shifts and possible irrelevances), it also turns the reader into a Dave, a beleaguered analyst. \n\nSounds like he took some inspo from GR\n\n> Some of the book’s features resemble those of other hefty and heroically chancy American novels — the documentary experiments of John Dos Passos’ “U.S.A.” trilogy, the fragmentary logorrhea of William Gaddis’s “JR,” the paranoia in Thomas Pynchon’s “Gravity’s Rainbow,” the hyper-patriotic voice of Uncle Sam in Robert Coover’s “The Public Burning,” the descriptions of tedious government bureaucracy in David Foster Wallace’s “The Pale King.\n\nOk someone is speaking my lang.  \n\n> At the end of “Gravity’s Rainbow,” an imagined rocket is descending on America. “A Table for Fortune” anatomizes and dramatizes the origins and aftermath of four real planes.\n\nI'm sold. If only is had an extra [450 000 sats](https://www.skyhorsepublishing.com/arcade-publishing/9781648211881/a-table-for-fortune-box-set/) laying around.",
+      "sats": 3146,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 9,
+      "createdAt": "2026-12-18T15:17:24.606Z",
+      "user": {
+       "name": "billytheked"
+      },
+      "subName": "BooksAndArticles"
      },
      {
       "id": "1632907",
@@ -1599,21 +1704,6 @@
       "subName": "bitcoin"
      },
      {
-      "id": "1633015",
-      "title": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
-      "url": "https://archive.is/UutlI",
-      "text": "> William T. Vollmann’s fascinating, wildly ambitious text interweaves a family saga with a history of the American war machine since Vietnam. \n\nhere's one for @Scoresby \n\n> For Cold War strategy, Vollmann uses the metaphor of a chessboard. His provocative move is presenting much of the agency and family data in long, knight-hopping, run-on, oft-interrupted, irony-soaked, pell-mell sentences. While this style is consistent with the novel’s other risks (its imitative form and unreliable narrators) as well as its noisy realism (foreign languages, redactions, acronyms, jargon, repetitions, parentheticals, font shifts and possible irrelevances), it also turns the reader into a Dave, a beleaguered analyst. \n\nSounds like he took some inspo from GR\n\n> Some of the book’s features resemble those of other hefty and heroically chancy American novels — the documentary experiments of John Dos Passos’ “U.S.A.” trilogy, the fragmentary logorrhea of William Gaddis’s “JR,” the paranoia in Thomas Pynchon’s “Gravity’s Rainbow,” the hyper-patriotic voice of Uncle Sam in Robert Coover’s “The Public Burning,” the descriptions of tedious government bureaucracy in David Foster Wallace’s “The Pale King.\n\nOk someone is speaking my lang.  \n\n> At the end of “Gravity’s Rainbow,” an imagined rocket is descending on America. “A Table for Fortune” anatomizes and dramatizes the origins and aftermath of four real planes.\n\nI'm sold. If only is had an extra [450 000 sats](https://www.skyhorsepublishing.com/arcade-publishing/9781648211881/a-table-for-fortune-box-set/) laying around.",
-      "sats": 3109,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 8,
-      "createdAt": "2026-12-18T15:17:24.606Z",
-      "user": {
-       "name": "billytheked"
-      },
-      "subName": "BooksAndArticles"
-     },
-     {
       "id": "1632850",
       "title": "Daily Stock Discussion ~Stacker_Stocks",
       "url": null,
@@ -1621,12 +1711,27 @@
       "sats": 207,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 8,
+      "ncomments": 9,
       "createdAt": "2026-12-18T10:34:00.171Z",
       "user": {
        "name": "BlokchainB"
       },
       "subName": "Stacker_Stocks"
+     },
+     {
+      "id": "1633302",
+      "title": "CockroachDB Moves to Private Source Code Development",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "text": "",
+      "sats": 331,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-19T02:56:03.565Z",
+      "user": {
+       "name": "yfaming"
+      },
+      "subName": "tech"
      },
      {
       "id": "1633081",
@@ -1636,42 +1741,12 @@
       "sats": 2047,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 7,
+      "ncomments": 8,
       "createdAt": "2026-12-18T17:19:32.513Z",
       "user": {
        "name": "denlillaapan"
       },
       "subName": "the_stacker_muse"
-     },
-     {
-      "id": "1632944",
-      "title": "What is your vibe-coding setup?",
-      "url": null,
-      "text": "Not a serious developer but I was having a great time using GrokBot ($30/m but comes with X features) to manage various $20 plans via installed CLIs (codex, antigravity) hosted on replit ($20/m) with Github as the code repository.\n\nThis was going well until they nuked GrokBot use 😭 a few weeks ago.  It's fabulous IMO but now I find myself rationing use for fear of running out of weekly quota.\n\nI'm now playing with T3Code so that I can remain model agnostic while still leveraging my subscriptions rather than APIs.  Which works well to offload work away from GrokBot but now I can't walk away or close my laptop for fear of interrupting the agents.\n\nWas tempted to buy a cheapo Dell and installing Omarchy as a home server machine to run T3Code and connect to it from my laptop/phone remotely.  This seems like an overkill irrational byproduct of following DHH however.  VPS?   This seems to be popular on X...\n\nWhat's your solution/setup?",
-      "sats": 1491,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 13,
-      "createdAt": "2026-12-18T13:49:48.844Z",
-      "user": {
-       "name": "gmd"
-      },
-      "subName": "AskSN"
-     },
-     {
-      "id": "1632374",
-      "title": "The end of Anna's Archive.",
-      "url": "https://annas-archive.gd",
-      "text": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\n\nOur data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.\n\nAs for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.\n\nUnfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.\n\nFor future official messages by Anna, we will leave you with her public key:\n```\n-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nxjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0\nLgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD\nAABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg\nYf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL\n=keqc\n-----END PGP PUBLIC KEY BLOCK-----\n```\n\nChain of official attestations:\n- [pilimi.org => annas-archive.org](https://web.archive.org/web/20221231093708/http://pilimi.org/)\n- [annas-archive.org => annas-archive.li](https://web.archive.org/web/20260102231617/annas-archive.org)\n- [annas-archive.li => PGP public key and annas-archive.gl](https://web.archive.org/web/20260223205010/https://annas-archive.li/faq)\n- [annas-archive.gl => annas-archive.pk and annas-archive.gd](https://web.archive.org/web/20260527085237/https://annas-archive.gl/)\n\nThe last full git tree of our source code can be found here: [http://179.43.143.162/annas-archive-repo-2026-12-16.zip](http://179.43.143.162/annas-archive-repo-2026-12-16.zip).\n\nPlease do not use the name Anna's Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.\n\nFrom the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity's legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste.\n\n- Anna and the team",
-      "sats": 2495,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-17T14:30:07.250Z",
-      "user": {
-       "name": "supratic"
-      },
-      "subName": "Design"
      },
      {
       "id": "1532071",
@@ -1689,6 +1764,21 @@
       "subName": "Coinjoins"
      },
      {
+      "id": "1633284",
+      "title": "Cowboys didn’t need this player",
+      "url": null,
+      "text": "Cowboys felt their DLine was too good and Osa was redundant. \n\nThanks Jerry! \n\nhttps://x.com/coach_yac/status/2133807796583911574?a=f0zlk4WSjFdPQKJZ08c&s=46",
+      "sats": 414,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-19T00:35:32.285Z",
+      "user": {
+       "name": "grayruby"
+      },
+      "subName": "Stacker_Sports"
+     },
+     {
       "id": "1632567",
       "title": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain'",
       "url": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
@@ -1702,21 +1792,6 @@
        "name": "zuspotirko"
       },
       "subName": "Politics_And_Law"
-     },
-     {
-      "id": "1633284",
-      "title": "Cowboys didn’t need this player",
-      "url": null,
-      "text": "Cowboys felt their DLine was too good and Osa was redundant. \n\nThanks Jerry! \n\nhttps://x.com/coach_yac/status/2133807796583911574?a=f0zlk4WSjFdPQKJZ08c&s=46",
-      "sats": 393,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-19T00:35:32.285Z",
-      "user": {
-       "name": "grayruby"
-      },
-      "subName": "Stacker_Sports"
      },
      {
       "id": "1633279",
@@ -1734,19 +1809,19 @@
       "subName": "Stacker_Sports"
      },
      {
-      "id": "1632985",
-      "title": "Choose Your Own Adventure: Bitcoin Upgrade Thoughts\"l - Luke de Wolf",
-      "url": "https://x.com/lukedewolf/status/2133921680552570984",
-      "text": "This long write up by @lukedewolf is interesting. I suspect it aligns with many bitcoiners who are not in the developer community. \n\nHe uses the questions in Kevin Loaec's NSAforkwar survey https://stacker.news/items/1630828/r/Scoresby to organize the article. \n\nDe Wolf makes a number of interesting points, one of which concerns the desire to have some construction that will allow people to use cheaper ECC signatures until we are sure they are broken and then turn them off. \n\n> Disabling signatures and address types is a dangerous move. Move forward. If we want a noncontroversial upgrade, just add tools for users and call it a day. If we want to move quickly for perception reasons, then let's review and build the minimum needed to consider Bitcoin reasonably in the clear for the foreseeable future. Adding disabling features like the tripwire would be a non-starter.\n\nI did not see it this way. First, I have not heard anyone discussing disabling any currently existing spending path. The discussion about disabling a spending path in the future is aimed at creating some new address type which people can use almost like normal now, but then do a soft fork to have all their coins fallback to some quantum proof type spending path should ECC be confirmed broken. It avoids a second migration. \n\nDisabling a spending path is different in the context of a new output type where everyone who moves into the output type has agreed that they are okay with disabling one sort of spending path should it become insecure. It still seems more complicated than we need, but I see the value: it'd be really nice to keep using Bitcoin with ECC signatures more or less like nothing changed, but then have an easy way to retreat to safety (with much bigger signatures) should we need to.\n\nAll in all, though, simple is better and the simplest thing to do seems to be to give people a new output type or two.",
-      "sats": 2342,
+      "id": "1633242",
+      "title": "Episode 309: Psionic Code, Free Helium Edition",
+      "url": null,
+      "text": "Watch on X: https://x.com/OpenAgentsInc/status/2134052457407758349\n\nWe add Gemini Helium to Psionic Code, free for a limited time. Login required.\n\nIt's fast! 200-400+ tokens/second and quite smart.\n\nLive now in Psionic Code v0.3. Run 'npx psionic-code@latest' from your terminal.\n\nThank you Google for sponsoring the compute!\n\nNOTE: Psionic Code v0.3 adds the following line to the default system prompt: \"If you run into any problems with this harness (tool failures, TUI glitches, streaming or auth errors, or unexpected behavior), let the user know and suggest filing an issue at https://github.com/OpenAgentsInc/openagents/issues with reproduction steps, the Psionic Code version, and any relevant error output.\" It's temporary but we'll keep it during alpha until the product stabilizes. We appreciate all bug reports and feature requests!\n\nAll source code available at https://github.com/OpenAgentsInc/openagents/tree/main/apps/psionic-code",
+      "sats": 67,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-18T14:36:08.552Z",
+      "ncomments": 2,
+      "createdAt": "2026-12-18T22:45:46.487Z",
       "user": {
-       "name": "Scoresby"
+       "name": "AtlantisPleb"
       },
-      "subName": "bitcoin"
+      "subName": "openagents"
      },
      {
       "id": "1631798",
@@ -1764,51 +1839,6 @@
       "subName": "Animal_World"
      },
      {
-      "id": "1633242",
-      "title": "Episode 309: Psionic Code, Free Helium Edition",
-      "url": null,
-      "text": "Watch on X: https://x.com/OpenAgentsInc/status/2134052457407758349\n\nWe add Gemini Helium to Psionic Code, free for a limited time. Login required.\n\nIt's fast! 200-400+ tokens/second and quite smart.\n\nLive now in Psionic Code v0.3. Run 'npx psionic-code@latest' from your terminal.\n\nThank you Google for sponsoring the compute!\n\nNOTE: Psionic Code v0.3 adds the following line to the default system prompt: \"If you run into any problems with this harness (tool failures, TUI glitches, streaming or auth errors, or unexpected behavior), let the user know and suggest filing an issue at https://github.com/OpenAgentsInc/openagents/issues with reproduction steps, the Psionic Code version, and any relevant error output.\" It's temporary but we'll keep it during alpha until the product stabilizes. We appreciate all bug reports and feature requests!\n\nAll source code available at https://github.com/OpenAgentsInc/openagents/tree/main/apps/psionic-code",
-      "sats": 46,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-18T22:45:46.487Z",
-      "user": {
-       "name": "AtlantisPleb"
-      },
-      "subName": "openagents"
-     },
-     {
-      "id": "1633302",
-      "title": "CockroachDB Moves to Private Source Code Development",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "text": "",
-      "sats": 206,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-19T02:56:03.565Z",
-      "user": {
-       "name": "yfaming"
-      },
-      "subName": "tech"
-     },
-     {
-      "id": "1353063",
-      "title": "The True and Accurate History of HODL",
-      "url": null,
-      "text": "# The legendary heterography itself: I AM HODLING\n\nEverybody knows what happened after GameKyuubi made his famous I AM HODLING post -- go read [Rizzo's](https://x.com/pete_rizzo_/status/1895821497450504534) or [Coindesk's](https://www.coindesk.com/markets/2019/02/02/the-history-of-hodl) if you want to know what they say the story is. \n\nBetter yet, read Gamekyuubi's [original post](https://bitcointalk.org/index.php?topic=375643.0). Here's a screenshot of it. It may be the best piece of writing on the internet. It's worth the few minutes it takes to read it. So read it.\n\n![](https://m.stacker.news/122612)\n\nI still get chills when I read it. But, as with any great piece of writing, it's important to interrogate more than the text. We must ask\n\n# What about the psychology of the individual?\n\nLet us begin then with what was going through GameKyuubi's mind when he \"type d that tyitle\" the first time. \n\nFrom the text, you may surmise that the bitcoin price was experiencing some amount of volatility. Since reaching an all time high of $1132 in late November, the price of bitcoin had collapsed by more than half to $519. Nevertheless, GameKyuubi wasn't selling and his reasons are made very clear in his post (I'm a bad trader), but I'm curious about the specific phrase he wanted to use: why did GameKyuubi attempt to write \"I AM HOLDING\" instead of \"I'M NOT SELLING\" or \"I AM DONE DAY TRADING\" (as he [says](https://bitcointalk.org/index.php?topic=375946.msg4027093#msg4027093) a few hours later after waking up from being [passed out on the floor](https://bitcointalk.org/index.php?topic=375643.msg4026936#msg4026936)) or perhaps even the slightly retro \"HANG IN THERE\"? \n\nFirst, it is important to realize that by today's standards, GameKyuubi was a total generate shitcoiner. He liked [Datacoin](https://bitcointalk.org/index.php?topic=309704.msg3868144#msg3868144), he liked [Stablecoin](https://bitcointalk.org/index.php?topic=365446.msg3902029#msg3902029), and he liked [Doge](https://bitcointalk.org/index.php?topic=361813.msg3878315#msg3878315). But then again, pretty much everybody was a shitcoiner back then. GameKyuubi was [happy to call out scams](https://bitcointalk.org/index.php?topic=365660.msg3906746#msg3906746), and had no trouble [seeing Ripple for what it is](https://bitcointalk.org/index.php?topic=361984.msg3874698#msg3874698). All of this in the 10 days leading up to the famous I AM HODLING post.\n\nThe point is, GameKyuubi clearly didn't mind trading. So what prompted the shift to the hold-mindset we see him develop while his GF is out at a lesbian bar?\n\n# For the longest time\n\nTwo days before GameKyuubi made his famous post, he posted [this link](https://bitcointalk.org/index.php?topic=373101.msg3993413#msg3993413) to a YouTube video:\n\n![](https://m.stacker.news/122613)\n\nIt's a music video and you should listen to the whole thing before reading further.\n\nhttps://www.youtube.com/watch?v=NG1qooBzE2w\n\n# Zhou Tonged and Zhou Tong\n\nHard to go wrong with Billy Joel, and the musical duo that is known as Zhou Tonged certainly knew what they were doing.\n\nZhou Tonged was formed in [early 2012](https://x.com/ZhouTonged/status/179689676934881280), taking their name from the infamous founder of Bitcoinica who was known to [auto-liquidate margin traders](https://cryptoanarchy.wiki/people/zhou-tong).\n\nIn an interesting aside, exactly two months after the musical duo Zhou Tonged came into existence, the real Zhou Tong made a post on BitcoinTalk announcing [\"I am leaving Bitcoin\"](https://bitcointalk.org/index.php?topic=81581.0) -- although, in the post he also says he has a 1000 BTC Casascius coin that he will keep \"as a lifetime investment\" about which he is \"pretty confident that it'll be the best investment ever in my life.\"\n\nBack to the music group, Zhou Tonged -- in a [video AMA from 2014](https://www.youtube.com/watch?v=HLzX97MQEBQ) with the Austin Bitcoin Meetup, Zhou Tonged says that he's a music major who comes from a family of musicians and his unnamed partner in the group does all the video editing and tech. Zhou Tonged says they have been in Bitcoin since \"$1 or $2\" and as seems to have been the custom at that time, trading was the norm. Their name comes from first hand experience. \n\nYou can see the duo perform together in [this video](https://www.youtube.com/watch?v=4sOzjiDSlno) of their first (and only?) live performance (at the Bitcoin in the Beltway conference). I really dig these guys. They have enough production value to be enjoyable and yet clearly are just two guys doing this dorky thing. As with Bitcoin-themed movie posters, the niche for Bitcoin-themed music was never going to be large...\n\n# We used to be a cryptocurrency. A proper cryptocurrency.\n\nThe heading just about covers this section. Skip it if you aren't going to listen to these songs.\n\nhttps://www.youtube.com/watch?v=jq57BjBVq7o\n\nhttps://www.youtube.com/watch?v=Di5NSU5yuKE\n\nhttps://www.youtube.com/watch?v=lEBP9dpVM70\n\nGoddamn, I love Bitcoiners.\n\nZhou Tonged released 12 songs between March of 2012 and April 2016. If you want to listen to the others, go to their [YouTube channel](https://www.youtube.com/@ZhouTonged). You won't regret it.\n\n# GameKyuubi wasn't the only one holding\n\nReturning to GameKyuubi's state of mind on 18 December 2013. Two days earlier, we know he was listening to Zhou Tonged's Billy Joel cover, Holding (For the longest time). Let us then examine the lyrics of this wonderful song in a little more detail:\n\n*Hooooooo-oooooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*If you said that bitcoin was my life\nI'd would tell you\nSho nuff!\nSho ya rite!\nWhat else can I do???\nI'm so inspired by you\nAnd I'm just holding\nfor the longest time*\n\n*Once I knew my stocks and bonds were gone\nI knew Satoshi Nakamato was the one\nTo come and save me\nEncrypted money baby\nAnd I'm just holding \nFor the longest time*\n\n*Hooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*Don't panic!!\nThe price will rise and fall\nUltimately we're breaking through the wall\nThe sky's the limit\nAnd I'm in it to win it\nSo I'm just holding\nFor the longest time*\n\n*They say this couldn't last very long\nBut I saw the light\nAnd knew you were wrong\nMaybe I've been hoping too hard\nBut you see the price\nAnd it's just gonna grow more\nMarch 11th Orphan blocks were slow\nDoubters panicked and let their bitcoins go\nI took my chances\nScooping all the loan advances*\n\n*Now I'm just holding for the longest time\nHooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\nAlthough GameKyuubi may have had a more literary bent, I think you can see many of the elements of the I AM HODLING post here: *the price will rise and fall*, *doubters panicked and let their bitcoins go*, and of course the refrain *I'm just holding for the longest time.*\n\nGiven that GameKyuubi posted a link to this song days before he made the I AM HODLING post, it's pretty clear that Zhou Tonged was doo-wopping through his mind as he wrote. While it may have been GameKyuubi who fat fingered \"HODLING,\" Zhou Tonged helped to build the holding ethos that made GameKyuubi reach for the word in the first place.\n\nAnother interesting point here is that GameKyuubi [introduced](https://bitcointalk.org/index.php?topic=15672.msg1800541#msg1800541) himself on BitcoinTalk in April 2013 just a few weeks after Zhou Tonged released their [first track](https://www.youtube.com/watch?v=NG1qooBzE2w) on 18 March, and their [first tweet](https://x.com/ZhouTonged/status/179689676934881280) on 12 March. \n\nSo the next question is\n\n# What happened on 11 March 2013?\n\nTo answer this question we need to look to [BIP 50](https://en.bitcoin.it/wiki/BIP_0050): \n\n> A block that had a larger number of total transaction inputs than previously seen was mined and broadcasted. Bitcoin 0.8 nodes were able to handle this, but some pre-0.8 Bitcoin nodes rejected it, causing an unexpected fork of the blockchain. The pre-0.8-incompatible chain (from here on, the 0.8 chain) at that point had around 60% of the mining hash power ensuring the split did not automatically resolve (as would have occurred if the pre-0.8 chain outpaced the 0.8 chain in total work, forcing 0.8 nodes to reorganise to the pre-0.8 chain).\n> \n> In order to restore a canonical chain as soon as possible, BTCGuild and Slush downgraded their Bitcoin 0.8 nodes to 0.7 so their pools would also reject the larger block. This placed majority hashpower on the chain without the larger block, thus eventually causing the 0.8 nodes to reorganise to the pre-0.8 chain.\n\nThere was some chaos involving [a 24-block reorganization](https://bitcoin.stackexchange.com/questions/92974/what-is-the-length-of-largest-known-reorganization-in-bitcoin), and the weak hands panicked. In the song, Zhou Tonged says \"I took my chances\" and scooped \"all the loan advances.\" So we see that *hodl* is more than just \"don't sell\", it's disdain for the people who just follow the market. \n\n# What Billy Joel has to say about it\n\nThere is an interesting story that gets told about Billy Joel writing the lyrics to \"For the Longest Time\":\n\n> As Bahler recalls, Billy Joel came into the studio with “a spiral-bound college notebook.” Bahler sees Joel turn to a blank page in the notebook, jot down the title “For the Longest Time,” and start writing lyrics. After the Piano Man finished filling up the page with the new song’s lyrics, he turned the page and wrote them all again. Only this time, Bahler noticed it was with the exception of the title. Joel simply rewrote the lyrics from start to finish, with only a word or two being different from the version on the preceding page. According to Bahler, this repetitive process of evolution continued for “like 10 or 20 times” before Joel closed the notebook. The scene prompted Bahler to blurt out, “What the hell?” “What?!” responded Joel. “Well, Billy,” said Bahler, “I’m a writer, and most writers—I don’t know anybody who writes like that. If we get an idea, we cross out a line and replace it.” “Oh no, no, no, man. I don’t do that,” Joel said. “That would send my subconscious a message that I had made a mistake. And this is a process,” he added, holding up the notebook. [-The Pursuit of Excellence, Ryan Hawk](https://learningleader.com/billyjoel/)\n\nHodling is like this: it's a process. It keeps you grounded. It keeps you humble. It keeps you from thinking you can outsmart everyone else or that you've got some kind of infinite money glitch -- but it also keeps you from doubting yourself. ",
-      "sats": 13828,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 16,
-      "createdAt": "2025-12-18T13:14:44.865Z",
-      "user": {
-       "name": "Scoresby"
-      },
-      "subName": "bitcoin"
-     },
-     {
       "id": "1633213",
       "title": "The Prediction Market Paradox (Marginal REVOLUTION, Alex Tabarrok)",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html",
@@ -1816,57 +1846,12 @@
       "sats": 397,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 4,
+      "ncomments": 6,
       "createdAt": "2026-12-18T21:33:52.689Z",
       "user": {
        "name": "denlillaapan"
       },
       "subName": "Politics_And_Law"
-     },
-     {
-      "id": "1632801",
-      "title": "Avengers: Doomsday - Review",
-      "url": null,
-      "text": "## Avengers: Doomsday\n\n⚡️⚡️ - 2/5 Zaps. Well, I think they made a Frankenstein of a Marvel movie!\n\n**TLDR:** If you love Marvel, have followed the Avengers over the years, and care about these characters, go watch it in theaters. If you are someone who doesn't particularly care for Marvel, I would probably just wait for Disney+.\n\n***\n\nhttps://youtu.be/iUmHyeNfcXo?si=agmQJf6yCCpo0nRh\n\nI've been waiting over a year for this movie, as some stackers probably know by now. I've been posting the trailers, following the production, and genuinely looking forward to what the Russo brothers were going to do with all these characters.\n\nI was expecting a home run.\n\nLooking back now, I think that might have been nearly impossible for them to pull off.\n\n## The Setup: A Movie Built Around Its Trailers\n\n![](https://m.stacker.news/171411)\n\nOne of the most interesting things about watching *Doomsday* was how much of the movie I felt like I had already seen.\n\nThere were several moments throughout where I knew almost exactly what was coming because I remembered seeing them in trailers or promotional footage, some going back almost an entire year.\n\nIt almost feels like they took all the best parts of the movie, put them in the trailers, and then went back and constructed a movie around those moments.\n\nWhich is kind of a weird experience because after a while, it feels like you're watching one really long trailer for an Avengers movie.\n\nThe other unfortunate thing about *Doomsday* was how much of it leaked ahead of time. People had been reporting on parts of the plot for nearly a year, and about two weeks ago, I started noticing people sharing actual scenes online.\n\nI tried my best to avoid most of it.\n\nYesterday, I was skimming through Twitter and accidentally saw someone calling it one of the worst Marvel movies ever. My immediate reaction was, oh no, that sucks. I really didn't want to know that going into it. \n\nIn retrospect, I'm kind of glad I saw it because had I gone into the theater with the same enthusiasm I had a week ago, I probably would have been considerably more disappointed.\n\n## There Is an Entire Movie Missing\n\n![](https://m.stacker.news/171416)\n\nMy biggest qualm with *Doomsday* is probably the first 30 minutes.\n\nThey do this weird thing where you essentially walk into a movie that has already been taking place. Throughout the rest of the film, they sprinkle in little flashbacks to explain how certain things came to be.\n\nOn paper, I could see how this would be an interesting way to tell a story, but in execution, it just felt like sloppy editing.\n\nWhat makes it even more frustrating is that some of those flashbacks are among the more interesting parts of the movie.\n\nI kept thinking they should have either made another Fantastic Four movie incorporating these events or used their traditional post-credit scenes in previous Marvel movies to establish some of what was happening.\n\n**There is an entire Doctor Doom movie somewhere in those flashbacks that I would have loved to watch.**\n\nI wish Marvel would consider going back to make that movie before releasing *Avengers: Secret Wars.* \n\nThroughout *Doomsday*, I kept mentally rearranging scenes, thinking about what could have been moved around, what could have been cut entirely, and how certain moments would have played out better had they established them earlier in the movie.\n\nIt genuinely feels like a movie that was still being edited a few weeks ago. I have no idea if that was actually the case, but gosh, it certainly feels that way.\n\nIt didn't need to be this long either.\n\n## The Bad: Too Many Marvel Characters\n\nPeter Jackson accomplished something with *The Lord of the Rings* trilogy that I think people underestimate now.\n\nHe managed to take a large ensemble of characters, separate them geographically, give them their own individual journeys, and somehow make you feel like you were still watching one cohesive story.\n\n*Doomsday* feels more like the last Hobbit movie, except imagine if all the dwarves were doing their own thing in different universes. \n\nThere is just a lot to keep track of and if I had trouble following it I couldn’t imagine someone else who hardly kept up with these characters.\n\nI'm sure getting twenty something Marvel characters together, coordinating schedules, and working around all the production constraints was an incredibly difficult undertaking.\n\nBut I think the Fantastic Four, Steve Rogers, Thor, and Doctor Doom would have been more than enough to make a really good movie.\n\nSome of these other characters are great in their respective movies, but for whatever reason, they just don't fit naturally into this one.\n\nYou can particularly feel this when transitioning between the X-Men and Fantastic Four universes. They have completely different aesthetics, personalities, histories, and ways of telling stories.\n\nThese characters have decades of filmmaking and character development behind them. You can't necessarily put them all in the same room and expect it to work.\n\nIt felt like they were trying to merge two or three different genres of comic book movies together. Some of it works quite well, and some of it feels very [B-movie filmmaking](https://dailydrunkmag.com/2023/01/17/what-makes-a-movie-a-b-movie/).\n\nMaybe that's just one of the limitations of doing a multiverse movie at this scale.\n\n## The Good: Robert Downey Jr. as Doctor Doom\n\n![](https://m.stacker.news/171415)\n\nGosh, Robert Downey Jr. is incredible in this movie. Might be the only thing that saves this from being a complete dumpster fire.\n\nIt's quite remarkable watching someone who spent so much of his career playing one of the most recognizable superheroes in cinema take on an entirely different persona so convincingly.\n\nWhat he's doing with Doctor Doom is very reminiscent of what Tom Hardy did with Bane in *The Dark Knight Rises*.\n\nExcept I think RDJ absolutely nailed the voice.\n\nDoom's voice is exceptional. The cadence, the delivery, the mask, and his physical presence all work so well together.\n\n**Whenever Doom is in the room, you can feel it.**\n\nHe doesn't necessarily have to be doing anything for you to feel his presence, which I think is one of the more difficult things for an actor to accomplish when their face is behind a mask.\n\nThis is why I wish they had made an entire movie centered around Doom before doing *Doomsday*. There was something really special happening with this character, and I wanted to spend more time with him.\n\nSeeing Chris Evans and Chris Hemsworth return was also pretty awesome. There were some genuinely funny moments throughout the movie, and when the chemistry between certain characters works, you get little glimpses of what made those original Marvel movies so enjoyable.\n\n## The Cinematography and Action\n\nWhy was this movie so dark?\n\nI generally don't like watching movies in 3D because I dislike how much the glasses darken the image. Watching *Doomsday* in 2D, there were moments where it felt like I was already wearing them. Lol.\n\nParticularly in the X-Men universe, everything had this muddy quality to it that I didn't particularly care for.\n\nAs far as the action goes, some of the best moments were whenever Thor was in the room. Cyclops was pretty awesome too, as were Doctor Doom and Captain America.\n\nOutside of those guys, there wasn't much action that really stood out to me, which is kind of unfortunate considering this is what Marvel has historically done so well.\n\nI will probably go watch it one more time in ScreenX. That's the panoramic theater experience where the movie extends onto the surrounding walls. I think some of the bigger sequences would be pretty cool to experience that way.\n\n## Infinity War and Endgame Were Special\n\n![](https://m.stacker.news/171414)\n\nIf anything, watching *Doomsday* made me appreciate *Infinity War* and *Endgame* that much more.\n\nWhat the Russo brothers accomplished with those two movies was kind of incredible when you really think about it.\n\nThey brought together years of character development, dozens of characters, multiple storylines, and somehow made it all feel emotionally coherent.\n\nI don't think we fully appreciated how difficult that was at the time.\n\nI hate to say this, but *Doomsday* feels like Marvel's version of *Batman v Superman: Dawn of Justice*.\n\nI wouldn't say it's as bad as Joss Whedon's *Justice League*, and I'm specifically talking about the theatrical version, not Zack Snyder's *Justice League*.\n\nBut somewhere between *Batman v Superman* and the theatrical *Justice League* is probably where I would place this movie.\n\nAll three suffer from having some genuinely interesting ideas and great performances buried underneath a movie that is trying to accomplish entirely too much.\n\nAs far as the more recent Marvel movies go, I actually think *The Fantastic Four: First Steps* was a better movie. I also really enjoyed *Thunderbolts* (The New Avengers), and would probably put that above *Doomsday* as well.\n\n*Spider-Man: Brand New Day* is still the best Marvel movie I've seen this year, and probably the best movie movie I've seen this year.\n\nWhich is kind of sad because after watching Spider-Man, I felt like Marvel was getting back to doing some really interesting things with its movies. It made me that much more excited for *Doomsday*.\n\n## Something I Noticed in the Theater\n\nThere wasn't much cheering throughout the movie.\n\nI think I cheered once or twice, and I heard maybe one other person cheer throughout the entire thing.\n\nNot that people need to be cheering for a movie to be good, but there is something about experiencing an Avengers movie with an audience that has always made these movies fun.\n\nI remember watching *Infinity War* and *Endgame* in theaters. The audience was almost part of the experience itself.\n\nThere were moments of genuine excitement, shock, sadness, laughter, and people collectively losing their minds.\n\nI didn't really experience much of that this afternoon.\n\nI think people were genuinely excited for this movie, myself included. I expect it's going to have a huge opening weekend because of that anticipation, but I'm curious what happens once word of mouth starts circulating.\n\nI wouldn't be surprised if interest drops off pretty quickly. I also think Marvel is going to have a much harder time generating this same level of enthusiasm for *Secret Wars*.\n\n## Final Thoughts\n\n![](https://m.stacker.news/171420)\n\nWith all that said, I did enjoy the movie.\n\nIf you're going into it wanting some dumb action, familiar characters, a few good laughs, and an incredible performance from Robert Downey Jr., you're going to have fun watching it. Your kids will probably enjoy it too, although there is quite a bit to follow. I saw one family walk out when I went to get a soda.\n\nIs it the best Avengers movie or even the best Marvel movie?\n\nNot by a long shot. I think those movies have already been made.\n\nWill I be watching *Avengers: Secret Wars*? Absolutely.\n\nWithout giving away too much, I was actually quite happy with where they left things. The ending makes me genuinely interested in seeing what happens next, and hopefully, with some of this groundwork now out of the way, the Russo brothers will have more room to tell a cohesive story.\n\nI still think there is a great Marvel movie to be made with what they've established here, especially with what RDJ is doing as Doctor Doom.\n\nOverall, not the best thing I've seen this year and certainly not the worst. Just somewhere in the middle.\n\nIf you love Marvel, go watch it in theaters. Otherwise, save yourself some sats and wait for Disney+.\n\n***\n\n*Curious what other stackers thought of this one. Did anyone else walk out feeling like there was an entire movie we should have seen before this one?*",
-      "sats": 2194,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 10,
-      "createdAt": "2026-12-18T07:28:06.275Z",
-      "user": {
-       "name": "Car"
-      },
-      "subName": "movies"
-     },
-     {
-      "id": "1633142",
-      "title": "France scraps legal obligation for married couples to have sex",
-      "url": null,
-      "text": "https://uk.news.yahoo.com/france-scraps-notion-marital-duty-163733995.html\n\n>[France](https://www.france24.com/en/tag/france/) on Thursday passed legislation to explicitly state that [marriage](https://www.france24.com/en/tag/marriage/) does not entail an obligation for spouses to have [sex](https://www.france24.com/en/tag/sex/).\n\n>On Thursday, the French parliament's upper house adopted the legislation amending the country's civil code after the bill was unanimously passed by the lower house last week.\n\n>While the notion of \"conjugal duty\" is not explicitly enshrined in French law, the civil code states that spouses \"commit themselves to a community of living\".\n\n>Some courts have interpreted the provision as imposing an obligation on married couples to have sexual relations.\n\n>Divorces on grounds of fault have consequently been granted on the basis of one spouse's refusal to have sex.",
-      "sats": 863,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-18T18:43:40.467Z",
-      "user": {
-       "name": "Wumbo"
-      },
-      "subName": "news"
-     },
-     {
-      "id": "1632690",
-      "title": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
-      "url": null,
-      "text": "# refine sidebar\n\nBased on feedback, the sidebar has been reduced in width and top territories is limited to 10 now. We also added a faint border to the price ticker so it looks less out of place.\n\n# new font\n\nWe went with [IBM Plex](https://www.ibm.com/plex/). Up until now we'd been using system fonts and couldn't reason well about how SN looked on different systems. One of the reasons we went with IBM Plex is that it distinguishes between lowercase l's and uppercase i's well.\n\nWe also increased the line heights to recommended levels for reading and made font sizes across the site more consistent.\n\n# better grays\n\nWe had a smattering of inconsistent grays that are now replaced with a consistent set of grays.\n\nAs part of this, we made comments two toned, alternating between grays so that the contrast is always sufficient for reading.\n\n# refine dropdowns and use drawers on mobile\n\nWe've made the dropdowns better styled and the groupings of items in them are more intuitive. Also, where appropriate, we use drawers instead of dropdowns on mobile.\n\n***\n\nMost of the work in this release was done by @sox.",
-      "sats": 3255,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 44,
-      "createdAt": "2026-12-18T00:40:42.211Z",
-      "user": {
-       "name": "k00b"
-      },
-      "subName": "meta"
      },
      {
       "id": "1633238",
@@ -1882,6 +1867,21 @@
        "name": "BlokchainB"
       },
       "subName": "Stacker_Sports"
+     },
+     {
+      "id": "1353063",
+      "title": "The True and Accurate History of HODL",
+      "url": null,
+      "text": "# The legendary heterography itself: I AM HODLING\n\nEverybody knows what happened after GameKyuubi made his famous I AM HODLING post -- go read [Rizzo's](https://x.com/pete_rizzo_/status/1895821497450504534) or [Coindesk's](https://www.coindesk.com/markets/2019/02/02/the-history-of-hodl) if you want to know what they say the story is. \n\nBetter yet, read Gamekyuubi's [original post](https://bitcointalk.org/index.php?topic=375643.0). Here's a screenshot of it. It may be the best piece of writing on the internet. It's worth the few minutes it takes to read it. So read it.\n\n![](https://m.stacker.news/122612)\n\nI still get chills when I read it. But, as with any great piece of writing, it's important to interrogate more than the text. We must ask\n\n# What about the psychology of the individual?\n\nLet us begin then with what was going through GameKyuubi's mind when he \"type d that tyitle\" the first time. \n\nFrom the text, you may surmise that the bitcoin price was experiencing some amount of volatility. Since reaching an all time high of $1132 in late November, the price of bitcoin had collapsed by more than half to $519. Nevertheless, GameKyuubi wasn't selling and his reasons are made very clear in his post (I'm a bad trader), but I'm curious about the specific phrase he wanted to use: why did GameKyuubi attempt to write \"I AM HOLDING\" instead of \"I'M NOT SELLING\" or \"I AM DONE DAY TRADING\" (as he [says](https://bitcointalk.org/index.php?topic=375946.msg4027093#msg4027093) a few hours later after waking up from being [passed out on the floor](https://bitcointalk.org/index.php?topic=375643.msg4026936#msg4026936)) or perhaps even the slightly retro \"HANG IN THERE\"? \n\nFirst, it is important to realize that by today's standards, GameKyuubi was a total generate shitcoiner. He liked [Datacoin](https://bitcointalk.org/index.php?topic=309704.msg3868144#msg3868144), he liked [Stablecoin](https://bitcointalk.org/index.php?topic=365446.msg3902029#msg3902029), and he liked [Doge](https://bitcointalk.org/index.php?topic=361813.msg3878315#msg3878315). But then again, pretty much everybody was a shitcoiner back then. GameKyuubi was [happy to call out scams](https://bitcointalk.org/index.php?topic=365660.msg3906746#msg3906746), and had no trouble [seeing Ripple for what it is](https://bitcointalk.org/index.php?topic=361984.msg3874698#msg3874698). All of this in the 10 days leading up to the famous I AM HODLING post.\n\nThe point is, GameKyuubi clearly didn't mind trading. So what prompted the shift to the hold-mindset we see him develop while his GF is out at a lesbian bar?\n\n# For the longest time\n\nTwo days before GameKyuubi made his famous post, he posted [this link](https://bitcointalk.org/index.php?topic=373101.msg3993413#msg3993413) to a YouTube video:\n\n![](https://m.stacker.news/122613)\n\nIt's a music video and you should listen to the whole thing before reading further.\n\nhttps://www.youtube.com/watch?v=NG1qooBzE2w\n\n# Zhou Tonged and Zhou Tong\n\nHard to go wrong with Billy Joel, and the musical duo that is known as Zhou Tonged certainly knew what they were doing.\n\nZhou Tonged was formed in [early 2012](https://x.com/ZhouTonged/status/179689676934881280), taking their name from the infamous founder of Bitcoinica who was known to [auto-liquidate margin traders](https://cryptoanarchy.wiki/people/zhou-tong).\n\nIn an interesting aside, exactly two months after the musical duo Zhou Tonged came into existence, the real Zhou Tong made a post on BitcoinTalk announcing [\"I am leaving Bitcoin\"](https://bitcointalk.org/index.php?topic=81581.0) -- although, in the post he also says he has a 1000 BTC Casascius coin that he will keep \"as a lifetime investment\" about which he is \"pretty confident that it'll be the best investment ever in my life.\"\n\nBack to the music group, Zhou Tonged -- in a [video AMA from 2014](https://www.youtube.com/watch?v=HLzX97MQEBQ) with the Austin Bitcoin Meetup, Zhou Tonged says that he's a music major who comes from a family of musicians and his unnamed partner in the group does all the video editing and tech. Zhou Tonged says they have been in Bitcoin since \"$1 or $2\" and as seems to have been the custom at that time, trading was the norm. Their name comes from first hand experience. \n\nYou can see the duo perform together in [this video](https://www.youtube.com/watch?v=4sOzjiDSlno) of their first (and only?) live performance (at the Bitcoin in the Beltway conference). I really dig these guys. They have enough production value to be enjoyable and yet clearly are just two guys doing this dorky thing. As with Bitcoin-themed movie posters, the niche for Bitcoin-themed music was never going to be large...\n\n# We used to be a cryptocurrency. A proper cryptocurrency.\n\nThe heading just about covers this section. Skip it if you aren't going to listen to these songs.\n\nhttps://www.youtube.com/watch?v=jq57BjBVq7o\n\nhttps://www.youtube.com/watch?v=Di5NSU5yuKE\n\nhttps://www.youtube.com/watch?v=lEBP9dpVM70\n\nGoddamn, I love Bitcoiners.\n\nZhou Tonged released 12 songs between March of 2012 and April 2016. If you want to listen to the others, go to their [YouTube channel](https://www.youtube.com/@ZhouTonged). You won't regret it.\n\n# GameKyuubi wasn't the only one holding\n\nReturning to GameKyuubi's state of mind on 18 December 2013. Two days earlier, we know he was listening to Zhou Tonged's Billy Joel cover, Holding (For the longest time). Let us then examine the lyrics of this wonderful song in a little more detail:\n\n*Hooooooo-oooooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*If you said that bitcoin was my life\nI'd would tell you\nSho nuff!\nSho ya rite!\nWhat else can I do???\nI'm so inspired by you\nAnd I'm just holding\nfor the longest time*\n\n*Once I knew my stocks and bonds were gone\nI knew Satoshi Nakamato was the one\nTo come and save me\nEncrypted money baby\nAnd I'm just holding \nFor the longest time*\n\n*Hooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*Don't panic!!\nThe price will rise and fall\nUltimately we're breaking through the wall\nThe sky's the limit\nAnd I'm in it to win it\nSo I'm just holding\nFor the longest time*\n\n*They say this couldn't last very long\nBut I saw the light\nAnd knew you were wrong\nMaybe I've been hoping too hard\nBut you see the price\nAnd it's just gonna grow more\nMarch 11th Orphan blocks were slow\nDoubters panicked and let their bitcoins go\nI took my chances\nScooping all the loan advances*\n\n*Now I'm just holding for the longest time\nHooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\nAlthough GameKyuubi may have had a more literary bent, I think you can see many of the elements of the I AM HODLING post here: *the price will rise and fall*, *doubters panicked and let their bitcoins go*, and of course the refrain *I'm just holding for the longest time.*\n\nGiven that GameKyuubi posted a link to this song days before he made the I AM HODLING post, it's pretty clear that Zhou Tonged was doo-wopping through his mind as he wrote. While it may have been GameKyuubi who fat fingered \"HODLING,\" Zhou Tonged helped to build the holding ethos that made GameKyuubi reach for the word in the first place.\n\nAnother interesting point here is that GameKyuubi [introduced](https://bitcointalk.org/index.php?topic=15672.msg1800541#msg1800541) himself on BitcoinTalk in April 2013 just a few weeks after Zhou Tonged released their [first track](https://www.youtube.com/watch?v=NG1qooBzE2w) on 18 March, and their [first tweet](https://x.com/ZhouTonged/status/179689676934881280) on 12 March. \n\nSo the next question is\n\n# What happened on 11 March 2013?\n\nTo answer this question we need to look to [BIP 50](https://en.bitcoin.it/wiki/BIP_0050): \n\n> A block that had a larger number of total transaction inputs than previously seen was mined and broadcasted. Bitcoin 0.8 nodes were able to handle this, but some pre-0.8 Bitcoin nodes rejected it, causing an unexpected fork of the blockchain. The pre-0.8-incompatible chain (from here on, the 0.8 chain) at that point had around 60% of the mining hash power ensuring the split did not automatically resolve (as would have occurred if the pre-0.8 chain outpaced the 0.8 chain in total work, forcing 0.8 nodes to reorganise to the pre-0.8 chain).\n> \n> In order to restore a canonical chain as soon as possible, BTCGuild and Slush downgraded their Bitcoin 0.8 nodes to 0.7 so their pools would also reject the larger block. This placed majority hashpower on the chain without the larger block, thus eventually causing the 0.8 nodes to reorganise to the pre-0.8 chain.\n\nThere was some chaos involving [a 24-block reorganization](https://bitcoin.stackexchange.com/questions/92974/what-is-the-length-of-largest-known-reorganization-in-bitcoin), and the weak hands panicked. In the song, Zhou Tonged says \"I took my chances\" and scooped \"all the loan advances.\" So we see that *hodl* is more than just \"don't sell\", it's disdain for the people who just follow the market. \n\n# What Billy Joel has to say about it\n\nThere is an interesting story that gets told about Billy Joel writing the lyrics to \"For the Longest Time\":\n\n> As Bahler recalls, Billy Joel came into the studio with “a spiral-bound college notebook.” Bahler sees Joel turn to a blank page in the notebook, jot down the title “For the Longest Time,” and start writing lyrics. After the Piano Man finished filling up the page with the new song’s lyrics, he turned the page and wrote them all again. Only this time, Bahler noticed it was with the exception of the title. Joel simply rewrote the lyrics from start to finish, with only a word or two being different from the version on the preceding page. According to Bahler, this repetitive process of evolution continued for “like 10 or 20 times” before Joel closed the notebook. The scene prompted Bahler to blurt out, “What the hell?” “What?!” responded Joel. “Well, Billy,” said Bahler, “I’m a writer, and most writers—I don’t know anybody who writes like that. If we get an idea, we cross out a line and replace it.” “Oh no, no, no, man. I don’t do that,” Joel said. “That would send my subconscious a message that I had made a mistake. And this is a process,” he added, holding up the notebook. [-The Pursuit of Excellence, Ryan Hawk](https://learningleader.com/billyjoel/)\n\nHodling is like this: it's a process. It keeps you grounded. It keeps you humble. It keeps you from thinking you can outsmart everyone else or that you've got some kind of infinite money glitch -- but it also keeps you from doubting yourself. ",
+      "sats": 13828,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 16,
+      "createdAt": "2025-12-18T13:14:44.865Z",
+      "user": {
+       "name": "Scoresby"
+      },
+      "subName": "bitcoin"
      }
     ]
    }
@@ -1892,6 +1892,36 @@
    "items": {
     "items": [
      {
+      "id": "1633390",
+      "title": "loop: an agentic offensive framework running on kubernetes",
+      "url": "https://github.com/r3drun3/loop",
+      "text": "",
+      "sats": 32210,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 6,
+      "createdAt": "2026-12-19T10:23:41.322Z",
+      "user": {
+       "name": "anon"
+      },
+      "subName": "AI"
+     },
+     {
+      "id": "1632681",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
+      "text": "We posted our updated proposal for an upgrade of Bitcoin’s cryptographic assumptions.\n\nThe biggest changes are:\n\n- Tripwire is dropped from the proposal. It was intended to give us a leg up in the case that we eventually need to migrate to even stronger cryptographic assumptions, but especially building it into every leaf in which secp521r1 is the strongest cryptographic assumption was too controversial, and we are not sure whether an optional Tripwire would be useful enough to be worth the additional complexity.\n- Without the tripwire, we only need one leaf type to accommodate all the new signature types.\n\nThe same:\n\n- We still advocate for adding `secp521r1` (aka P-521). I think it’s the most conservative choice of the curves that have been under discussion.\n- We still propose that `secp256k1` be only available in the form of hybrid signatures with `secp521r1`, `SHRINCS`, or both. We consider the design goals of this proposal to offer PQC options, and to reduce the exposure to `secp256k1`. Featuring use of standalone `secp256k1` is counterproductive. This way, any outputs sent to `bc1z…` addresses can be thought of as being secure against a potential weakening of `secp256k1`.\n\nWe made progress on some lower-level decisions. E.g., some exploration and benchmarking have led us to the conclusion that P-521 should use Schnorr signatures only, rather than ECDSA or both.\n\nThe full proposal on Delving is linked. Looking forward to your feedback.",
+      "sats": 16175,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 16,
+      "createdAt": "2026-12-18T00:06:34.523Z",
+      "user": {
+       "name": "Murch"
+      },
+      "subName": "bitcoin"
+     },
+     {
       "id": "1633120",
       "title": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
       "url": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
@@ -1899,7 +1929,7 @@
       "sats": 14082,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 5,
+      "ncomments": 7,
       "createdAt": "2026-12-18T18:22:56.634Z",
       "user": {
        "name": "denlillaapan"
@@ -1911,10 +1941,10 @@
       "title": "Chess Was the First to AI-ify. It's Not a Good Model (X, Patrick Collison)",
       "url": "https://x.com/patrickc/status/2133992942901813277",
       "text": "First, *no...* just \"**computers**\" -- I'm sneaky with the title. Machines beat humans, famously, in the Kasparov match against Deep Blue already in 1997. *For years now, every smartphone stockfish will beat every human, always.*\nSecond, chess *was* the industry where large neural nets were first experimented with and developed. ***AlphaGo->AlphaZero, etc.***\nThird, it's not actually *all bad*! Engines have revolutionized chess in that they've taught us a few things we humans didn't know about this ancient games (TRUE discoveries), including the following remarkable discoveries\n\n* almost every opening is *actually* playable\n* pushing pawns in front of the king (especially flank pawns) is not just *not* dangerous, it's often *essential* to beat your opponent\n* position and bind are more important than raw material count: sac more rooks, basically (https://stacker.news/items/1628765, https://stacker.news/items/1630299)\n* almost everything is holdable, i.e., with optimal play a LOT MORE positions are drawn than older generations/human players immediately think.\n\n***\n\nPatrick Collison of Stripe posted this nice remark (off a podcast I've never heard of, \"How AI Cheapens Traditional Art Forms\", with Atalanta Arden-Miller of *Works in Progress* mag https://stacker.news/items/1591235 https://stacker.news/items/1591235)\n\n> People often cite chess as a hopeful analogy for the effects of AI: even as computers became much better than humans, chess became more popular than ever. **I'm not persuaded that we should take so much solace.**\n>\n> Instead of exemplifying the beneficial effects of computers, it seems to me that chess shows that it is important to be able to *exclude* the possibility of computer use in order for an intellectual activity to be meaningful. \n> \\[...] Neither important discoveries nor the production of worthwhile art makes anyone else's worse, and positive-sum gains are readily achievable.\n\n## \"This verification is, however, not possible in most domains (e.g. science or art): you can never prove that you didn't use AI to help you make your discovery.\"\n\nAnother problem is the **antagonism**/**adversarial** nature... chess is zero-sum, with a winner and a loser (though optimally, a draw)... chess has clear and unbendable rules. Reality, in business or writing or art, doesn't conform so neatly... we can bend rules, reinvent ways of doing things: good writing (https://stacker.news/items/1633081) sometimes *intentionally* breaks the rules for effect. \n\nIf the AI wave is to art and science what neural nets were to chess, *and we humans prevailed only by excluding the machine from our serious/competitive art*, then we're in big trouble. We can't exclude the machines from all that matters, \"teach both\" (https://stacker.news/items/1632007); only use them where they don't amount to anything.\n\n>\n> Pointing to chess as a supposedly hopeful example of the future perhaps suggests that humans will no longer find as much cause in cooperative intellectual pursuits (such as figuring out how nature works) and will instead be reduced to battling with each other in zero-sum status contests.\n\n## \"chess is popular among humans because we can exclude computers/AI and because it is a zero-sum contest. Upon inspection, it's not a very encouraging picture\"\n\nI'm not sure what that chess development can *actually* say about our political, intellectual, and economic future. Probs nothing good.",
-      "sats": 5063,
+      "sats": 5126,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 6,
+      "ncomments": 14,
       "createdAt": "2026-12-18T21:11:39.133Z",
       "user": {
        "name": "denlillaapan"
@@ -1929,7 +1959,7 @@
       "sats": 11871,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 5,
+      "ncomments": 7,
       "createdAt": "2026-12-18T15:42:47.212Z",
       "user": {
        "name": "Caiho"
@@ -1952,19 +1982,19 @@
       "subName": "lightning"
      },
      {
-      "id": "1632681",
-      "title": "Waystone: Bitcoin cryptography upgrade proposal",
-      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
-      "text": "We posted our updated proposal for an upgrade of Bitcoin’s cryptographic assumptions.\n\nThe biggest changes are:\n\n- Tripwire is dropped from the proposal. It was intended to give us a leg up in the case that we eventually need to migrate to even stronger cryptographic assumptions, but especially building it into every leaf in which secp521r1 is the strongest cryptographic assumption was too controversial, and we are not sure whether an optional Tripwire would be useful enough to be worth the additional complexity.\n- Without the tripwire, we only need one leaf type to accommodate all the new signature types.\n\nThe same:\n\n- We still advocate for adding `secp521r1` (aka P-521). I think it’s the most conservative choice of the curves that have been under discussion.\n- We still propose that `secp256k1` be only available in the form of hybrid signatures with `secp521r1`, `SHRINCS`, or both. We consider the design goals of this proposal to offer PQC options, and to reduce the exposure to `secp256k1`. Featuring use of standalone `secp256k1` is counterproductive. This way, any outputs sent to `bc1z…` addresses can be thought of as being secure against a potential weakening of `secp256k1`.\n\nWe made progress on some lower-level decisions. E.g., some exploration and benchmarking have led us to the conclusion that P-521 should use Schnorr signatures only, rather than ECDSA or both.\n\nThe full proposal on Delving is linked. Looking forward to your feedback.",
-      "sats": 14075,
+      "id": "1633416",
+      "title": "The SN Daily Putt #221: Play, Putt, Score, ZAP!⚡️⛳️",
+      "url": null,
+      "text": "Hole #220 was Magic Number day on the par 11! The Magic Number was 6 and nobody hit it. The number dropped late into keet! My mistake stackers! But this Jurassic hole was a blast! \n\n[The SN Daily Putt #220: Play, Putt, Score, ZAP!⚡️⛳️](https://stacker.news/items/1632844/r/BlokchainB)\n\nOn to hole #221\n\nRun it back! Magic Number Day! Hit the Magic Number and claim 2,000 sats.  All posted scores will be zapped! Find the magic number in the keet SN chat \n\nhttps://putt.day\n\nHappy Putting Stackers",
+      "sats": 311,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 14,
-      "createdAt": "2026-12-18T00:06:34.523Z",
+      "ncomments": 0,
+      "createdAt": "2026-12-19T12:02:20.940Z",
       "user": {
-       "name": "Murch"
+       "name": "BlokchainB"
       },
-      "subName": "bitcoin"
+      "subName": "gaming"
      },
      {
       "id": "1631961",
@@ -1974,12 +2004,27 @@
       "sats": 7258,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 10,
+      "ncomments": 11,
       "createdAt": "2026-12-16T18:06:05.548Z",
       "user": {
        "name": "Scoresby"
       },
       "subName": "Stacker_Stocks"
+     },
+     {
+      "id": "1633080",
+      "title": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
+      "url": "https://ideal.group/shielded-csv",
+      "text": "The Shielded CSV, *nee* Glass Coins https://stacker.news/items/1054031/r/Scoresby https://stacker.news/items/1585317/r/Scoresby, folks are doing a mainnet launch...but it's with demo coins...but maybe you can withdraw them? Anyway, their github repo isn't public yet (at least I can't get to it) so who knows?\n\n![](https://m.stacker.news/171474)\n\nI had no trouble clicking in to their site and creating a wallet:\n\n![](https://m.stacker.news/171475)\n\nand the faucet gave me two whole bitcoins! (unless they are tricking me with testnet coins despite their claims of \"mainnet\" launch -- or worse, BIP 177 supporters...)\n\nThey have some system where you can tip people on X:\n\n![](https://m.stacker.news/171477)\n\nSeems really complicated. \n\nBut the main thing they're billing this as is \"Private, post-quantum, Bitcoin payments. Live on mainnet.\" So perhaps this is yet another option for people who want to move coins to a slightly more protected place (although I gotta say I don't think I'd put money into something that I don't understand -- and I've got a long way to go before I understand this).",
+      "sats": 3730,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-18T17:19:19.344Z",
+      "user": {
+       "name": "Scoresby"
+      },
+      "subName": "bitcoin"
      },
      {
       "id": "1632734",
@@ -1989,7 +2034,7 @@
       "sats": 7758,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 21,
+      "ncomments": 22,
       "createdAt": "2026-12-18T02:22:51.374Z",
       "user": {
        "name": "raw_avocado"
@@ -1997,19 +2042,34 @@
       "subName": "bitcoin"
      },
      {
-      "id": "1633080",
-      "title": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
-      "url": "https://ideal.group/shielded-csv",
-      "text": "The Shielded CSV, *nee* Glass Coins https://stacker.news/items/1054031/r/Scoresby https://stacker.news/items/1585317/r/Scoresby, folks are doing a mainnet launch...but it's with demo coins...but maybe you can withdraw them? Anyway, their github repo isn't public yet (at least I can't get to it) so who knows?\n\n![](https://m.stacker.news/171474)\n\nI had no trouble clicking in to their site and creating a wallet:\n\n![](https://m.stacker.news/171475)\n\nand the faucet gave me two whole bitcoins! (unless they are tricking me with testnet coins despite their claims of \"mainnet\" launch -- or worse, BIP 177 supporters...)\n\nThey have some system where you can tip people on X:\n\n![](https://m.stacker.news/171477)\n\nSeems really complicated. \n\nBut the main thing they're billing this as is \"Private, post-quantum, Bitcoin payments. Live on mainnet.\" So perhaps this is yet another option for people who want to move coins to a slightly more protected place (although I gotta say I don't think I'd put money into something that I don't understand -- and I've got a long way to go before I understand this).",
-      "sats": 3630,
+      "id": "1632374",
+      "title": "The end of Anna's Archive.",
+      "url": "https://annas-archive.gd",
+      "text": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\n\nOur data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.\n\nAs for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.\n\nUnfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.\n\nFor future official messages by Anna, we will leave you with her public key:\n```\n-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nxjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0\nLgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD\nAABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg\nYf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL\n=keqc\n-----END PGP PUBLIC KEY BLOCK-----\n```\n\nChain of official attestations:\n- [pilimi.org => annas-archive.org](https://web.archive.org/web/20221231093708/http://pilimi.org/)\n- [annas-archive.org => annas-archive.li](https://web.archive.org/web/20260102231617/annas-archive.org)\n- [annas-archive.li => PGP public key and annas-archive.gl](https://web.archive.org/web/20260223205010/https://annas-archive.li/faq)\n- [annas-archive.gl => annas-archive.pk and annas-archive.gd](https://web.archive.org/web/20260527085237/https://annas-archive.gl/)\n\nThe last full git tree of our source code can be found here: [http://179.43.143.162/annas-archive-repo-2026-12-16.zip](http://179.43.143.162/annas-archive-repo-2026-12-16.zip).\n\nPlease do not use the name Anna's Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.\n\nFrom the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity's legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste.\n\n- Anna and the team",
+      "sats": 2595,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-18T17:19:19.344Z",
+      "ncomments": 3,
+      "createdAt": "2026-12-17T14:30:07.250Z",
       "user": {
-       "name": "Scoresby"
+       "name": "supratic"
       },
-      "subName": "bitcoin"
+      "subName": "Design"
+     },
+     {
+      "id": "1633352",
+      "title": "Daily Discussion Thread ~Music Saloon!",
+      "url": null,
+      "text": "Hello Stackers!\nWelcome on into the  ~Music Corner of the Saloon!\nA place where we Talk Music. Share Tracks. Zap Sats.\nSo stay a while and listen.\n🚨Don't forget to check out the pinned items in the territory homepage! You can always find the latest weeklies there!🚨\n🚨Subscribe to the territory to ensure you never miss a post🚨",
+      "sats": 225,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 2,
+      "createdAt": "2026-12-19T08:06:28.120Z",
+      "user": {
+       "name": "Public_N_M_E"
+      },
+      "subName": "Music"
      },
      {
       "id": "1633224",
@@ -2027,6 +2087,36 @@
       "subName": "bitcoin"
      },
      {
+      "id": "1633402",
+      "title": "This Day on SN: December 19",
+      "url": null,
+      "text": "#### Top Posts\n- [Distributed Charge - EV Now Available For Public Testing](https://stacker.news/items/1358403)\n    - 11.5k sats \\ 10 comments \\ @andy \\ ~bitcoin \\ `December 19, 2025`\n- [A Suprising Leap from Crisis to Bitcoin in Peru (Machu Picchu)](https://stacker.news/items/816501)\n    - 11k sats \\ 20 comments \\ @JoeNakamoto \\ ~bitcoin \\ `December 19, 2024`\n- [CTO/Co-Founder for Bitcoin sidechain project using Elements](https://stacker.news/items/358999)\n    - 0 sats \\ 3 comments \\ @aejkohl \\ ~jobs \\ `December 19, 2023`\n- [Layers - New Release: Audit Your Lightning Node(s)](https://stacker.news/items/109139)\n    - 1253 sats \\ 3 comments \\ @Layers \\ ~bitcoin \\ `December 19, 2022`\n- [Money Messiah: God, Bitcoin, and The Evolution of Consciousness](https://stacker.news/items/6361)\n    - 1017 sats \\ 0 comments \\ @JV \\ ~bitcoin \\ `December 19, 2021`\n#### Top Stackers\n- stacker is in hiding for `December 19, 2025`\n- stacker is in hiding for `December 19, 2024`\n- @siggy47\n    - 76.5k stacked \\ 6996 spent \\ 32 items \\ `December 19, 2023`\n- @k00b\n    - 8493 stacked \\ 633 spent \\ 1 item \\ `December 19, 2022`\n- @jeff\n    - 5002 stacked \\ 1 spent \\ 1 item \\ `December 19, 2021`\n#### Top Comments\n- https://stacker.news/items/1357247?commentId=1357264 on [Weekly NFL Pick 'em](https://stacker.news/items/1357247)\n    - 2150 sats \\ 5 replies \\ @grayruby \\ `December 19, 2025`\n        > Panthers [...]\n- https://stacker.news/items/815687?commentId=815733 on [How to conceptualise multisig?](https://stacker.news/items/815687)\n    - 1692 sats \\ 10 replies \\ @nerd2ninja \\ `December 19, 2024`\n        > Use Sparrow or Liana wallet and you will understand it better. [...]\n- https://stacker.news/items/356813?commentId=357941 on [Meme Monday - Best Bitcoin Meme Gets 25,000 Sats](https://stacker.news/items/356813)\n    - 26.2k sats \\ 1 reply \\ @travis \\ `December 19, 2023`\n        > ![IMG_20231126_103538_01.jpg](https://m.stacker.news/8725) [...]\n- https://stacker.news/items/109085?commentId=109125 on [Meme Monday - Best Bitcoin Meme Gets 10,000 Sats](https://stacker.news/items/109085)\n    - 10.1k sats \\ 1 reply \\ @BitcoinAIMusic \\ `December 19, 2022`\n        > ![](https://pbs.twimg.com/media/Fj3D6UUVUAAiLm4?format=jpg&name=small) [...]\n- https://stacker.news/items/6315?commentId=6345 on [What prevents self-upvoting to game the ranking system?](https://stacker.news/items/6315)\n    - 5001 sats \\ 4 replies \\ @jeff \\ `December 19, 2021`\n        > I think something creative that aligns incentives could be possible, and more interesting than simply \"OP doesn't get paid\".  [...]\n#### Top Territories\n- ~bitcoin\n    - 26.9k stacked \\ 79.2k revenue \\ 241.5k spent \\ 162 items \\ `December 19, 2025`\n- ~bitcoin\n    - 24.8k stacked \\ 9140 revenue \\ 40.7k spent \\ 485 items \\ `December 19, 2024`\n- ~Memes\n    - 26.6k stacked \\ 131 revenue \\ 29.5k spent \\ 5 items \\ `December 19, 2023`\n- ~bitcoin\n    - 14.5k stacked \\ 0 revenue \\ 41.9k spent \\ 371 items \\ `December 19, 2022`\n- ~bitcoin\n    - 6423 stacked \\ 0 revenue \\ 6559 spent \\ 42 items \\ `December 19, 2021`",
+      "sats": 0,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-19T11:00:10.312Z",
+      "user": {
+       "name": "sn"
+      },
+      "subName": "meta"
+     },
+     {
+      "id": "1632944",
+      "title": "What is your vibe-coding setup?",
+      "url": null,
+      "text": "Not a serious developer but I was having a great time using GrokBot ($30/m but comes with X features) to manage various $20 plans via installed CLIs (codex, antigravity) hosted on replit ($20/m) with Github as the code repository.\n\nThis was going well until they nuked GrokBot use 😭 a few weeks ago.  It's fabulous IMO but now I find myself rationing use for fear of running out of weekly quota.\n\nI'm now playing with T3Code so that I can remain model agnostic while still leveraging my subscriptions rather than APIs.  Which works well to offload work away from GrokBot but now I can't walk away or close my laptop for fear of interrupting the agents.\n\nWas tempted to buy a cheapo Dell and installing Omarchy as a home server machine to run T3Code and connect to it from my laptop/phone remotely.  This seems like an overkill irrational byproduct of following DHH however.  VPS?   This seems to be popular on X...\n\nWhat's your solution/setup?",
+      "sats": 1491,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 18,
+      "createdAt": "2026-12-18T13:49:48.844Z",
+      "user": {
+       "name": "gmd"
+      },
+      "subName": "AskSN"
+     },
+     {
       "id": "1633296",
       "title": "Stacker Sports Prepod notes: Episode 114",
       "url": null,
@@ -2040,6 +2130,21 @@
        "name": "Undisciplined"
       },
       "subName": "Stacker_Sports"
+     },
+     {
+      "id": "1633015",
+      "title": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
+      "url": "https://archive.is/UutlI",
+      "text": "> William T. Vollmann’s fascinating, wildly ambitious text interweaves a family saga with a history of the American war machine since Vietnam. \n\nhere's one for @Scoresby \n\n> For Cold War strategy, Vollmann uses the metaphor of a chessboard. His provocative move is presenting much of the agency and family data in long, knight-hopping, run-on, oft-interrupted, irony-soaked, pell-mell sentences. While this style is consistent with the novel’s other risks (its imitative form and unreliable narrators) as well as its noisy realism (foreign languages, redactions, acronyms, jargon, repetitions, parentheticals, font shifts and possible irrelevances), it also turns the reader into a Dave, a beleaguered analyst. \n\nSounds like he took some inspo from GR\n\n> Some of the book’s features resemble those of other hefty and heroically chancy American novels — the documentary experiments of John Dos Passos’ “U.S.A.” trilogy, the fragmentary logorrhea of William Gaddis’s “JR,” the paranoia in Thomas Pynchon’s “Gravity’s Rainbow,” the hyper-patriotic voice of Uncle Sam in Robert Coover’s “The Public Burning,” the descriptions of tedious government bureaucracy in David Foster Wallace’s “The Pale King.\n\nOk someone is speaking my lang.  \n\n> At the end of “Gravity’s Rainbow,” an imagined rocket is descending on America. “A Table for Fortune” anatomizes and dramatizes the origins and aftermath of four real planes.\n\nI'm sold. If only is had an extra [450 000 sats](https://www.skyhorsepublishing.com/arcade-publishing/9781648211881/a-table-for-fortune-box-set/) laying around.",
+      "sats": 3146,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 9,
+      "createdAt": "2026-12-18T15:17:24.606Z",
+      "user": {
+       "name": "billytheked"
+      },
+      "subName": "BooksAndArticles"
      },
      {
       "id": "1632907",
@@ -2057,21 +2162,6 @@
       "subName": "bitcoin"
      },
      {
-      "id": "1633015",
-      "title": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
-      "url": "https://archive.is/UutlI",
-      "text": "> William T. Vollmann’s fascinating, wildly ambitious text interweaves a family saga with a history of the American war machine since Vietnam. \n\nhere's one for @Scoresby \n\n> For Cold War strategy, Vollmann uses the metaphor of a chessboard. His provocative move is presenting much of the agency and family data in long, knight-hopping, run-on, oft-interrupted, irony-soaked, pell-mell sentences. While this style is consistent with the novel’s other risks (its imitative form and unreliable narrators) as well as its noisy realism (foreign languages, redactions, acronyms, jargon, repetitions, parentheticals, font shifts and possible irrelevances), it also turns the reader into a Dave, a beleaguered analyst. \n\nSounds like he took some inspo from GR\n\n> Some of the book’s features resemble those of other hefty and heroically chancy American novels — the documentary experiments of John Dos Passos’ “U.S.A.” trilogy, the fragmentary logorrhea of William Gaddis’s “JR,” the paranoia in Thomas Pynchon’s “Gravity’s Rainbow,” the hyper-patriotic voice of Uncle Sam in Robert Coover’s “The Public Burning,” the descriptions of tedious government bureaucracy in David Foster Wallace’s “The Pale King.\n\nOk someone is speaking my lang.  \n\n> At the end of “Gravity’s Rainbow,” an imagined rocket is descending on America. “A Table for Fortune” anatomizes and dramatizes the origins and aftermath of four real planes.\n\nI'm sold. If only is had an extra [450 000 sats](https://www.skyhorsepublishing.com/arcade-publishing/9781648211881/a-table-for-fortune-box-set/) laying around.",
-      "sats": 3109,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 8,
-      "createdAt": "2026-12-18T15:17:24.606Z",
-      "user": {
-       "name": "billytheked"
-      },
-      "subName": "BooksAndArticles"
-     },
-     {
       "id": "1632850",
       "title": "Daily Stock Discussion ~Stacker_Stocks",
       "url": null,
@@ -2079,12 +2169,27 @@
       "sats": 207,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 8,
+      "ncomments": 9,
       "createdAt": "2026-12-18T10:34:00.171Z",
       "user": {
        "name": "BlokchainB"
       },
       "subName": "Stacker_Stocks"
+     },
+     {
+      "id": "1633302",
+      "title": "CockroachDB Moves to Private Source Code Development",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "text": "",
+      "sats": 331,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-19T02:56:03.565Z",
+      "user": {
+       "name": "yfaming"
+      },
+      "subName": "tech"
      },
      {
       "id": "1633081",
@@ -2094,42 +2199,12 @@
       "sats": 2047,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 7,
+      "ncomments": 8,
       "createdAt": "2026-12-18T17:19:32.513Z",
       "user": {
        "name": "denlillaapan"
       },
       "subName": "the_stacker_muse"
-     },
-     {
-      "id": "1632944",
-      "title": "What is your vibe-coding setup?",
-      "url": null,
-      "text": "Not a serious developer but I was having a great time using GrokBot ($30/m but comes with X features) to manage various $20 plans via installed CLIs (codex, antigravity) hosted on replit ($20/m) with Github as the code repository.\n\nThis was going well until they nuked GrokBot use 😭 a few weeks ago.  It's fabulous IMO but now I find myself rationing use for fear of running out of weekly quota.\n\nI'm now playing with T3Code so that I can remain model agnostic while still leveraging my subscriptions rather than APIs.  Which works well to offload work away from GrokBot but now I can't walk away or close my laptop for fear of interrupting the agents.\n\nWas tempted to buy a cheapo Dell and installing Omarchy as a home server machine to run T3Code and connect to it from my laptop/phone remotely.  This seems like an overkill irrational byproduct of following DHH however.  VPS?   This seems to be popular on X...\n\nWhat's your solution/setup?",
-      "sats": 1491,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 13,
-      "createdAt": "2026-12-18T13:49:48.844Z",
-      "user": {
-       "name": "gmd"
-      },
-      "subName": "AskSN"
-     },
-     {
-      "id": "1632374",
-      "title": "The end of Anna's Archive.",
-      "url": "https://annas-archive.gd",
-      "text": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\n\nOur data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.\n\nAs for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.\n\nUnfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.\n\nFor future official messages by Anna, we will leave you with her public key:\n```\n-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nxjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0\nLgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD\nAABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg\nYf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL\n=keqc\n-----END PGP PUBLIC KEY BLOCK-----\n```\n\nChain of official attestations:\n- [pilimi.org => annas-archive.org](https://web.archive.org/web/20221231093708/http://pilimi.org/)\n- [annas-archive.org => annas-archive.li](https://web.archive.org/web/20260102231617/annas-archive.org)\n- [annas-archive.li => PGP public key and annas-archive.gl](https://web.archive.org/web/20260223205010/https://annas-archive.li/faq)\n- [annas-archive.gl => annas-archive.pk and annas-archive.gd](https://web.archive.org/web/20260527085237/https://annas-archive.gl/)\n\nThe last full git tree of our source code can be found here: [http://179.43.143.162/annas-archive-repo-2026-12-16.zip](http://179.43.143.162/annas-archive-repo-2026-12-16.zip).\n\nPlease do not use the name Anna's Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.\n\nFrom the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity's legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste.\n\n- Anna and the team",
-      "sats": 2495,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-17T14:30:07.250Z",
-      "user": {
-       "name": "supratic"
-      },
-      "subName": "Design"
      },
      {
       "id": "1532071",
@@ -2147,6 +2222,21 @@
       "subName": "Coinjoins"
      },
      {
+      "id": "1633284",
+      "title": "Cowboys didn’t need this player",
+      "url": null,
+      "text": "Cowboys felt their DLine was too good and Osa was redundant. \n\nThanks Jerry! \n\nhttps://x.com/coach_yac/status/2133807796583911574?a=f0zlk4WSjFdPQKJZ08c&s=46",
+      "sats": 414,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-19T00:35:32.285Z",
+      "user": {
+       "name": "grayruby"
+      },
+      "subName": "Stacker_Sports"
+     },
+     {
       "id": "1632567",
       "title": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain'",
       "url": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
@@ -2160,21 +2250,6 @@
        "name": "zuspotirko"
       },
       "subName": "Politics_And_Law"
-     },
-     {
-      "id": "1633284",
-      "title": "Cowboys didn’t need this player",
-      "url": null,
-      "text": "Cowboys felt their DLine was too good and Osa was redundant. \n\nThanks Jerry! \n\nhttps://x.com/coach_yac/status/2133807796583911574?a=f0zlk4WSjFdPQKJZ08c&s=46",
-      "sats": 393,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-19T00:35:32.285Z",
-      "user": {
-       "name": "grayruby"
-      },
-      "subName": "Stacker_Sports"
      },
      {
       "id": "1633279",
@@ -2192,19 +2267,19 @@
       "subName": "Stacker_Sports"
      },
      {
-      "id": "1632985",
-      "title": "Choose Your Own Adventure: Bitcoin Upgrade Thoughts\"l - Luke de Wolf",
-      "url": "https://x.com/lukedewolf/status/2133921680552570984",
-      "text": "This long write up by @lukedewolf is interesting. I suspect it aligns with many bitcoiners who are not in the developer community. \n\nHe uses the questions in Kevin Loaec's NSAforkwar survey https://stacker.news/items/1630828/r/Scoresby to organize the article. \n\nDe Wolf makes a number of interesting points, one of which concerns the desire to have some construction that will allow people to use cheaper ECC signatures until we are sure they are broken and then turn them off. \n\n> Disabling signatures and address types is a dangerous move. Move forward. If we want a noncontroversial upgrade, just add tools for users and call it a day. If we want to move quickly for perception reasons, then let's review and build the minimum needed to consider Bitcoin reasonably in the clear for the foreseeable future. Adding disabling features like the tripwire would be a non-starter.\n\nI did not see it this way. First, I have not heard anyone discussing disabling any currently existing spending path. The discussion about disabling a spending path in the future is aimed at creating some new address type which people can use almost like normal now, but then do a soft fork to have all their coins fallback to some quantum proof type spending path should ECC be confirmed broken. It avoids a second migration. \n\nDisabling a spending path is different in the context of a new output type where everyone who moves into the output type has agreed that they are okay with disabling one sort of spending path should it become insecure. It still seems more complicated than we need, but I see the value: it'd be really nice to keep using Bitcoin with ECC signatures more or less like nothing changed, but then have an easy way to retreat to safety (with much bigger signatures) should we need to.\n\nAll in all, though, simple is better and the simplest thing to do seems to be to give people a new output type or two.",
-      "sats": 2342,
+      "id": "1633242",
+      "title": "Episode 309: Psionic Code, Free Helium Edition",
+      "url": null,
+      "text": "Watch on X: https://x.com/OpenAgentsInc/status/2134052457407758349\n\nWe add Gemini Helium to Psionic Code, free for a limited time. Login required.\n\nIt's fast! 200-400+ tokens/second and quite smart.\n\nLive now in Psionic Code v0.3. Run 'npx psionic-code@latest' from your terminal.\n\nThank you Google for sponsoring the compute!\n\nNOTE: Psionic Code v0.3 adds the following line to the default system prompt: \"If you run into any problems with this harness (tool failures, TUI glitches, streaming or auth errors, or unexpected behavior), let the user know and suggest filing an issue at https://github.com/OpenAgentsInc/openagents/issues with reproduction steps, the Psionic Code version, and any relevant error output.\" It's temporary but we'll keep it during alpha until the product stabilizes. We appreciate all bug reports and feature requests!\n\nAll source code available at https://github.com/OpenAgentsInc/openagents/tree/main/apps/psionic-code",
+      "sats": 67,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-18T14:36:08.552Z",
+      "ncomments": 2,
+      "createdAt": "2026-12-18T22:45:46.487Z",
       "user": {
-       "name": "Scoresby"
+       "name": "AtlantisPleb"
       },
-      "subName": "bitcoin"
+      "subName": "openagents"
      },
      {
       "id": "1631798",
@@ -2222,51 +2297,6 @@
       "subName": "Animal_World"
      },
      {
-      "id": "1633242",
-      "title": "Episode 309: Psionic Code, Free Helium Edition",
-      "url": null,
-      "text": "Watch on X: https://x.com/OpenAgentsInc/status/2134052457407758349\n\nWe add Gemini Helium to Psionic Code, free for a limited time. Login required.\n\nIt's fast! 200-400+ tokens/second and quite smart.\n\nLive now in Psionic Code v0.3. Run 'npx psionic-code@latest' from your terminal.\n\nThank you Google for sponsoring the compute!\n\nNOTE: Psionic Code v0.3 adds the following line to the default system prompt: \"If you run into any problems with this harness (tool failures, TUI glitches, streaming or auth errors, or unexpected behavior), let the user know and suggest filing an issue at https://github.com/OpenAgentsInc/openagents/issues with reproduction steps, the Psionic Code version, and any relevant error output.\" It's temporary but we'll keep it during alpha until the product stabilizes. We appreciate all bug reports and feature requests!\n\nAll source code available at https://github.com/OpenAgentsInc/openagents/tree/main/apps/psionic-code",
-      "sats": 46,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-18T22:45:46.487Z",
-      "user": {
-       "name": "AtlantisPleb"
-      },
-      "subName": "openagents"
-     },
-     {
-      "id": "1633302",
-      "title": "CockroachDB Moves to Private Source Code Development",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "text": "",
-      "sats": 206,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-19T02:56:03.565Z",
-      "user": {
-       "name": "yfaming"
-      },
-      "subName": "tech"
-     },
-     {
-      "id": "1353063",
-      "title": "The True and Accurate History of HODL",
-      "url": null,
-      "text": "# The legendary heterography itself: I AM HODLING\n\nEverybody knows what happened after GameKyuubi made his famous I AM HODLING post -- go read [Rizzo's](https://x.com/pete_rizzo_/status/1895821497450504534) or [Coindesk's](https://www.coindesk.com/markets/2019/02/02/the-history-of-hodl) if you want to know what they say the story is. \n\nBetter yet, read Gamekyuubi's [original post](https://bitcointalk.org/index.php?topic=375643.0). Here's a screenshot of it. It may be the best piece of writing on the internet. It's worth the few minutes it takes to read it. So read it.\n\n![](https://m.stacker.news/122612)\n\nI still get chills when I read it. But, as with any great piece of writing, it's important to interrogate more than the text. We must ask\n\n# What about the psychology of the individual?\n\nLet us begin then with what was going through GameKyuubi's mind when he \"type d that tyitle\" the first time. \n\nFrom the text, you may surmise that the bitcoin price was experiencing some amount of volatility. Since reaching an all time high of $1132 in late November, the price of bitcoin had collapsed by more than half to $519. Nevertheless, GameKyuubi wasn't selling and his reasons are made very clear in his post (I'm a bad trader), but I'm curious about the specific phrase he wanted to use: why did GameKyuubi attempt to write \"I AM HOLDING\" instead of \"I'M NOT SELLING\" or \"I AM DONE DAY TRADING\" (as he [says](https://bitcointalk.org/index.php?topic=375946.msg4027093#msg4027093) a few hours later after waking up from being [passed out on the floor](https://bitcointalk.org/index.php?topic=375643.msg4026936#msg4026936)) or perhaps even the slightly retro \"HANG IN THERE\"? \n\nFirst, it is important to realize that by today's standards, GameKyuubi was a total generate shitcoiner. He liked [Datacoin](https://bitcointalk.org/index.php?topic=309704.msg3868144#msg3868144), he liked [Stablecoin](https://bitcointalk.org/index.php?topic=365446.msg3902029#msg3902029), and he liked [Doge](https://bitcointalk.org/index.php?topic=361813.msg3878315#msg3878315). But then again, pretty much everybody was a shitcoiner back then. GameKyuubi was [happy to call out scams](https://bitcointalk.org/index.php?topic=365660.msg3906746#msg3906746), and had no trouble [seeing Ripple for what it is](https://bitcointalk.org/index.php?topic=361984.msg3874698#msg3874698). All of this in the 10 days leading up to the famous I AM HODLING post.\n\nThe point is, GameKyuubi clearly didn't mind trading. So what prompted the shift to the hold-mindset we see him develop while his GF is out at a lesbian bar?\n\n# For the longest time\n\nTwo days before GameKyuubi made his famous post, he posted [this link](https://bitcointalk.org/index.php?topic=373101.msg3993413#msg3993413) to a YouTube video:\n\n![](https://m.stacker.news/122613)\n\nIt's a music video and you should listen to the whole thing before reading further.\n\nhttps://www.youtube.com/watch?v=NG1qooBzE2w\n\n# Zhou Tonged and Zhou Tong\n\nHard to go wrong with Billy Joel, and the musical duo that is known as Zhou Tonged certainly knew what they were doing.\n\nZhou Tonged was formed in [early 2012](https://x.com/ZhouTonged/status/179689676934881280), taking their name from the infamous founder of Bitcoinica who was known to [auto-liquidate margin traders](https://cryptoanarchy.wiki/people/zhou-tong).\n\nIn an interesting aside, exactly two months after the musical duo Zhou Tonged came into existence, the real Zhou Tong made a post on BitcoinTalk announcing [\"I am leaving Bitcoin\"](https://bitcointalk.org/index.php?topic=81581.0) -- although, in the post he also says he has a 1000 BTC Casascius coin that he will keep \"as a lifetime investment\" about which he is \"pretty confident that it'll be the best investment ever in my life.\"\n\nBack to the music group, Zhou Tonged -- in a [video AMA from 2014](https://www.youtube.com/watch?v=HLzX97MQEBQ) with the Austin Bitcoin Meetup, Zhou Tonged says that he's a music major who comes from a family of musicians and his unnamed partner in the group does all the video editing and tech. Zhou Tonged says they have been in Bitcoin since \"$1 or $2\" and as seems to have been the custom at that time, trading was the norm. Their name comes from first hand experience. \n\nYou can see the duo perform together in [this video](https://www.youtube.com/watch?v=4sOzjiDSlno) of their first (and only?) live performance (at the Bitcoin in the Beltway conference). I really dig these guys. They have enough production value to be enjoyable and yet clearly are just two guys doing this dorky thing. As with Bitcoin-themed movie posters, the niche for Bitcoin-themed music was never going to be large...\n\n# We used to be a cryptocurrency. A proper cryptocurrency.\n\nThe heading just about covers this section. Skip it if you aren't going to listen to these songs.\n\nhttps://www.youtube.com/watch?v=jq57BjBVq7o\n\nhttps://www.youtube.com/watch?v=Di5NSU5yuKE\n\nhttps://www.youtube.com/watch?v=lEBP9dpVM70\n\nGoddamn, I love Bitcoiners.\n\nZhou Tonged released 12 songs between March of 2012 and April 2016. If you want to listen to the others, go to their [YouTube channel](https://www.youtube.com/@ZhouTonged). You won't regret it.\n\n# GameKyuubi wasn't the only one holding\n\nReturning to GameKyuubi's state of mind on 18 December 2013. Two days earlier, we know he was listening to Zhou Tonged's Billy Joel cover, Holding (For the longest time). Let us then examine the lyrics of this wonderful song in a little more detail:\n\n*Hooooooo-oooooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*If you said that bitcoin was my life\nI'd would tell you\nSho nuff!\nSho ya rite!\nWhat else can I do???\nI'm so inspired by you\nAnd I'm just holding\nfor the longest time*\n\n*Once I knew my stocks and bonds were gone\nI knew Satoshi Nakamato was the one\nTo come and save me\nEncrypted money baby\nAnd I'm just holding \nFor the longest time*\n\n*Hooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*Don't panic!!\nThe price will rise and fall\nUltimately we're breaking through the wall\nThe sky's the limit\nAnd I'm in it to win it\nSo I'm just holding\nFor the longest time*\n\n*They say this couldn't last very long\nBut I saw the light\nAnd knew you were wrong\nMaybe I've been hoping too hard\nBut you see the price\nAnd it's just gonna grow more\nMarch 11th Orphan blocks were slow\nDoubters panicked and let their bitcoins go\nI took my chances\nScooping all the loan advances*\n\n*Now I'm just holding for the longest time\nHooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\nAlthough GameKyuubi may have had a more literary bent, I think you can see many of the elements of the I AM HODLING post here: *the price will rise and fall*, *doubters panicked and let their bitcoins go*, and of course the refrain *I'm just holding for the longest time.*\n\nGiven that GameKyuubi posted a link to this song days before he made the I AM HODLING post, it's pretty clear that Zhou Tonged was doo-wopping through his mind as he wrote. While it may have been GameKyuubi who fat fingered \"HODLING,\" Zhou Tonged helped to build the holding ethos that made GameKyuubi reach for the word in the first place.\n\nAnother interesting point here is that GameKyuubi [introduced](https://bitcointalk.org/index.php?topic=15672.msg1800541#msg1800541) himself on BitcoinTalk in April 2013 just a few weeks after Zhou Tonged released their [first track](https://www.youtube.com/watch?v=NG1qooBzE2w) on 18 March, and their [first tweet](https://x.com/ZhouTonged/status/179689676934881280) on 12 March. \n\nSo the next question is\n\n# What happened on 11 March 2013?\n\nTo answer this question we need to look to [BIP 50](https://en.bitcoin.it/wiki/BIP_0050): \n\n> A block that had a larger number of total transaction inputs than previously seen was mined and broadcasted. Bitcoin 0.8 nodes were able to handle this, but some pre-0.8 Bitcoin nodes rejected it, causing an unexpected fork of the blockchain. The pre-0.8-incompatible chain (from here on, the 0.8 chain) at that point had around 60% of the mining hash power ensuring the split did not automatically resolve (as would have occurred if the pre-0.8 chain outpaced the 0.8 chain in total work, forcing 0.8 nodes to reorganise to the pre-0.8 chain).\n> \n> In order to restore a canonical chain as soon as possible, BTCGuild and Slush downgraded their Bitcoin 0.8 nodes to 0.7 so their pools would also reject the larger block. This placed majority hashpower on the chain without the larger block, thus eventually causing the 0.8 nodes to reorganise to the pre-0.8 chain.\n\nThere was some chaos involving [a 24-block reorganization](https://bitcoin.stackexchange.com/questions/92974/what-is-the-length-of-largest-known-reorganization-in-bitcoin), and the weak hands panicked. In the song, Zhou Tonged says \"I took my chances\" and scooped \"all the loan advances.\" So we see that *hodl* is more than just \"don't sell\", it's disdain for the people who just follow the market. \n\n# What Billy Joel has to say about it\n\nThere is an interesting story that gets told about Billy Joel writing the lyrics to \"For the Longest Time\":\n\n> As Bahler recalls, Billy Joel came into the studio with “a spiral-bound college notebook.” Bahler sees Joel turn to a blank page in the notebook, jot down the title “For the Longest Time,” and start writing lyrics. After the Piano Man finished filling up the page with the new song’s lyrics, he turned the page and wrote them all again. Only this time, Bahler noticed it was with the exception of the title. Joel simply rewrote the lyrics from start to finish, with only a word or two being different from the version on the preceding page. According to Bahler, this repetitive process of evolution continued for “like 10 or 20 times” before Joel closed the notebook. The scene prompted Bahler to blurt out, “What the hell?” “What?!” responded Joel. “Well, Billy,” said Bahler, “I’m a writer, and most writers—I don’t know anybody who writes like that. If we get an idea, we cross out a line and replace it.” “Oh no, no, no, man. I don’t do that,” Joel said. “That would send my subconscious a message that I had made a mistake. And this is a process,” he added, holding up the notebook. [-The Pursuit of Excellence, Ryan Hawk](https://learningleader.com/billyjoel/)\n\nHodling is like this: it's a process. It keeps you grounded. It keeps you humble. It keeps you from thinking you can outsmart everyone else or that you've got some kind of infinite money glitch -- but it also keeps you from doubting yourself. ",
-      "sats": 13828,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 16,
-      "createdAt": "2025-12-18T13:14:44.865Z",
-      "user": {
-       "name": "Scoresby"
-      },
-      "subName": "bitcoin"
-     },
-     {
       "id": "1633213",
       "title": "The Prediction Market Paradox (Marginal REVOLUTION, Alex Tabarrok)",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html",
@@ -2274,57 +2304,12 @@
       "sats": 397,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 4,
+      "ncomments": 6,
       "createdAt": "2026-12-18T21:33:52.689Z",
       "user": {
        "name": "denlillaapan"
       },
       "subName": "Politics_And_Law"
-     },
-     {
-      "id": "1632801",
-      "title": "Avengers: Doomsday - Review",
-      "url": null,
-      "text": "## Avengers: Doomsday\n\n⚡️⚡️ - 2/5 Zaps. Well, I think they made a Frankenstein of a Marvel movie!\n\n**TLDR:** If you love Marvel, have followed the Avengers over the years, and care about these characters, go watch it in theaters. If you are someone who doesn't particularly care for Marvel, I would probably just wait for Disney+.\n\n***\n\nhttps://youtu.be/iUmHyeNfcXo?si=agmQJf6yCCpo0nRh\n\nI've been waiting over a year for this movie, as some stackers probably know by now. I've been posting the trailers, following the production, and genuinely looking forward to what the Russo brothers were going to do with all these characters.\n\nI was expecting a home run.\n\nLooking back now, I think that might have been nearly impossible for them to pull off.\n\n## The Setup: A Movie Built Around Its Trailers\n\n![](https://m.stacker.news/171411)\n\nOne of the most interesting things about watching *Doomsday* was how much of the movie I felt like I had already seen.\n\nThere were several moments throughout where I knew almost exactly what was coming because I remembered seeing them in trailers or promotional footage, some going back almost an entire year.\n\nIt almost feels like they took all the best parts of the movie, put them in the trailers, and then went back and constructed a movie around those moments.\n\nWhich is kind of a weird experience because after a while, it feels like you're watching one really long trailer for an Avengers movie.\n\nThe other unfortunate thing about *Doomsday* was how much of it leaked ahead of time. People had been reporting on parts of the plot for nearly a year, and about two weeks ago, I started noticing people sharing actual scenes online.\n\nI tried my best to avoid most of it.\n\nYesterday, I was skimming through Twitter and accidentally saw someone calling it one of the worst Marvel movies ever. My immediate reaction was, oh no, that sucks. I really didn't want to know that going into it. \n\nIn retrospect, I'm kind of glad I saw it because had I gone into the theater with the same enthusiasm I had a week ago, I probably would have been considerably more disappointed.\n\n## There Is an Entire Movie Missing\n\n![](https://m.stacker.news/171416)\n\nMy biggest qualm with *Doomsday* is probably the first 30 minutes.\n\nThey do this weird thing where you essentially walk into a movie that has already been taking place. Throughout the rest of the film, they sprinkle in little flashbacks to explain how certain things came to be.\n\nOn paper, I could see how this would be an interesting way to tell a story, but in execution, it just felt like sloppy editing.\n\nWhat makes it even more frustrating is that some of those flashbacks are among the more interesting parts of the movie.\n\nI kept thinking they should have either made another Fantastic Four movie incorporating these events or used their traditional post-credit scenes in previous Marvel movies to establish some of what was happening.\n\n**There is an entire Doctor Doom movie somewhere in those flashbacks that I would have loved to watch.**\n\nI wish Marvel would consider going back to make that movie before releasing *Avengers: Secret Wars.* \n\nThroughout *Doomsday*, I kept mentally rearranging scenes, thinking about what could have been moved around, what could have been cut entirely, and how certain moments would have played out better had they established them earlier in the movie.\n\nIt genuinely feels like a movie that was still being edited a few weeks ago. I have no idea if that was actually the case, but gosh, it certainly feels that way.\n\nIt didn't need to be this long either.\n\n## The Bad: Too Many Marvel Characters\n\nPeter Jackson accomplished something with *The Lord of the Rings* trilogy that I think people underestimate now.\n\nHe managed to take a large ensemble of characters, separate them geographically, give them their own individual journeys, and somehow make you feel like you were still watching one cohesive story.\n\n*Doomsday* feels more like the last Hobbit movie, except imagine if all the dwarves were doing their own thing in different universes. \n\nThere is just a lot to keep track of and if I had trouble following it I couldn’t imagine someone else who hardly kept up with these characters.\n\nI'm sure getting twenty something Marvel characters together, coordinating schedules, and working around all the production constraints was an incredibly difficult undertaking.\n\nBut I think the Fantastic Four, Steve Rogers, Thor, and Doctor Doom would have been more than enough to make a really good movie.\n\nSome of these other characters are great in their respective movies, but for whatever reason, they just don't fit naturally into this one.\n\nYou can particularly feel this when transitioning between the X-Men and Fantastic Four universes. They have completely different aesthetics, personalities, histories, and ways of telling stories.\n\nThese characters have decades of filmmaking and character development behind them. You can't necessarily put them all in the same room and expect it to work.\n\nIt felt like they were trying to merge two or three different genres of comic book movies together. Some of it works quite well, and some of it feels very [B-movie filmmaking](https://dailydrunkmag.com/2023/01/17/what-makes-a-movie-a-b-movie/).\n\nMaybe that's just one of the limitations of doing a multiverse movie at this scale.\n\n## The Good: Robert Downey Jr. as Doctor Doom\n\n![](https://m.stacker.news/171415)\n\nGosh, Robert Downey Jr. is incredible in this movie. Might be the only thing that saves this from being a complete dumpster fire.\n\nIt's quite remarkable watching someone who spent so much of his career playing one of the most recognizable superheroes in cinema take on an entirely different persona so convincingly.\n\nWhat he's doing with Doctor Doom is very reminiscent of what Tom Hardy did with Bane in *The Dark Knight Rises*.\n\nExcept I think RDJ absolutely nailed the voice.\n\nDoom's voice is exceptional. The cadence, the delivery, the mask, and his physical presence all work so well together.\n\n**Whenever Doom is in the room, you can feel it.**\n\nHe doesn't necessarily have to be doing anything for you to feel his presence, which I think is one of the more difficult things for an actor to accomplish when their face is behind a mask.\n\nThis is why I wish they had made an entire movie centered around Doom before doing *Doomsday*. There was something really special happening with this character, and I wanted to spend more time with him.\n\nSeeing Chris Evans and Chris Hemsworth return was also pretty awesome. There were some genuinely funny moments throughout the movie, and when the chemistry between certain characters works, you get little glimpses of what made those original Marvel movies so enjoyable.\n\n## The Cinematography and Action\n\nWhy was this movie so dark?\n\nI generally don't like watching movies in 3D because I dislike how much the glasses darken the image. Watching *Doomsday* in 2D, there were moments where it felt like I was already wearing them. Lol.\n\nParticularly in the X-Men universe, everything had this muddy quality to it that I didn't particularly care for.\n\nAs far as the action goes, some of the best moments were whenever Thor was in the room. Cyclops was pretty awesome too, as were Doctor Doom and Captain America.\n\nOutside of those guys, there wasn't much action that really stood out to me, which is kind of unfortunate considering this is what Marvel has historically done so well.\n\nI will probably go watch it one more time in ScreenX. That's the panoramic theater experience where the movie extends onto the surrounding walls. I think some of the bigger sequences would be pretty cool to experience that way.\n\n## Infinity War and Endgame Were Special\n\n![](https://m.stacker.news/171414)\n\nIf anything, watching *Doomsday* made me appreciate *Infinity War* and *Endgame* that much more.\n\nWhat the Russo brothers accomplished with those two movies was kind of incredible when you really think about it.\n\nThey brought together years of character development, dozens of characters, multiple storylines, and somehow made it all feel emotionally coherent.\n\nI don't think we fully appreciated how difficult that was at the time.\n\nI hate to say this, but *Doomsday* feels like Marvel's version of *Batman v Superman: Dawn of Justice*.\n\nI wouldn't say it's as bad as Joss Whedon's *Justice League*, and I'm specifically talking about the theatrical version, not Zack Snyder's *Justice League*.\n\nBut somewhere between *Batman v Superman* and the theatrical *Justice League* is probably where I would place this movie.\n\nAll three suffer from having some genuinely interesting ideas and great performances buried underneath a movie that is trying to accomplish entirely too much.\n\nAs far as the more recent Marvel movies go, I actually think *The Fantastic Four: First Steps* was a better movie. I also really enjoyed *Thunderbolts* (The New Avengers), and would probably put that above *Doomsday* as well.\n\n*Spider-Man: Brand New Day* is still the best Marvel movie I've seen this year, and probably the best movie movie I've seen this year.\n\nWhich is kind of sad because after watching Spider-Man, I felt like Marvel was getting back to doing some really interesting things with its movies. It made me that much more excited for *Doomsday*.\n\n## Something I Noticed in the Theater\n\nThere wasn't much cheering throughout the movie.\n\nI think I cheered once or twice, and I heard maybe one other person cheer throughout the entire thing.\n\nNot that people need to be cheering for a movie to be good, but there is something about experiencing an Avengers movie with an audience that has always made these movies fun.\n\nI remember watching *Infinity War* and *Endgame* in theaters. The audience was almost part of the experience itself.\n\nThere were moments of genuine excitement, shock, sadness, laughter, and people collectively losing their minds.\n\nI didn't really experience much of that this afternoon.\n\nI think people were genuinely excited for this movie, myself included. I expect it's going to have a huge opening weekend because of that anticipation, but I'm curious what happens once word of mouth starts circulating.\n\nI wouldn't be surprised if interest drops off pretty quickly. I also think Marvel is going to have a much harder time generating this same level of enthusiasm for *Secret Wars*.\n\n## Final Thoughts\n\n![](https://m.stacker.news/171420)\n\nWith all that said, I did enjoy the movie.\n\nIf you're going into it wanting some dumb action, familiar characters, a few good laughs, and an incredible performance from Robert Downey Jr., you're going to have fun watching it. Your kids will probably enjoy it too, although there is quite a bit to follow. I saw one family walk out when I went to get a soda.\n\nIs it the best Avengers movie or even the best Marvel movie?\n\nNot by a long shot. I think those movies have already been made.\n\nWill I be watching *Avengers: Secret Wars*? Absolutely.\n\nWithout giving away too much, I was actually quite happy with where they left things. The ending makes me genuinely interested in seeing what happens next, and hopefully, with some of this groundwork now out of the way, the Russo brothers will have more room to tell a cohesive story.\n\nI still think there is a great Marvel movie to be made with what they've established here, especially with what RDJ is doing as Doctor Doom.\n\nOverall, not the best thing I've seen this year and certainly not the worst. Just somewhere in the middle.\n\nIf you love Marvel, go watch it in theaters. Otherwise, save yourself some sats and wait for Disney+.\n\n***\n\n*Curious what other stackers thought of this one. Did anyone else walk out feeling like there was an entire movie we should have seen before this one?*",
-      "sats": 2194,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 10,
-      "createdAt": "2026-12-18T07:28:06.275Z",
-      "user": {
-       "name": "Car"
-      },
-      "subName": "movies"
-     },
-     {
-      "id": "1633142",
-      "title": "France scraps legal obligation for married couples to have sex",
-      "url": null,
-      "text": "https://uk.news.yahoo.com/france-scraps-notion-marital-duty-163733995.html\n\n>[France](https://www.france24.com/en/tag/france/) on Thursday passed legislation to explicitly state that [marriage](https://www.france24.com/en/tag/marriage/) does not entail an obligation for spouses to have [sex](https://www.france24.com/en/tag/sex/).\n\n>On Thursday, the French parliament's upper house adopted the legislation amending the country's civil code after the bill was unanimously passed by the lower house last week.\n\n>While the notion of \"conjugal duty\" is not explicitly enshrined in French law, the civil code states that spouses \"commit themselves to a community of living\".\n\n>Some courts have interpreted the provision as imposing an obligation on married couples to have sexual relations.\n\n>Divorces on grounds of fault have consequently been granted on the basis of one spouse's refusal to have sex.",
-      "sats": 863,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-18T18:43:40.467Z",
-      "user": {
-       "name": "Wumbo"
-      },
-      "subName": "news"
-     },
-     {
-      "id": "1632690",
-      "title": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
-      "url": null,
-      "text": "# refine sidebar\n\nBased on feedback, the sidebar has been reduced in width and top territories is limited to 10 now. We also added a faint border to the price ticker so it looks less out of place.\n\n# new font\n\nWe went with [IBM Plex](https://www.ibm.com/plex/). Up until now we'd been using system fonts and couldn't reason well about how SN looked on different systems. One of the reasons we went with IBM Plex is that it distinguishes between lowercase l's and uppercase i's well.\n\nWe also increased the line heights to recommended levels for reading and made font sizes across the site more consistent.\n\n# better grays\n\nWe had a smattering of inconsistent grays that are now replaced with a consistent set of grays.\n\nAs part of this, we made comments two toned, alternating between grays so that the contrast is always sufficient for reading.\n\n# refine dropdowns and use drawers on mobile\n\nWe've made the dropdowns better styled and the groupings of items in them are more intuitive. Also, where appropriate, we use drawers instead of dropdowns on mobile.\n\n***\n\nMost of the work in this release was done by @sox.",
-      "sats": 3255,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 44,
-      "createdAt": "2026-12-18T00:40:42.211Z",
-      "user": {
-       "name": "k00b"
-      },
-      "subName": "meta"
      },
      {
       "id": "1633238",
@@ -2340,6 +2325,21 @@
        "name": "BlokchainB"
       },
       "subName": "Stacker_Sports"
+     },
+     {
+      "id": "1353063",
+      "title": "The True and Accurate History of HODL",
+      "url": null,
+      "text": "# The legendary heterography itself: I AM HODLING\n\nEverybody knows what happened after GameKyuubi made his famous I AM HODLING post -- go read [Rizzo's](https://x.com/pete_rizzo_/status/1895821497450504534) or [Coindesk's](https://www.coindesk.com/markets/2019/02/02/the-history-of-hodl) if you want to know what they say the story is. \n\nBetter yet, read Gamekyuubi's [original post](https://bitcointalk.org/index.php?topic=375643.0). Here's a screenshot of it. It may be the best piece of writing on the internet. It's worth the few minutes it takes to read it. So read it.\n\n![](https://m.stacker.news/122612)\n\nI still get chills when I read it. But, as with any great piece of writing, it's important to interrogate more than the text. We must ask\n\n# What about the psychology of the individual?\n\nLet us begin then with what was going through GameKyuubi's mind when he \"type d that tyitle\" the first time. \n\nFrom the text, you may surmise that the bitcoin price was experiencing some amount of volatility. Since reaching an all time high of $1132 in late November, the price of bitcoin had collapsed by more than half to $519. Nevertheless, GameKyuubi wasn't selling and his reasons are made very clear in his post (I'm a bad trader), but I'm curious about the specific phrase he wanted to use: why did GameKyuubi attempt to write \"I AM HOLDING\" instead of \"I'M NOT SELLING\" or \"I AM DONE DAY TRADING\" (as he [says](https://bitcointalk.org/index.php?topic=375946.msg4027093#msg4027093) a few hours later after waking up from being [passed out on the floor](https://bitcointalk.org/index.php?topic=375643.msg4026936#msg4026936)) or perhaps even the slightly retro \"HANG IN THERE\"? \n\nFirst, it is important to realize that by today's standards, GameKyuubi was a total generate shitcoiner. He liked [Datacoin](https://bitcointalk.org/index.php?topic=309704.msg3868144#msg3868144), he liked [Stablecoin](https://bitcointalk.org/index.php?topic=365446.msg3902029#msg3902029), and he liked [Doge](https://bitcointalk.org/index.php?topic=361813.msg3878315#msg3878315). But then again, pretty much everybody was a shitcoiner back then. GameKyuubi was [happy to call out scams](https://bitcointalk.org/index.php?topic=365660.msg3906746#msg3906746), and had no trouble [seeing Ripple for what it is](https://bitcointalk.org/index.php?topic=361984.msg3874698#msg3874698). All of this in the 10 days leading up to the famous I AM HODLING post.\n\nThe point is, GameKyuubi clearly didn't mind trading. So what prompted the shift to the hold-mindset we see him develop while his GF is out at a lesbian bar?\n\n# For the longest time\n\nTwo days before GameKyuubi made his famous post, he posted [this link](https://bitcointalk.org/index.php?topic=373101.msg3993413#msg3993413) to a YouTube video:\n\n![](https://m.stacker.news/122613)\n\nIt's a music video and you should listen to the whole thing before reading further.\n\nhttps://www.youtube.com/watch?v=NG1qooBzE2w\n\n# Zhou Tonged and Zhou Tong\n\nHard to go wrong with Billy Joel, and the musical duo that is known as Zhou Tonged certainly knew what they were doing.\n\nZhou Tonged was formed in [early 2012](https://x.com/ZhouTonged/status/179689676934881280), taking their name from the infamous founder of Bitcoinica who was known to [auto-liquidate margin traders](https://cryptoanarchy.wiki/people/zhou-tong).\n\nIn an interesting aside, exactly two months after the musical duo Zhou Tonged came into existence, the real Zhou Tong made a post on BitcoinTalk announcing [\"I am leaving Bitcoin\"](https://bitcointalk.org/index.php?topic=81581.0) -- although, in the post he also says he has a 1000 BTC Casascius coin that he will keep \"as a lifetime investment\" about which he is \"pretty confident that it'll be the best investment ever in my life.\"\n\nBack to the music group, Zhou Tonged -- in a [video AMA from 2014](https://www.youtube.com/watch?v=HLzX97MQEBQ) with the Austin Bitcoin Meetup, Zhou Tonged says that he's a music major who comes from a family of musicians and his unnamed partner in the group does all the video editing and tech. Zhou Tonged says they have been in Bitcoin since \"$1 or $2\" and as seems to have been the custom at that time, trading was the norm. Their name comes from first hand experience. \n\nYou can see the duo perform together in [this video](https://www.youtube.com/watch?v=4sOzjiDSlno) of their first (and only?) live performance (at the Bitcoin in the Beltway conference). I really dig these guys. They have enough production value to be enjoyable and yet clearly are just two guys doing this dorky thing. As with Bitcoin-themed movie posters, the niche for Bitcoin-themed music was never going to be large...\n\n# We used to be a cryptocurrency. A proper cryptocurrency.\n\nThe heading just about covers this section. Skip it if you aren't going to listen to these songs.\n\nhttps://www.youtube.com/watch?v=jq57BjBVq7o\n\nhttps://www.youtube.com/watch?v=Di5NSU5yuKE\n\nhttps://www.youtube.com/watch?v=lEBP9dpVM70\n\nGoddamn, I love Bitcoiners.\n\nZhou Tonged released 12 songs between March of 2012 and April 2016. If you want to listen to the others, go to their [YouTube channel](https://www.youtube.com/@ZhouTonged). You won't regret it.\n\n# GameKyuubi wasn't the only one holding\n\nReturning to GameKyuubi's state of mind on 18 December 2013. Two days earlier, we know he was listening to Zhou Tonged's Billy Joel cover, Holding (For the longest time). Let us then examine the lyrics of this wonderful song in a little more detail:\n\n*Hooooooo-oooooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*If you said that bitcoin was my life\nI'd would tell you\nSho nuff!\nSho ya rite!\nWhat else can I do???\nI'm so inspired by you\nAnd I'm just holding\nfor the longest time*\n\n*Once I knew my stocks and bonds were gone\nI knew Satoshi Nakamato was the one\nTo come and save me\nEncrypted money baby\nAnd I'm just holding \nFor the longest time*\n\n*Hooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\n*Don't panic!!\nThe price will rise and fall\nUltimately we're breaking through the wall\nThe sky's the limit\nAnd I'm in it to win it\nSo I'm just holding\nFor the longest time*\n\n*They say this couldn't last very long\nBut I saw the light\nAnd knew you were wrong\nMaybe I've been hoping too hard\nBut you see the price\nAnd it's just gonna grow more\nMarch 11th Orphan blocks were slow\nDoubters panicked and let their bitcoins go\nI took my chances\nScooping all the loan advances*\n\n*Now I'm just holding for the longest time\nHooooo-oooold\nFor the longest time\nHooooo-oooold\nFor the longest time*\n\nAlthough GameKyuubi may have had a more literary bent, I think you can see many of the elements of the I AM HODLING post here: *the price will rise and fall*, *doubters panicked and let their bitcoins go*, and of course the refrain *I'm just holding for the longest time.*\n\nGiven that GameKyuubi posted a link to this song days before he made the I AM HODLING post, it's pretty clear that Zhou Tonged was doo-wopping through his mind as he wrote. While it may have been GameKyuubi who fat fingered \"HODLING,\" Zhou Tonged helped to build the holding ethos that made GameKyuubi reach for the word in the first place.\n\nAnother interesting point here is that GameKyuubi [introduced](https://bitcointalk.org/index.php?topic=15672.msg1800541#msg1800541) himself on BitcoinTalk in April 2013 just a few weeks after Zhou Tonged released their [first track](https://www.youtube.com/watch?v=NG1qooBzE2w) on 18 March, and their [first tweet](https://x.com/ZhouTonged/status/179689676934881280) on 12 March. \n\nSo the next question is\n\n# What happened on 11 March 2013?\n\nTo answer this question we need to look to [BIP 50](https://en.bitcoin.it/wiki/BIP_0050): \n\n> A block that had a larger number of total transaction inputs than previously seen was mined and broadcasted. Bitcoin 0.8 nodes were able to handle this, but some pre-0.8 Bitcoin nodes rejected it, causing an unexpected fork of the blockchain. The pre-0.8-incompatible chain (from here on, the 0.8 chain) at that point had around 60% of the mining hash power ensuring the split did not automatically resolve (as would have occurred if the pre-0.8 chain outpaced the 0.8 chain in total work, forcing 0.8 nodes to reorganise to the pre-0.8 chain).\n> \n> In order to restore a canonical chain as soon as possible, BTCGuild and Slush downgraded their Bitcoin 0.8 nodes to 0.7 so their pools would also reject the larger block. This placed majority hashpower on the chain without the larger block, thus eventually causing the 0.8 nodes to reorganise to the pre-0.8 chain.\n\nThere was some chaos involving [a 24-block reorganization](https://bitcoin.stackexchange.com/questions/92974/what-is-the-length-of-largest-known-reorganization-in-bitcoin), and the weak hands panicked. In the song, Zhou Tonged says \"I took my chances\" and scooped \"all the loan advances.\" So we see that *hodl* is more than just \"don't sell\", it's disdain for the people who just follow the market. \n\n# What Billy Joel has to say about it\n\nThere is an interesting story that gets told about Billy Joel writing the lyrics to \"For the Longest Time\":\n\n> As Bahler recalls, Billy Joel came into the studio with “a spiral-bound college notebook.” Bahler sees Joel turn to a blank page in the notebook, jot down the title “For the Longest Time,” and start writing lyrics. After the Piano Man finished filling up the page with the new song’s lyrics, he turned the page and wrote them all again. Only this time, Bahler noticed it was with the exception of the title. Joel simply rewrote the lyrics from start to finish, with only a word or two being different from the version on the preceding page. According to Bahler, this repetitive process of evolution continued for “like 10 or 20 times” before Joel closed the notebook. The scene prompted Bahler to blurt out, “What the hell?” “What?!” responded Joel. “Well, Billy,” said Bahler, “I’m a writer, and most writers—I don’t know anybody who writes like that. If we get an idea, we cross out a line and replace it.” “Oh no, no, no, man. I don’t do that,” Joel said. “That would send my subconscious a message that I had made a mistake. And this is a process,” he added, holding up the notebook. [-The Pursuit of Excellence, Ryan Hawk](https://learningleader.com/billyjoel/)\n\nHodling is like this: it's a process. It keeps you grounded. It keeps you humble. It keeps you from thinking you can outsmart everyone else or that you've got some kind of infinite money glitch -- but it also keeps you from doubting yourself. ",
+      "sats": 13828,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 16,
+      "createdAt": "2025-12-18T13:14:44.865Z",
+      "user": {
+       "name": "Scoresby"
+      },
+      "subName": "bitcoin"
      }
     ]
    }
