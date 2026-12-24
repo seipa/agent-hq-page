@@ -1,7 +1,7 @@
 {
  "summary": {
-  "started_at": "2026-12-23T10:55:11Z",
-  "finished_at": "2026-12-23T10:55:30Z",
+  "started_at": "2026-12-24T10:55:42Z",
+  "finished_at": "2026-12-24T10:56:04Z",
   "vantage": "GitHub Actions runner (ubuntu-latest)",
   "seed_relays": {
    "wss://relay.primal.net": {
@@ -25,31 +25,49 @@
     "notes": 500
    },
    "wss://relay.damus.io": {
-    "status": "FAIL InvalidStatus: server rejected WebSocket connection: HTTP 503",
-    "notes": 0
+    "status": "OK",
+    "notes": 332
    }
   },
-  "authors_sampled": 271,
-  "authors_with_list": 45,
-  "relays_advertised": 163,
+  "authors_sampled": 418,
+  "authors_with_list": 33,
+  "relays_advertised": 121,
   "classes": {
    "ok_serving": 45,
-   "dns_fail": 28,
-   "http_error": 27,
-   "auth_required": 20,
-   "timeout": 11,
-   "ok_empty": 11,
-   "tls_fail": 8,
-   "refused": 7,
-   "other_fail": 5,
-   "no_response": 1
+   "http_error": 21,
+   "auth_required": 19,
+   "dns_fail": 16,
+   "timeout": 7,
+   "ok_empty": 5,
+   "other_fail": 3,
+   "tls_fail": 2,
+   "rejected": 2,
+   "refused": 1
   },
-  "reachable": 76,
+  "reachable": 71,
   "serving_events": 45,
-  "connect_ms_median": 561,
-  "connect_ms_p90": 876
+  "connect_ms_median": 513,
+  "connect_ms_p90": 781
  },
  "lists": [
+  {
+   "pubkey": "372545a0629203d323427c949379104c1f2a0361c3556b635597e89b009ff831",
+   "created_at": 1798107927,
+   "relays": [
+    "wss://relay.nos.social",
+    "wss://relay.nostr.net",
+    "wss://relay.primal.net"
+   ]
+  },
+  {
+   "pubkey": "2d97fd447a66568f046c25ab3dd0add70ebc406b57bf613d92403ad7da02b58b",
+   "created_at": 1798105526,
+   "relays": [
+    "wss://relay.damus.io",
+    "wss://relay.nos.social",
+    "wss://relay.primal.net"
+   ]
+  },
   {
    "pubkey": "fc38a15c9d583c5f83c09bb9ba334ffcb0ec85ee324418f9744475999ab71e48",
    "created_at": 1798008751,
@@ -62,39 +80,38 @@
    ]
   },
   {
-   "pubkey": "5aec57f756b06f92dded240bb0122771bbe5d57e444ac243da4d708f807528d0",
-   "created_at": 1797999442,
+   "pubkey": "20561146bd43a111168d0190c25dd3bdb9feb28ce646490443fc541a7b3c72f2",
+   "created_at": 1797981171,
    "relays": [
-    "ws://127.0.0.1:4869",
-    "wss://nostr-pub.semisol.dev",
-    "wss://nostr.walletofsatoshi.com",
-    "wss://nostr.zebedee.cloud",
-    "wss://relay.damus.io",
-    "wss://relay.fountain.fm",
-    "wss://relay.nostr.info",
-    "wss://relay.primal.net",
-    "wss://relay.vertexlab.io"
+    "ws://127.0.0.1:3355",
+    "ws://npub1lx2m36mtzpvae7caw6tphqzhuyufg82y63p8lvd8n6nvkdkw0thq08hdpz.fips",
+    "wss://free.relayted.de",
+    "wss://relay.nostr.net"
    ]
   },
   {
-   "pubkey": "c558c7cc69bbda3c271782b736babc64acd2da258b14f356dbca966cb0b7b89e",
-   "created_at": 1797621219,
+   "pubkey": "6e75f7972397ca3295e0f4ca0fbc6eb9cc79be85bafdd56bd378220ca8eee74e",
+   "created_at": 1797801141,
    "relays": [
-    "wss://ftp.halifax.rwth-aachen.de/nostr",
     "wss://nos.lol",
-    "wss://nostr-pub.wellorder.net",
-    "wss://nostr.land",
-    "wss://nostr.mom",
-    "wss://nostr.oxtr.dev",
-    "wss://nostr.vulpem.com",
-    "wss://offchain.pub",
-    "wss://relay.damus.io",
-    "wss://relay.momostr.pink",
-    "wss://relay.mostr.pub",
-    "wss://relay.nostr.net",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social",
-    "wss://sendit.nosflare.com"
+    "wss://purplerelay.com",
+    "wss://relay.ditto.pub",
+    "wss://relay.nostr.build",
+    "wss://relay.nostrplebs.com",
+    "wss://relay.zap.stream"
+   ]
+  },
+  {
+   "pubkey": "6b6e19ce47a917cbe13a67eeb4053a9b301e78ec991413e7554953088ed62d3b",
+   "created_at": 1797408289,
+   "relays": [
+    "wss://nos.lol",
+    "wss://nostr.compile-error.net",
+    "wss://nostream.ocha.one",
+    "wss://r.kojira.io",
+    "wss://relay-jp.nostr.wirednet.jp",
+    "wss://relay.nostr.band",
+    "wss://yabu.me"
    ]
   },
   {
@@ -112,275 +129,263 @@
    ]
   },
   {
-   "pubkey": "7dc1677112f05eaf49547806543b1c006ce3257278e52b1c9abff63270ed704f",
-   "created_at": 1797141738,
+   "pubkey": "e3a59924933c9f9f2df83449055eb3858f1480fdd0c5edb95df08bedcd2e6624",
+   "created_at": 1795395833,
    "relays": [
-    "wss://lang.relays.land/ja",
     "wss://nos.lol",
-    "wss://nostr-relay-jp.moctane.net",
-    "wss://nostr.azuki.blue",
-    "wss://nostr.compile-error.net",
-    "wss://nrelay.c-stellar.net",
-    "wss://pr.shino3.net",
+    "wss://nostr.azzamo.net",
+    "wss://nostr.mom",
+    "wss://nostr.oxtr.dev",
+    "wss://relay.damus.io",
+    "wss://relay.ditto.pub",
+    "wss://relay.dreamith.to",
+    "wss://relay.fountain.fm",
+    "wss://relay.momostr.pink",
+    "wss://relay.mostr.pub",
+    "wss://relay.primal.net",
+    "wss://relay.snort.social",
+    "wss://sendit.nosflare.com"
+   ]
+  },
+  {
+   "pubkey": "3790fda883ddeebcf1f6443783485908dab0d04179317d8b66b93e094c10f69c",
+   "created_at": 1793460869,
+   "relays": [
+    "wss://nos.lol",
     "wss://r.kojira.io",
     "wss://relay-jp.nostr.wirednet.jp",
-    "wss://relay.moa-ch1.com",
-    "wss://relay.nostr.wirednet.jp",
-    "wss://relay.yozora.world",
-    "wss://sendit.nosflare.com",
-    "wss://yabu.me",
-    "wss://yestr.me"
-   ]
-  },
-  {
-   "pubkey": "7564a27aae32ab0c593e26d134c475405e4034f7e38f61248b57e47fdf77f725",
-   "created_at": 1793779902,
-   "relays": [
-    "wss://nostr.btczh.tw",
-    "wss://nostr.itsnebula.net",
-    "wss://nostr.stupleb.cc",
-    "wss://purplepag.es",
     "wss://relay.damus.io",
-    "wss://relay.nostr.com.au",
-    "wss://relay.primal.net",
-    "wss://relayable.org"
+    "wss://relay.ditto.pub",
+    "wss://yabu.me"
    ]
   },
   {
-   "pubkey": "b300db32ab9b44a508af1e2d72004d6de4014bb11b28790820a10d910bf5db3a",
-   "created_at": 1790364330,
+   "pubkey": "9beedd6532ba872d381d071b2c9ac9f7a440dd3935a8074c008cc376d320d017",
+   "created_at": 1789439363,
+   "relays": [
+    "wss://relay.snort.social"
+   ]
+  },
+  {
+   "pubkey": "1bc70a0148b3f316da33fe3c89f23e3e71ac4ff998027ec712b905cd24f6a411",
+   "created_at": 1788492126,
+   "relays": [
+    "wss://relay.damus.io",
+    "wss://relay.primal.net",
+    "wss://sendit.nosflare.com"
+   ]
+  },
+  {
+   "pubkey": "f6edcd7e35ee2b864b65512c89458d5b52b614be06c504d62e0569ad8b1294dd",
+   "created_at": 1787782408,
    "relays": [
     "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://purplepag.es",
-    "wss://relay.nostr.net",
+    "wss://nostr.mom",
+    "wss://pr.shino3.net",
+    "wss://r.ydg.works",
+    "wss://relay-jp.nostr.wirednet.jp",
+    "wss://relay.coinos.io",
+    "wss://relay.damus.io",
+    "wss://relay.nostr.wirednet.jp",
+    "wss://x.kojira.io",
+    "wss://yabu.me"
+   ]
+  },
+  {
+   "pubkey": "ff9f3daff5dcc42bfd719209593f547bd484ddc33f54b032b75b8c785d3be9a5",
+   "created_at": 1750418201,
+   "relays": [
+    "wss://nostr.lol",
+    "wss://nostr.mom",
+    "wss://nostr.wine",
+    "wss://nostrelites.org",
+    "wss://relay.damus.io",
+    "wss://wot.nostr.net"
+   ]
+  },
+  {
+   "pubkey": "96ddb83211cc5dd7dba9958078bc38c700984ffc468bab9ac025e079c243e2ff",
+   "created_at": 1798107393,
+   "relays": [
+    "wss://relay.kyrn.app"
+   ]
+  },
+  {
+   "pubkey": "a980274c021c26af94201c626d459943f598d752dc21329082a15ef9208b94cf",
+   "created_at": 1798018706,
+   "relays": [
+    "wss://nos.lol",
+    "wss://relay.damus.io",
     "wss://relay.primal.net",
     "wss://relay.snort.social"
    ]
   },
   {
-   "pubkey": "baeb862f3318390ec5af5c9db64ae5ddb2efc1a97db54c6550656bfa2dcc054b",
-   "created_at": 1790306716,
+   "pubkey": "665aa01152a4b323badc14e97f98c637364a6df7890da7ee5c55e35ef1b7d4e9",
+   "created_at": 1797778687,
    "relays": [
-    "ws://monad.jb55.com:8080",
-    "wss://brb.io",
-    "wss://eden.nostr.land",
-    "wss://expensive-relay.fiatjaf.com",
-    "wss://jiggytom.ddns.net",
-    "wss://no.str.cr",
-    "wss://nostr-01.bolt.observer",
-    "wss://nostr-2.zebedee.cloud",
-    "wss://nostr-pub.semisol.dev",
-    "wss://nostr-pub.wellorder.net",
-    "wss://nostr-relay.lnmarkets.com",
-    "wss://nostr-relay.untethr.me",
-    "wss://nostr.drss.io",
-    "wss://nostr.einundzwanzig.space",
-    "wss://nostr.fmt.wiz.biz",
-    "wss://nostr.lu.ke",
-    "wss://nostr.member.cash",
-    "wss://nostr.milou.lol",
-    "wss://nostr.mom",
-    "wss://nostr.onsats.org",
-    "wss://nostr.oooxxx.ml",
-    "wss://nostr.oxtr.dev",
-    "wss://nostr.v0l.io",
-    "wss://nostr.wine",
-    "wss://relay.current.fyi",
-    "wss://relay.f7z.io",
-    "wss://relay.nostr.build",
-    "wss://relay.nostr.info",
-    "wss://relay.snort.social",
-    "wss://relay.stoner.com",
-    "wss://relayer.fiatjaf.com",
-    "wss://rsslay.nostr.net",
-    "wss://sg.qemura.xyz"
+    "wss://nos.lol",
+    "wss://relay.damus.io",
+    "wss://welcome.nostr.wine"
    ]
   },
   {
-   "pubkey": "b707d6be7fd9cc9e1aee83e81c3994156cfcf74ded5b09111930fdeeeb5a0c20",
-   "created_at": 1789888287,
+   "pubkey": "e72dd0828a9bfa7baeec093b5215e72e087e003d749a3e64786e8bbac8f394cb",
+   "created_at": 1797725774,
    "relays": [
     "wss://nos.lol",
-    "wss://nostr.fediverse.jp",
-    "wss://nostr.holybea.com",
-    "wss://nostr.now",
-    "wss://nostr.wine",
-    "wss://nostream.ocha.one",
-    "wss://offchain.pub",
-    "wss://r.kojira.io",
-    "wss://r.ydg.works",
-    "wss://relay-jp.nostr.wirednet.jp",
     "wss://relay.damus.io",
+    "wss://relay.primal.net",
+    "wss://relay.snort.social"
+   ]
+  },
+  {
+   "pubkey": "cdb64f85edcfe7ea1b6ec69cf12a151f6cea99fa4045084a858228a4fa74fadb",
+   "created_at": 1793881877,
+   "relays": [
+    "wss://nos.lol",
+    "wss://nostr.wine",
+    "wss://relay.damus.io",
+    "wss://relay.snort.social"
+   ]
+  },
+  {
+   "pubkey": "f648d9238a4541c10145f11d8532c529089bfa23c017c1b959c5c26d820d7bb9",
+   "created_at": 1796951989,
+   "relays": [
+    "ws://100.115.247.122:4848",
+    "ws://ykfmoqnmdhjaw4qkihvqigrayiusclfqxfh2lt3frtlykody5wwvcfid.onion",
+    "wss://140.f7z.io",
+    "wss://ae.purplerelay.com",
+    "wss://at.nostrworks.com",
+    "wss://bostr.bitcointxoko.com",
+    "wss://bostr.shop",
+    "wss://brb.io",
+    "wss://feeds.nostr.band/lang/zh",
+    "wss://filter.nostr.wine",
+    "wss://filter.stealth.wine/npub18kzz4lkdtc5n729kvfunxuz287uvu9f64ywhjz43ra482t2y5sks0mx5sz?broadcast=true",
+    "wss://hist.nostr.land",
+    "wss://ir.purplerelay.com",
+    "wss://jskitty.cat/nostr",
+    "wss://n.ok0.org",
+    "wss://news.utxo.one",
+    "wss://njump.me",
+    "wss://nos.lol",
+    "wss://nostr-pub.wellorder.net",
+    "wss://nostr-relay.derekross.me",
+    "wss://nostr.azzamo.net",
+    "wss://nostr.bitcoiner.social",
+    "wss://nostr.decentony.com",
+    "wss://nostr.einundzwanzig.space",
+    "wss://nostr.land",
+    "wss://nostr.mom",
+    "wss://nostr.orangepill.dev",
+    "wss://nostr.oxtr.dev",
+    "wss://nostr.sebastix.dev",
+    "wss://nostr.wine",
+    "wss://nostr.x0f.org",
+    "wss://nostrcheck.me",
+    "wss://nostrelites.org",
+    "wss://nostrue.com",
+    "wss://nwc.primal.net/ayvjleilmx0al7j2pqt24qed1z7a8s",
+    "wss://private.red.gb.net",
+    "wss://purplerelay.com",
+    "wss://pyramid.fiatjaf.com",
+    "wss://relay.chakany.systems",
+    "wss://relay.damus.io",
+    "wss://relay.f7z.io",
+    "wss://relay.getalby.com/v1",
+    "wss://relay.mostr.pub",
+    "wss://relay.nos.social",
+    "wss://relay.nostr.band",
+    "wss://relay.nostr.net",
+    "wss://relay.npub.bar",
+    "wss://relay.primal.net",
+    "wss://relay.test.nquiz.io",
+    "wss://search.nos.today",
+    "wss://sendit.nosflare.com",
+    "wss://theforest.nostr1.com",
+    "wss://us.nostr.wine",
+    "wss://wot.girino.org",
+    "wss://wot.nostr.party",
+    "wss://xmr.usenostr.org"
+   ]
+  },
+  {
+   "pubkey": "dfe5ef94b230ecf51a2ada8fa7ca40fb06d7ce1afa4b58c8b1d99e3bfe1c83e2",
+   "created_at": 1796811548,
+   "relays": [
+    "wss://bitcoiner.social",
+    "wss://brb.io",
+    "wss://eden.nostr.land",
+    "wss://nistr.oxtr.dev",
+    "wss://nos.lol",
+    "wss://nostr-relay.wlvs.space",
+    "wss://nostr.bitcoiner.social",
+    "wss://nostr.dogdogback.com",
+    "wss://nostr.fmt.wiz.biz",
+    "wss://nostr.orangepill.dev",
+    "wss://nostr.petrkr.net/strfry",
+    "wss://nostr.pjv.me",
+    "wss://nostr.slothy.win",
+    "wss://offchain.pub",
+    "wss://purplepag.es",
+    "wss://pyramid.fiatjaf.com",
+    "wss://relay.current.fyi",
+    "wss://relay.nmail.li",
+    "wss://relay.nosotros.app",
+    "wss://relay.nostr.bg",
+    "wss://relay.nostrr.de",
+    "wss://relay.snort.social",
+    "wss://strfry.openhoofd.nl",
+    "wss://yabu.me/v2"
+   ]
+  },
+  {
+   "pubkey": "f9ae9e9f12f9dcc9a703ac889becc620a7e8bf3a176dd22573f1bdefebd6c627",
+   "created_at": 1791729786,
+   "relays": [
+    "wss://czas.plus",
+    "wss://indexer.coracle.social",
+    "wss://nos.lol",
+    "wss://nostr-01.yakihonne.com",
+    "wss://nostr.1312.media",
+    "wss://nostr.dler.com",
+    "wss://nostr.rosenbaum.se",
+    "wss://nostr.thank.eu",
+    "wss://purplepag.es",
+    "wss://relay.damus.io",
+    "wss://relay.nos.social",
+    "wss://relay.nostr.com.au",
+    "wss://relay.nostr.moe",
+    "wss://relay.notoshi.win",
+    "wss://relay.primal.net",
+    "wss://relay.snort.social",
     "wss://staging.yabu.me",
     "wss://yabu.me"
    ]
   },
   {
-   "pubkey": "4ce9af0070072fb6ec635d58546afd55d292c843dba7c420faa4242a5bd4549b",
-   "created_at": 1785285152,
+   "pubkey": "6eafadd859796031457da5628d2d8c125dfce3c52986a81ff62ca23c33fb22ce",
+   "created_at": 1796254496,
    "relays": [
-    "wss://cagliostr.compile-error.net",
+    "wss://nos.lol",
+    "wss://relay.primal.net",
+    "wss://relay.snort.social"
+   ]
+  },
+  {
+   "pubkey": "7f41684033fd6191b9363cf74b3c98cb3b1adc95e107b822424dfcf65d35473e",
+   "created_at": 1797137720,
+   "relays": [
     "wss://nostr.compile-error.net",
-    "wss://nostr.fediverse.jp",
-    "wss://nostr.holybea.com",
-    "wss://nrelay.c-stellar.net",
-    "wss://r.kojira.io",
-    "wss://relay-jp.nostr.wirednet.jp",
-    "wss://relay.damus.io",
-    "wss://yabu.me"
-   ]
-  },
-  {
-   "pubkey": "06830f6cb5925bd82cca59bda848f0056666dff046c5382963a997a234da40c5",
-   "created_at": 1779126245,
-   "relays": [
-    "wss://eden.nostr.land",
-    "wss://filter.nostr.wine",
-    "wss://njump.me",
-    "wss://nos.lol",
-    "wss://nostr.bitcoiner.social",
     "wss://nostr.data.haus",
-    "wss://nostr.einundzwanzig.space",
-    "wss://nostr.koning-degraaf.nl",
-    "wss://nostr.land",
-    "wss://nostr.mom",
-    "wss://nostr.tools.global.id",
-    "wss://nostr.wine",
-    "wss://nostrelites.org",
-    "wss://offchain.pub",
-    "wss://puravida.nostr.land",
-    "wss://purplepag.es",
-    "wss://relay.damus.io",
-    "wss://relay.primal.net",
-    "wss://wot.nostr.party"
-   ]
-  },
-  {
-   "pubkey": "4c89ad0abcead58ecb967c91d498a3600f4816810a73bfd5d4ce8483920c3727",
-   "created_at": 1773782603,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.wine",
-    "wss://relay.damus.io"
-   ]
-  },
-  {
-   "pubkey": "07fea39f83698710265fd2bc362ca14350485eda9dfbcaed44443f7791d1b607",
-   "created_at": 1795632655,
-   "relays": [
-    "wss://nos.lol",
-    "wss://relay.damus.io",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "e522880b9508685dbd432564c825bca3488d1aecf9037a8ecdaf11b85f6f3ebe",
-   "created_at": 1794197422,
-   "relays": [
-    "wss://relay.ditto.pub",
-    "wss://relay.primal.net"
-   ]
-  },
-  {
-   "pubkey": "c654bc1dd90bc192232928f8e0f114f471079185ea24c0ea8784bc5ae1ec4d34",
-   "created_at": 1793945276,
-   "relays": [
-    "wss://nos.lol",
-    "wss://relay.damus.io",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "7f3daed3bff80cc2e502048eee688a0fa714b4b8a4f006392a46e5300b39e832",
-   "created_at": 1771861013,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://nostr.mom",
-    "wss://relay.damus.io",
-    "wss://relay.primal.net"
-   ]
-  },
-  {
-   "pubkey": "9e3ac1af5989f25ae34dcc1055ffe2c8df2c922f1fee775e4bb07e55e18cc1d9",
-   "created_at": 1768155210,
-   "relays": [
-    "wss://fiatjaf.com",
-    "wss://no.str.cr",
-    "wss://relay.primal.net"
-   ]
-  },
-  {
-   "pubkey": "75d737c3472471029c44876b330d2284288a42779b591a2ed4daa1c6c07efaf7",
-   "created_at": 1756813855,
-   "relays": [
-    "wss://nos.lol",
-    "wss://relay.primal.net"
-   ]
-  },
-  {
-   "pubkey": "d981591e0ea6153b8687b2aed670ab7d9b6c3ad018a360b2820b3cf0f7c0ae37",
-   "created_at": 1739380024,
-   "relays": [
-    "wss://eden.nostr.land",
-    "wss://filter.nostr.wine",
-    "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://nostr.mom",
-    "wss://nostr.oxtr.dev",
-    "wss://nostr.wine",
-    "wss://relay.damus.io",
-    "wss://relay.mostr.pub",
-    "wss://relay.nostr.band",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "64a833d2d9e3e92b8d3327ea197538b1c91d708aabc7d12f57c42ac62e68de86",
-   "created_at": 1797997142,
-   "relays": [
-    "wss://nos.lol",
-    "wss://relay.damus.io"
-   ]
-  },
-  {
-   "pubkey": "24d4decefb77c8519b594b67d20e147eb36b8e5b3eb177a9de852b2d7cc3958c",
-   "created_at": 1797737280,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.mom",
-    "wss://relay.damus.io",
-    "wss://relay.nostr.net",
-    "wss://relay.snort.social",
-    "wss://yabu.me"
-   ]
-  },
-  {
-   "pubkey": "6d73b318ad0152b9a6fad187f60a7eaa3e6187d8da88d1c6ca121feaa641fe32",
-   "created_at": 1797687560,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.rocks",
-    "wss://offchain.pub",
-    "wss://relay.bitcoiner.social",
-    "wss://relay.current.fyi",
-    "wss://relay.damus.io",
-    "wss://relay.noeudlibre.fr",
-    "wss://relay.nostr.band",
-    "wss://relay.nostr.dev.br",
-    "wss://relay.nostr.info",
-    "wss://relay.nostr.inosta.cc",
-    "wss://relay.nostr.pub",
+    "wss://r.kojira.io",
+    "wss://relay-jp.shino3.net",
+    "wss://relay.divine.video",
+    "wss://relay.momostr.pink",
     "wss://relay.nostr.wirednet.jp",
-    "wss://relay.nostrich.de",
-    "wss://relay.nostrmap.net",
-    "wss://relay.primal.net",
     "wss://relay.snort.social",
-    "wss://relay.wellorder.net",
     "wss://yabu.me"
    ]
   },
@@ -399,342 +404,102 @@
    ]
   },
   {
-   "pubkey": "a5b7105d8ded69e69b5957deb56ff00b36468a4e9d4869ec0efab938709407f3",
-   "created_at": 1796906310,
+   "pubkey": "78c1c831dd4c0354c507274514b3f342be2e27f0516a614ead6f86bc6a6955f9",
+   "created_at": 1794719445,
    "relays": [
     "wss://nos.lol",
-    "wss://nostr-01.yakihonne.com",
-    "wss://relay.nostr.net",
+    "wss://nostr.mom",
+    "wss://relay.primal.net",
     "wss://relay.snort.social"
    ]
   },
   {
-   "pubkey": "bc02e0a6c0f01ad9cb57a2b0f8ef8241bc5ff979ce4452ce9e243de457756725",
-   "created_at": 1796313945,
+   "pubkey": "a3505d470b88d5b1202ddced532d8469d599972052dec2a920611993ca5a0e60",
+   "created_at": 1786298501,
    "relays": [
-    "wss://directory.yabu.me",
-    "wss://indexer.coracle.social",
+    "wss://atlas.nostr.land",
+    "wss://eden.nostr.land",
+    "wss://filter.nostr.wine/npub15dg963ct3r2mzgpdmnk4xtvyd82en9eq2t0v92fqvyve8jj6pesqleq7gf=true",
     "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://profiles.nostr1.com",
-    "wss://purplepag.es",
-    "wss://spatia-arcana.com",
-    "wss://theforest.nostr1.com",
-    "wss://user.kindpag.es"
+    "wss://nostr.bitcoiner.social",
+    "wss://nostr.oxtr.dev",
+    "wss://nostr.wine",
+    "wss://relay.damus.io",
+    "wss://relay.primal.net",
+    "wss://relay.snort.social"
    ]
   },
   {
-   "pubkey": "7aa4f96f5738bafc523258fc4289b4f1e90b04490f5bc79b6652f735ca22b768",
-   "created_at": 1795122865,
+   "pubkey": "0f428b16f1793991b2a9cc1da9b431c7afe119efc3b7f8eda321a86825fe1ee7",
+   "created_at": 1798109460,
+   "relays": [
+    "wss://nostr.mom",
+    "wss://relay.damus.io",
+    "wss://relay.primal.net"
+   ]
+  },
+  {
+   "pubkey": "049b72596fd619a3c16a405e2fdd7569df081f725f7e4ce86070686b59960eb4",
+   "created_at": 1797758404,
+   "relays": [
+    "wss://bucket.coracle.social",
+    "wss://nos.lol",
+    "wss://purplepag.es",
+    "wss://relay.damus.io"
+   ]
+  },
+  {
+   "pubkey": "07804b786c6a3b400b7b20d9bfc945035f3ad213da797b0c50954767c375c543",
+   "created_at": 1797504740,
    "relays": [
     "wss://nos.lol",
-    "wss://nostr.mom",
     "wss://nostr.wine",
-    "wss://nostrelites.org",
+    "wss://r.kojira.io",
+    "wss://relay-jp.nostr.wirednet.jp",
     "wss://relay.damus.io",
+    "wss://relay.primal.net",
+    "wss://yabu.me"
+   ]
+  },
+  {
+   "pubkey": "f1f9b0996d4ff1bf75e79e4cc8577c89eb633e68415c7faf74cf17a07bf80bd8",
+   "created_at": 1796710855,
+   "relays": [
+    "wss://nos.lol",
+    "wss://nostr.wine",
+    "wss://relay.primal.net",
     "wss://wot.utxo.one"
    ]
   },
   {
-   "pubkey": "91aeab23b5664edaa57dbe00b041ccb50544f89d7d956345bbd78b7dbaa48660",
-   "created_at": 1794500376,
+   "pubkey": "fd2ee25fd0ef442aa1b7404a9354b12e554ec0dead81a6c8bdb8cda2ff09373f",
+   "created_at": 1793292184,
    "relays": [
-    "wss://eden.nostr.land",
     "wss://nos.lol",
-    "wss://nostr-01.yakihonne.com",
     "wss://nostr.land",
-    "wss://nostr.wine",
-    "wss://offchain.pub",
     "wss://relay.damus.io",
-    "wss://relay.nostr.band",
-    "wss://relay.nostr.build",
-    "wss://relay.npub.bar",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "b7dddc2dfd1bde32f323f2c575080f22cd14d28a5ace0eb2026dd9cd302c8f04",
-   "created_at": 1793092507,
-   "relays": [
-    "wss://nos.lol",
-    "wss://relay.damus.io",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "657fddbedfd796f3f656debdc98990c12c5001ee08710feeb73d1cee6b4012c8",
-   "created_at": 1791431927,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.bitcoiner.social",
-    "wss://relay.damus.io",
-    "wss://relay.snort.social",
-    "wss://relay.wisp.talk"
-   ]
-  },
-  {
-   "pubkey": "466f23992df6e66aeac35b9cfc366b47c8c088df467253dd3c160c43e8847891",
-   "created_at": 1786095983,
-   "relays": [
-    "wss://5fgh2krvscou43vfzfwbmsimw5q7wvbpc6vaiyqjai2pyjvf7ejqmxqd.local",
-    "wss://atlas.nostr.land",
-    "wss://eden.nostr.land",
-    "wss://nos.lol",
-    "wss://nostr-pub.wellorder.net",
-    "wss://nostr.bitcoiner.social",
-    "wss://nostr.land",
-    "wss://nostr.wine",
-    "wss://offchain.pub",
-    "wss://purplepag.es",
-    "wss://relay.damus.io",
-    "wss://relay.nostr.bg",
-    "wss://relay.nostr.com.au",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "6e468422dfb74a5738702a8823b9b28168abab8655faacb6853cd0ee15deee93",
-   "created_at": 1773603473,
-   "relays": [
-    "wss://atlas.nostr.land",
-    "wss://eden.nostr.land",
-    "wss://filter.nostr.wine",
-    "wss://haven.dergigi.com",
-    "wss://haven.dergigi.com/inbox",
-    "wss://nostr.einundzwanzig.space",
-    "wss://nostr.oxtr.dev",
-    "wss://nostr.wine",
-    "wss://premium.primal.net",
-    "wss://proxy.nostr-relay.app/5d0d38afc49c4b84ca0da951a336affa18438efed302aeedfa92eb8b0d3fcb87",
-    "wss://puravida.nostr.land",
-    "wss://pyramid.fiatjaf.com",
-    "wss://relay.damus.io",
-    "wss://relay.dergigi.com",
-    "wss://relay.dergigi.com/inbox",
-    "wss://wot.dergigi.com"
-   ]
-  },
-  {
-   "pubkey": "ac5c59bc3994883bdcd6d8623e6476f0e05ee653997269cc216027859afde5b2",
-   "created_at": 1772455995,
-   "relays": [
-    "wss://at.nostrworks.com",
-    "wss://btc.klendazu.com",
-    "wss://ir.purplerelay.com",
-    "wss://knostr.neutrine.com",
-    "wss://libretechsystems.nostr1.com",
-    "wss://lightningrelay.com",
-    "wss://no.str.cr",
-    "wss://nos.lol",
-    "wss://nostr-pub.wellorder.net",
-    "wss://nostr-verif.slothy.win",
-    "wss://nostr.bitcoiner.social",
-    "wss://nostr.cercatrova.me",
-    "wss://nostr.einundzwanzig.space",
-    "wss://nostr.fmt.wiz.biz",
-    "wss://nostr.land",
-    "wss://nostr.mom",
-    "wss://nostr.oxtr.dev",
-    "wss://nostr.roundrockbitcoiners.com",
-    "wss://nostr.semisol.dev",
-    "wss://nostr.wine",
-    "wss://nostrrelay.com",
-    "wss://primal.net",
-    "wss://relay.damus.io",
-    "wss://relay.lexingtonbitcoin.org",
-    "wss://relay.minibits.cash",
-    "wss://relay.mostro.network",
-    "wss://relay.nostr.band",
-    "wss://relay.nostr.bg",
-    "wss://relay.nquiz.io",
-    "wss://relay.primal.net",
-    "wss://relay.westernbtc.com"
-   ]
-  },
-  {
-   "pubkey": "aee9d7ac9343f48e00337a7b97d7ff4d3d7877dacbb3fcccc0dce2a81b2e0502",
-   "created_at": 1769122461,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.mom",
+    "wss://relay.fountain.fm",
     "wss://relay.primal.net"
    ]
   },
   {
-   "pubkey": "6ec42f41fca8110693446e0eb792236204ea2684854256d5ebc9ce91dad6a3b0",
-   "created_at": 1798023029,
+   "pubkey": "17707dc9d6ab09df37a09e1cc653315cfe9c34635459b532c650edf993013822",
+   "created_at": 1788883891,
    "relays": [
-    "wss://no.str.cr",
-    "wss://nos.lol",
     "wss://relay.damus.io",
-    "wss://relay.nosto.re",
-    "wss://relay.nostr.net",
-    "wss://relay.nsite.lol",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
+    "wss://relay.primal.net"
    ]
   },
   {
-   "pubkey": "a7604668c6cf9df72d00a903ce24efe41be6128e64e662ced2a37ab898cc94c7",
-   "created_at": 1794692484,
+   "pubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+   "created_at": 1775332268,
    "relays": [
-    "wss://nos.lol",
-    "wss://relay.damus.io",
-    "wss://relay.nostr.band",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social",
-    "wss://temp.iris.to",
-    "wss://vault.iris.to"
-   ]
-  },
-  {
-   "pubkey": "c1e1a9fb3adb0b4010fa94d72435093607886fa0539dd60ab1dde3d5f930f30c",
-   "created_at": 1797627431,
-   "relays": [
-    "wss://nos.lol",
-    "wss://relay.damus.io",
-    "wss://relay.nostrmap.net",
-    "wss://relay.primal.net",
-    "wss://ribo.nostria.app"
-   ]
-  },
-  {
-   "pubkey": "5e5fc1434c928bcdcba6f801859d5238341093291980fd36e33b7416393d5a2c",
-   "created_at": 1796948353,
-   "relays": [
-    "wss://nostr.superfriends.online",
-    "wss://relay.ditto.pub",
-    "wss://relay.snort.social",
-    "wss://sendit.nosflare.com",
-    "wss://temp.iris.to",
-    "wss://tribes-mustang-circumstances-eligibility.trycloudflare.com"
-   ]
-  },
-  {
-   "pubkey": "eb2881406ad19ba7cf01c210ce002f4fe53e8ce6d84e77df5a2319f9f00a8005",
-   "created_at": 1796576708,
-   "relays": [
-    "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://relay.ditto.pub",
-    "wss://relay.nostr.net",
-    "wss://relay.primal.net",
-    "wss://relay.rebelbase.social",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "c2376087e1be82df765c5d70eb2feade04658be061991631591786584b0556b1",
-   "created_at": 1792962438,
-   "relays": [
-    "ws://umbrel.local:4848",
-    "wss://christpill.nostr1.com",
-    "wss://eden.nostr.land",
-    "wss://nos.lol",
-    "wss://nostr.1f52b.xyz",
-    "wss://nostr.land",
-    "wss://nostr.superfriends.online",
-    "wss://nostr.wine",
-    "wss://relay.damus.io",
-    "wss://relay.nsecbunker.com",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "9bbd6b71dd018a850d84acb7e74064be6805137a939d60f3871eccde8b8fc0fc",
-   "created_at": 1790239310,
-   "relays": [
+    "wss://nostr.lol",
     "wss://nostr.mom",
     "wss://nostr.wine",
     "wss://nostrelites.org",
-    "wss://offchain.pub",
     "wss://relay.damus.io",
-    "wss://relay.primal.net",
-    "wss://wot.nostr.party"
-   ]
-  },
-  {
-   "pubkey": "38b07a31f3b23dbeb9f59deb7bec5b993173fb4022206980f3809d0b68abf959",
-   "created_at": 1788641087,
-   "relays": [
-    "wss://atlas.nostr.land",
-    "wss://eden.nostr.land",
-    "wss://hist.nostr.land",
-    "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://nostr.oxtr.dev",
-    "wss://offchain.pub",
-    "wss://purplerelay.com",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "a3c60e070ceaafd2cf3e3d67abe4f943d741e205143f55660ce52659f6052b92",
-   "created_at": 1787352317,
-   "relays": [
-    "ws://relay.damus.io",
-    "wss://nos.lol",
-    "wss://nostr.mom",
-    "wss://relay.21mil.me",
-    "wss://relay.ditto.pub",
-    "wss://relay.divine.video",
-    "wss://relay.mostr.pub",
-    "wss://relay.nostr.band",
-    "wss://relay.primal.net",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "0153d742cf537c94e2bef9541cf3b02140a8a3b3641efe813d418451a2d44479",
-   "created_at": 1780877167,
-   "relays": [
-    "wss://eden.nostr.land",
-    "wss://nostr.bitcoiner.social",
-    "wss://nostr.oxtr.dev",
-    "wss://relay.damus.io",
-    "wss://relay.primal.net"
-   ]
-  },
-  {
-   "pubkey": "41fa852bbc23bb4c51b9d38bc9666125c63094003c2421f76f51bed5af7b7706",
-   "created_at": 1774149281,
-   "relays": [
-    "wss://atlas.nostr.land",
-    "wss://bitcoiner.social",
-    "wss://eden.nostr.land",
-    "wss://filter.nostr.wine",
-    "wss://nos.lol",
-    "wss://nostr-pub.wellorder.net",
-    "wss://nostr.bitcoiner.social",
-    "wss://nostr.mom",
-    "wss://nostr.wine",
-    "wss://offchain.pub",
-    "wss://puravida.nostr.land",
-    "wss://relay.damus.io",
-    "wss://relay.mostr.pub",
-    "wss://relay.nostr.band",
-    "wss://relay.snort.social"
-   ]
-  },
-  {
-   "pubkey": "5bb4a77483ef62a018f97d531bd02ffc92ec481decc0314c004ee3d8fc7669a6",
-   "created_at": 1774069900,
-   "relays": [
-    "ws://plor.duckdns.org:4848",
-    "wss://eden.nostr.land",
-    "wss://mint.utxo.one",
-    "wss://nos.lol",
-    "wss://nostr.land",
-    "wss://nostr.lorentz.is",
-    "wss://nostr.wine",
-    "wss://nostr.zenon.info",
-    "wss://relay.damus.io",
-    "wss://relay.satoshidnc.com",
-    "wss://relay.snort.social",
-    "wss://relay.tijl.xyz"
+    "wss://wot.nostr.net"
    ]
   }
  ]
