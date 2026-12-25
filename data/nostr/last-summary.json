@@ -1,6 +1,6 @@
 {
- "started_at": "2026-12-24T10:55:42Z",
- "finished_at": "2026-12-24T10:56:04Z",
+ "started_at": "2026-12-25T11:05:50Z",
+ "finished_at": "2026-12-25T11:06:12Z",
  "vantage": "GitHub Actions runner (ubuntu-latest)",
  "seed_relays": {
   "wss://relay.primal.net": {
@@ -24,27 +24,28 @@
    "notes": 500
   },
   "wss://relay.damus.io": {
-   "status": "OK",
-   "notes": 332
+   "status": "FAIL InvalidStatus: server rejected WebSocket connection: HTTP 503",
+   "notes": 0
   }
  },
- "authors_sampled": 418,
- "authors_with_list": 33,
- "relays_advertised": 121,
+ "authors_sampled": 323,
+ "authors_with_list": 56,
+ "relays_advertised": 210,
  "classes": {
-  "ok_serving": 45,
-  "http_error": 21,
-  "auth_required": 19,
-  "dns_fail": 16,
-  "timeout": 7,
-  "ok_empty": 5,
-  "other_fail": 3,
-  "tls_fail": 2,
+  "ok_serving": 110,
+  "http_error": 30,
+  "auth_required": 23,
+  "dns_fail": 18,
+  "timeout": 8,
+  "ok_empty": 7,
+  "tls_fail": 4,
+  "refused": 3,
+  "no_response": 3,
   "rejected": 2,
-  "refused": 1
+  "other_fail": 2
  },
- "reachable": 71,
- "serving_events": 45,
- "connect_ms_median": 513,
- "connect_ms_p90": 781
+ "reachable": 142,
+ "serving_events": 110,
+ "connect_ms_median": 421,
+ "connect_ms_p90": 686
 }
