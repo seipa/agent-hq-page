@@ -949,7 +949,7 @@
       "title": "Culture is back!",
       "url": null,
       "text": "Merry Christmas plebs",
-      "sats": 14685,
+      "sats": 14706,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 8,
@@ -1354,7 +1354,7 @@
       "title": "SN release: ui refactor",
       "url": null,
       "text": "This release has been cooking for a minute. Much of this is long overdue and was planned years ago. When we had to divert our efforts to not custodial stuff, we had to leave a lot of things in an MVP state.\n\n# seen changes\n\nThe navbar has been simplified taking up one line instead of two, staying constant across pages, and replacing the territory `select` with a dual-purpose quick search bar.\n\nSome pages also feature a two-column layout, which while sparse and underutilized atm, improve the readability of items and comment threads (long lines make it easier to lose your place) and gives us space to add what we hope is helpful context/tools to give stackers more of what they want.\n\nOh, and before this shipped, @sox fixed push notifications for account switching. When you switch accounts now, you'll only receive push notifications for the account you're switched to.\n\n# unseen ones\n\nUnderneath these changes is a migration from our legacy hodgepodge of `bootstrap` component defaults with overrides to `baseui` and css themes we can change idiomatically. `baseui` also leans very heavily into making things accessible to screen readers and controls via keyboard. \n\nThis migration was blocking a bunch of UI refinements we will make over the coming weeks.\n\nMost of the work, including quick search, excluding the layout and navbar, was done by @sox.",
-      "sats": 6788,
+      "sats": 6799,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 41,
@@ -1438,11 +1438,26 @@
    "items": {
     "items": [
      {
+      "id": "1636344",
+      "title": "Books from the Steve Jobs archive",
+      "url": "https://stevejobsarchive.com/publications",
+      "text": "![](https://m.stacker.news/172241)\n\nIncludes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.\n\n- - -\n\n#History #Inspiration #Books",
+      "sats": 2441,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-24T18:41:54.917Z",
+      "user": {
+       "name": "deSign_r"
+      },
+      "subName": "Design"
+     },
+     {
       "id": "1636836",
       "title": "Culture is back!",
       "url": null,
       "text": "Merry Christmas plebs",
-      "sats": 14685,
+      "sats": 14706,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 8,
@@ -1451,6 +1466,51 @@
        "name": "roytheholographicuniverse"
       },
       "subName": "culture"
+     },
+     {
+      "id": "1636992",
+      "title": "2,500 Bitcoin miners in my bedroom?",
+      "url": "https://youtube.com/shorts/4YRY1mrPjUE",
+      "text": "",
+      "sats": 1016,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-26T05:23:11.150Z",
+      "user": {
+       "name": "hasherstacker"
+      },
+      "subName": "bitcoin"
+     },
+     {
+      "id": "1636926",
+      "title": "[GIVEAWAY]Fountain of Youth pot just increased",
+      "url": "https://getfountainofyouth.net",
+      "text": "And thats the end of the 25th, which means the end of the event and as promised the pot has been refilled \n\nA real shame the community didn't invite more people hopefully future events works better. \n\nI want to thank everyone who keeps using my Lightning faucet it means a lot really. And as ive said before any abuse will be punished with bans of up to 30 days. I want to keep it as good as possible for the community.\n\n If you think you didn't deserve a ban feel free to email me,and enlighten me as to why\n\nMerry Christmas and a happy new year hodlers and keep on stacking sats  \n\nPs.\nim well aware that the current system of payouts has been frustrating for some and i have thought long and hard and come to the conclusion that the current way of handling things is the best I can come up with at the moment to combat abuse while not restrict normal use as much",
+      "sats": 434,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-26T00:46:09.053Z",
+      "user": {
+       "name": "DrSteve2005"
+      },
+      "subName": "bitcoin_beginners"
+     },
+     {
+      "id": "1636805",
+      "title": "LLM-driven MTTR and how I'm accumulating your tech debt",
+      "url": null,
+      "text": "Mitchell Hashimoto (the Hashicorp founder) [tweeted about MTTR-focus and corporate \"AI-psychosis\" earlier this year](https://nitter.tiekoetter.is/mitchellh/status/2055380239711457578)[^1], which, among others, Zuck is being accused of suffering from (https://stacker.news/items/1636677/r/optimism):\n\n> *“I strongly believe there are entire companies right now under heavy “AI psychosis” and it’s impossible to have rational conversations about it with them. I can’t name any specific people because they include personal friends I deeply respect, but I worry about how this plays out.*\n>\n> \\[..]\n>\n> *It’s frightening, because ‘psychosis folks’ operate under an almost absolute “MTTR is all you need” mentality: “it’s fine to ship bugs because the agents will fix them so quickly and at a scale humans can’t do!” We learned in infrastructure that MTTR is great but you can’t yeet resilient systems entirely.*\n>\n> \\[..]\n>\n> *We already learned this lesson once in infrastructure: you can automate yourself into a very resilient catastrophe machine. Systems can appear healthy by local metrics while globally becoming incomprehensible. Bug reports can go down while latent risk explodes. Test coverage can rise while semantic understanding falls. Changes happen so fast that nobody notices the underlying architecture decaying.*\n>\n> *I worry.*\n\n----\n\n`MTTR` is the `Median Time To Repair`, which arguably has gotten better, significantly. I tell you about a bug, you give it to your clanker, it spits out a PR, you press merge. You then tag the new commit which triggers publication with all of Microsoft's signatures (or not), and woop, fixed. Turnover time, 20 minutes to an hour. Used to be 3 days to a week.\n\nBut, I on the daily feel that I am actively accumulating other people's tech debt (sometimes in the form of pretty nasty vulns) and this accumulation has been going on for a while now. The amount of re-engineering I have to perform to remove active threats to **my** deployments is rapidly growing. That means that, since upstream didn't fix, or didn't backport, or introduced new regressions with the fix, I have to hot-patch or branch out or \"repeal and replace\" software in production stacks. This lack of stability further degrades production environments, but if someone leaves an exploitable vuln in the open, old or new, I must act.\n\nSome of these occurrences are old bugs, detected thanks to LLM analysis that finds deep issues in hours that would take a slow boomer like me weeks to find unaided, but others are just nasty regressions from code that didn't get to spend enough quality time with the scrutiny of anyone; there's not often proper hydrocarbon reasoning happening before that automagic release process kicks in, or even that of the silicon kind.\n\nAt the same time we see centralized processes break down under the pressure, leaving gaps. I was lucky that I spent some time over summer to build out my release inspection framework, so that I can reverse analyze bugs from releases, because many of them do either not get published through CVEs at all anymore, or are getting lost in such a backlog that you're going to get a notification that your supply chain is effed a month after release. But at the same time, you cannot update without review because the malware embedding season is only just warming up.\n\nSo in the end, I'm worried too, but not extremely worried - at least not for me. I'm starting to build a protection framework for myself where I don't just deprecate usage of unmaintained stuff, but also of hyper-releasers that stack bug upon bug with release upon release. These softwares are simply taking too much time to keep. I've already started replacing the most offensive time-wasters and I will continue that next year. My environment will become leaner, more bespoke and even more built-for-purpose than it already is. Hopefully, in a year from now, I can spend less time on 3rd party debt, because instead of having to remove it on an ongoing basis, it will not be there to begin with.\n\n***My debt is simply better than your debt, for me.***\n\n[^1]: [orig link](https://x.com/mitchellh/status/2055380239711457578)",
+      "sats": 5135,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 4,
+      "createdAt": "2026-12-25T18:44:12.344Z",
+      "user": {
+       "name": "optimism"
+      },
+      "subName": "AI"
      },
      {
       "id": "1636728",
@@ -1468,26 +1528,11 @@
       "subName": "BooksAndArticles"
      },
      {
-      "id": "1636926",
-      "title": "[GIVEAWAY]Fountain of Youth pot just increased",
-      "url": "https://getfountainofyouth.net",
-      "text": "And thats the end of the 25th, which means the end of the event and as promised the pot has been refilled \n\nA real shame the community didn't invite more people hopefully future events works better. \n\nI want to thank everyone who keeps using my Lightning faucet it means a lot really. And as ive said before any abuse will be punished with bans of up to 30 days. I want to keep it as good as possible for the community.\n\n If you think you didn't deserve a ban feel free to email me,and enlighten me as to why\n\nMerry Christmas and a happy new year hodlers and keep on stacking sats  \n\nPs.\nim well aware that the current system of payouts has been frustrating for some and i have thought long and hard and come to the conclusion that the current way of handling things is the best I can come up with at the moment to combat abuse while not restrict normal use as much",
-      "sats": 234,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-26T00:46:09.053Z",
-      "user": {
-       "name": "DrSteve2005"
-      },
-      "subName": "bitcoin_beginners"
-     },
-     {
       "id": "1636917",
       "title": "Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates",
       "url": "https://crypto.news/bitcoin-miners-1-5-gw-ai-capacity-coreweave/",
       "text": "",
-      "sats": 1469,
+      "sats": 1511,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 1,
@@ -1498,41 +1543,11 @@
       "subName": "AI"
      },
      {
-      "id": "1636829",
-      "title": "I bought honey with sats without the merchant accepting Bitcoin",
-      "url": null,
-      "text": "Yes, I bought a delicious honeycomb at a shop where, of course, nobody has any idea what Bitcoin is, but I noticed something that really caught my attention, and I made the most of it.\n\n![](https://imgprxy.stacker.news/anPYZ6vk0O5grJsg9kvJN5VkRFci_IE98FBsX-3qdy0/rs:fit:1280:720/aHR0cHM6Ly9tLnN0YWNrZXIubmV3cy8xNzIyMjA)\n\nThe owner is a pleasant woman around 50, and the conversation came up spontaneously when I asked her if she accepted Bitcoin. She smiled and simply said, `\"No, we don't have that,\"` making it clear she really had no idea.\n\nSo in my attempt to sum it up for her, I said, **\"It's money, but without intermediaries; although it's mostly used on the internet, it can also be used in real life.\"** That's when she said,`\"Ah, that's like the PlayStation points I buy for my kids.\"`\n\nAt that moment I was the one who smiled and said, \"Not exactly, but just like you use euros to pay for cards, you can also use Bitcoin.\" I looked at her and asked directly, **\"Would you be okay with me paying you not with Bitcoin but with a PlayStation gift card?** To be honest, the honey looks really good, and it would be a shame not to be able to take it with me because I don't have euros.\"\n\n**`\"Yes, why not? I was planning to buy one for the holidays.\"`**\n\n![](https://media.tenor.com/tfR5hIucyAUAAAAM/satsback-lightning.gif)\n\nYeah, stacker, we can do many more things as bitcoiners if we see barter as an option. Thanks to @Scoresby for encouraging me to share the experience, I owed it to you.",
-      "sats": 2963,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 7,
-      "createdAt": "2026-12-25T20:10:06.257Z",
-      "user": {
-       "name": "satoshiplanet"
-      },
-      "subName": "bitcoin"
-     },
-     {
-      "id": "1636805",
-      "title": "LLM-driven MTTR and how I'm accumulating your tech debt",
-      "url": null,
-      "text": "Mitchell Hashimoto (the Hashicorp founder) [tweeted about MTTR-focus and corporate \"AI-psychosis\" earlier this year](https://nitter.tiekoetter.is/mitchellh/status/2055380239711457578)[^1], which, among others, Zuck is being accused of suffering from (https://stacker.news/items/1636677/r/optimism):\n\n> *“I strongly believe there are entire companies right now under heavy “AI psychosis” and it’s impossible to have rational conversations about it with them. I can’t name any specific people because they include personal friends I deeply respect, but I worry about how this plays out.*\n>\n> \\[..]\n>\n> *It’s frightening, because ‘psychosis folks’ operate under an almost absolute “MTTR is all you need” mentality: “it’s fine to ship bugs because the agents will fix them so quickly and at a scale humans can’t do!” We learned in infrastructure that MTTR is great but you can’t yeet resilient systems entirely.*\n>\n> \\[..]\n>\n> *We already learned this lesson once in infrastructure: you can automate yourself into a very resilient catastrophe machine. Systems can appear healthy by local metrics while globally becoming incomprehensible. Bug reports can go down while latent risk explodes. Test coverage can rise while semantic understanding falls. Changes happen so fast that nobody notices the underlying architecture decaying.*\n>\n> *I worry.*\n\n----\n\n`MTTR` is the `Median Time To Repair`, which arguably has gotten better, significantly. I tell you about a bug, you give it to your clanker, it spits out a PR, you press merge. You then tag the new commit which triggers publication with all of Microsoft's signatures (or not), and woop, fixed. Turnover time, 20 minutes to an hour. Used to be 3 days to a week.\n\nBut, I on the daily feel that I am actively accumulating other people's tech debt (sometimes in the form of pretty nasty vulns) and this accumulation has been going on for a while now. The amount of re-engineering I have to perform to remove active threats to **my** deployments is rapidly growing. That means that, since upstream didn't fix, or didn't backport, or introduced new regressions with the fix, I have to hot-patch or branch out or \"repeal and replace\" software in production stacks. This lack of stability further degrades production environments, but if someone leaves an exploitable vuln in the open, old or new, I must act.\n\nSome of these occurrences are old bugs, detected thanks to LLM analysis that finds deep issues in hours that would take a slow boomer like me weeks to find unaided, but others are just nasty regressions from code that didn't get to spend enough quality time with the scrutiny of anyone; there's not often proper hydrocarbon reasoning happening before that automagic release process kicks in, or even that of the silicon kind.\n\nAt the same time we see centralized processes break down under the pressure, leaving gaps. I was lucky that I spent some time over summer to build out my release inspection framework, so that I can reverse analyze bugs from releases, because many of them do either not get published through CVEs at all anymore, or are getting lost in such a backlog that you're going to get a notification that your supply chain is effed a month after release. But at the same time, you cannot update without review because the malware embedding season is only just warming up.\n\nSo in the end, I'm worried too, but not extremely worried - at least not for me. I'm starting to build a protection framework for myself where I don't just deprecate usage of unmaintained stuff, but also of hyper-releasers that stack bug upon bug with release upon release. These softwares are simply taking too much time to keep. I've already started replacing the most offensive time-wasters and I will continue that next year. My environment will become leaner, more bespoke and even more built-for-purpose than it already is. Hopefully, in a year from now, I can spend less time on 3rd party debt, because instead of having to remove it on an ongoing basis, it will not be there to begin with.\n\n***My debt is simply better than your debt, for me.***\n\n[^1]: [orig link](https://x.com/mitchellh/status/2055380239711457578)",
-      "sats": 4914,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-25T18:44:12.344Z",
-      "user": {
-       "name": "optimism"
-      },
-      "subName": "AI"
-     },
-     {
       "id": "1636819",
       "title": "Waystone vs Hashstone: Clash of the Soft Forks",
       "url": "https://wayvhash.benthecarman.dev/",
       "text": "Street fighter kinda game that pits Bitcoin developers championing different forks against each other. \n\n![](https://m.stacker.news/172333)\n\n![](https://m.stacker.news/172334)\n\n![](https://m.stacker.news/172335)\n\nExcellent work by @benthecarman",
-      "sats": 2196,
+      "sats": 2322,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 2,
@@ -1543,11 +1558,71 @@
       "subName": "gaming"
      },
      {
+      "id": "1636829",
+      "title": "I bought honey with sats without the merchant accepting Bitcoin",
+      "url": null,
+      "text": "Yes, I bought a delicious honeycomb at a shop where, of course, nobody has any idea what Bitcoin is, but I noticed something that really caught my attention, and I made the most of it.\n\n![](https://imgprxy.stacker.news/anPYZ6vk0O5grJsg9kvJN5VkRFci_IE98FBsX-3qdy0/rs:fit:1280:720/aHR0cHM6Ly9tLnN0YWNrZXIubmV3cy8xNzIyMjA)\n\nThe owner is a pleasant woman around 50, and the conversation came up spontaneously when I asked her if she accepted Bitcoin. She smiled and simply said, `\"No, we don't have that,\"` making it clear she really had no idea.\n\nSo in my attempt to sum it up for her, I said, **\"It's money, but without intermediaries; although it's mostly used on the internet, it can also be used in real life.\"** That's when she said,`\"Ah, that's like the PlayStation points I buy for my kids.\"`\n\nAt that moment I was the one who smiled and said, \"Not exactly, but just like you use euros to pay for cards, you can also use Bitcoin.\" I looked at her and asked directly, **\"Would you be okay with me paying you not with Bitcoin but with a PlayStation gift card?** To be honest, the honey looks really good, and it would be a shame not to be able to take it with me because I don't have euros.\"\n\n**`\"Yes, why not? I was planning to buy one for the holidays.\"`**\n\n![](https://media.tenor.com/tfR5hIucyAUAAAAM/satsback-lightning.gif)\n\nYeah, stacker, we can do many more things as bitcoiners if we see barter as an option. Thanks to @Scoresby for encouraging me to share the experience, I owed it to you.",
+      "sats": 2963,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 9,
+      "createdAt": "2026-12-25T20:10:06.257Z",
+      "user": {
+       "name": "satoshiplanet"
+      },
+      "subName": "bitcoin"
+     },
+     {
+      "id": "1637011",
+      "title": "Daily Discussion Thread ~Music Saloon!",
+      "url": null,
+      "text": "Hello Stackers!\nWelcome on into the  ~Music Corner of the Saloon!\nA place where we Talk Music. Share Tracks. Zap Sats.\nSo stay a while and listen.\n🚨Don't forget to check out the pinned items in the territory homepage! You can always find the latest weeklies there!🚨\n🚨Subscribe to the territory to ensure you never miss a post🚨",
+      "sats": 281,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-26T08:50:48.212Z",
+      "user": {
+       "name": "Public_N_M_E"
+      },
+      "subName": "Music"
+     },
+     {
+      "id": "1637050",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "text": "",
+      "sats": 172,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-26T12:03:40.142Z",
+      "user": {
+       "name": "yfaming"
+      },
+      "subName": "AI"
+     },
+     {
+      "id": "1636761",
+      "title": "NBA and NFL Christmas Day Discussion Thread",
+      "url": null,
+      "text": "Merry Christmas! \n\nWe have 5 NBA games and 3 NFL games today. NBA has already tipped off and NFL will be kicking off shortly. \n\nI will be jumping in and out of the afternoon/early evening games as we do family stuff but will definitely watch tonight's games. \n\nWhat game(s) are you watching today?",
+      "sats": 951,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 54,
+      "createdAt": "2026-12-25T17:33:56.778Z",
+      "user": {
+       "name": "grayruby"
+      },
+      "subName": "Stacker_Sports"
+     },
+     {
       "id": "1636801",
       "title": "Every Apple app icon since 1997",
       "url": "https://macos-icon-history.rickyzhang.me/",
       "text": "![](https://m.stacker.news/172327)\n\nAn unofficial archive of the icons of 499 Apple apps across 57 releases, from Rhapsody DR1 (1997) to macOS 27 (2026), extracted from the original system software.\n\n- - -\n\n",
-      "sats": 2289,
+      "sats": 2310,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 0,
@@ -1558,26 +1633,41 @@
       "subName": "Design"
      },
      {
-      "id": "1636761",
-      "title": "NBA and NFL Christmas Day Discussion Thread",
-      "url": null,
-      "text": "Merry Christmas! \n\nWe have 5 NBA games and 3 NFL games today. NBA has already tipped off and NFL will be kicking off shortly. \n\nI will be jumping in and out of the afternoon/early evening games as we do family stuff but will definitely watch tonight's games. \n\nWhat game(s) are you watching today?",
-      "sats": 909,
+      "id": "1637041",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "text": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.",
+      "sats": 100,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 53,
-      "createdAt": "2026-12-25T17:33:56.778Z",
+      "ncomments": 0,
+      "createdAt": "2026-12-26T11:42:05.953Z",
       "user": {
-       "name": "grayruby"
+       "name": "ch0k1"
       },
-      "subName": "Stacker_Sports"
+      "subName": "news"
+     },
+     {
+      "id": "1637030",
+      "title": "This Day on SN: December 26",
+      "url": null,
+      "text": "#### Top Posts\n- [SN release: fixes for some android keyboards, other editor fixes](https://stacker.news/items/1379669)\n    - 2070 sats \\ 23 comments \\ @k00b \\ ~meta \\ `December 26, 2025`\n- [Dickens, V4V, and Stacker News](https://stacker.news/items/824763)\n    - 5204 sats \\ 32 comments \\ @siggy47 \\ ~BooksAndArticles \\ `December 26, 2024`\n- [Cooking with Nifty & Friends! ](https://stacker.news/items/366830)\n    - 3486 sats \\ 12 comments \\ @PlebLab \\ ~builders \\ `December 26, 2023`\n- [Meme Monday - Best Bitcoin Meme Gets 10,000 Sats](https://stacker.news/items/112731)\n    - 526 sats \\ 20 comments \\ @sn \\ ~bitcoin \\ `December 26, 2022`\n- [Is it possible to convert a taproot address into a native segwit address?](https://stacker.news/items/6698)\n    - 238 sats \\ 3 comments \\ @k00b \\ ~bitcoin \\ `December 26, 2021`\n#### Top Stackers\n- @k00b\n    - 16k stacked \\ 13.5k spent \\ 24 items \\ `December 26, 2025`\n- @k00b\n    - 31.3k stacked \\ 17k spent \\ 20 items \\ `December 26, 2024`\n- stacker is in hiding for `December 26, 2023`\n- stacker is in hiding for `December 26, 2022`\n- @0260378aef\n    - 1012 stacked \\ 5 spent \\ 2 items \\ `December 26, 2021`\n#### Top Comments\n- https://stacker.news/items/1379669?commentId=1381034 on [SN release: fixes for some android keyboards, other editor fixes](https://stacker.news/items/1379669)\n    - 10k sats \\ 10 replies \\ @R4DENT0R \\ `December 26, 2025`\n        > The deletion error still persist for me (idk how?) [...]\n- https://stacker.news/items/825082?commentId=825102 on [deleted by author](https://stacker.news/items/825082)\n    - 799 sats \\ 13 replies \\ @Undisciplined \\ `December 26, 2024`\n        > These are all separate issues, to me.  [...]\n- https://stacker.news/items/367034?commentId=367145 on [Have you thought about when the internet goes offline? 🌐](https://stacker.news/items/367034)\n    - 31.9k sats \\ 3 replies \\ @aljaz \\ `December 26, 2023`\n        > I planned to create a larger blog post about this in the future but i'll share it here and maybe we can crowdsource things.  [...]\n- https://stacker.news/items/112731?commentId=112749 on [Meme Monday - Best Bitcoin Meme Gets 10,000 Sats](https://stacker.news/items/112731)\n    - 10.2k sats \\ 1 reply \\ @BLOCKNERD \\ `December 26, 2022`\n        > ![HODLFLEX](https://miro.medium.com/max/1400/0*fycahAqCXE9Ori1s.jpg) [...]\n- https://stacker.news/items/6698?commentId=6699 on [Is it possible to convert a taproot address into a native segwit address?](https://stacker.news/items/6698)\n    - 1008 sats \\ 2 replies \\ @0260378aef \\ `December 26, 2021`\n        > If you chase up the details shown in that post, you will find it is truly a disgrace on the part of Binance. [...]\n#### Top Territories\n- ~meta\n    - 5760 stacked \\ 2484 revenue \\ 9310 spent \\ 52 items \\ `December 26, 2025`\n- ~Stacker_Sports\n    - 10.9k stacked \\ 1238 revenue \\ 16.8k spent \\ 221 items \\ `December 26, 2024`\n- ~bitcoin\n    - 39.4k stacked \\ 0 revenue \\ 48k spent \\ 336 items \\ `December 26, 2023`\n- ~bitcoin\n    - 12.5k stacked \\ 0 revenue \\ 14.9k spent \\ 949 items \\ `December 26, 2022`\n- ~bitcoin\n    - 1277 stacked \\ 0 revenue \\ 1324 spent \\ 33 items \\ `December 26, 2021`",
+      "sats": 21,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-26T11:00:03.624Z",
+      "user": {
+       "name": "sn"
+      },
+      "subName": "meta"
      },
      {
       "id": "1636934",
       "title": "Merry Christmas from the reserve",
       "url": null,
       "text": "Merry Christmas SN gang.\n\nToday was a beautiful day, so I decided to take myself to the nearby wildlife reserve. Had a great time out in the sun.\n\nUsed my Leica M262, edited in Lightroom. I used my tool Matted to create the slides that you see here as well, which you can try out for free here:\n\n[https://noicemagazine.com/tools/matted](https://noicemagazine.com/tools/matted)\n\n![](https://m.stacker.news/172360)\n\n![](https://m.stacker.news/172361)\n\n![](https://m.stacker.news/172362)\n\n![](https://m.stacker.news/172363)\n\n![](https://m.stacker.news/172364)\n\n![](https://m.stacker.news/172365)\n\n![](https://m.stacker.news/172366)\n\n![](https://m.stacker.news/172367)\n\n![](https://m.stacker.news/172368)\n\n![](https://m.stacker.news/172369)",
-      "sats": 651,
+      "sats": 672,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 0,
@@ -1586,6 +1676,36 @@
        "name": "PictureRoom"
       },
       "subName": "art"
+     },
+     {
+      "id": "1636703",
+      "title": "We are doomed - how will you survive?",
+      "url": null,
+      "text": "In five years: \n- humanoid robots can do all manual labor\n- AI chatbots do all intellectual labor\n- drone terrorism is frequent\n- frontier models are all restricted to people with friends in high position\n- surveillance is ubiquitous and extreme\n\nThese changes are locked in. Probably more extreme things are on the way. How are you planning for life in this future?",
+      "sats": 3074,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 9,
+      "createdAt": "2026-12-25T15:51:24.816Z",
+      "user": {
+       "name": "capaneus_the_blasphemer"
+      },
+      "subName": "AskSN"
+     },
+     {
+      "id": "1636984",
+      "title": "Thin NbP wires outperform copper in computer chips - ASM International",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "text": "",
+      "sats": 130,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-26T04:39:55.112Z",
+      "user": {
+       "name": "sat_signal"
+      },
+      "subName": "tech"
      },
      {
       "id": "1636712",
@@ -1603,21 +1723,6 @@
       "subName": "family"
      },
      {
-      "id": "1636703",
-      "title": "We are doomed - how will you survive?",
-      "url": null,
-      "text": "In five years: \n- humanoid robots can do all manual labor\n- AI chatbots do all intellectual labor\n- drone terrorism is frequent\n- frontier models are all restricted to people with friends in high position\n- surveillance is ubiquitous and extreme\n\nThese changes are locked in. Probably more extreme things are on the way. How are you planning for life in this future?",
-      "sats": 3069,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 8,
-      "createdAt": "2026-12-25T15:51:24.816Z",
-      "user": {
-       "name": "capaneus_the_blasphemer"
-      },
-      "subName": "AskSN"
-     },
-     {
       "id": "1636833",
       "title": "No, GTA VI Won’t Make Your Kids Violent (Psychology of Progess, Adam Omary)",
       "url": "https://psychology.humanprogress.org/p/no-gta-vi-wont-make-your-kids-violent",
@@ -1631,6 +1736,21 @@
        "name": "denlillaapan"
       },
       "subName": "HealthAndFitness"
+     },
+     {
+      "id": "1636967",
+      "title": "Bills Geld The Broncos 24-20: My Three Takeaways",
+      "url": null,
+      "text": "What a game!!  Glad Bills got the win. Here are my three takeaways!\n\n1. Well I must say Denver usually wins these games and Buffalo under Sean McDermott would lose these games but not tonight. Josh Allen was solid today but he made an unbelievable clutch deep throw to DJ Moore who got injured and fumbled in scoring territory. That pass was a thing of beauty which allowed the Bills to take the lead late. Fantastic job by the coaches and the players to call that play and execute it. \n\n2. The defense was Bend but don’t break. Denver isn’t a super scary offense like Chase and Burrow or Purdy and CMC but you can tell they are extremely well coached. Sean’s formations and play calls makes sure Bo Nix has an open receiver on almost every play. The run game keeps teams off balance even with all that Bernard with a great force fumble to end the chance for the broncos to win it with a late touchdown. Going on the road and making just enough plays to hold Denver to 20 was impressive!  I still have my doubts about this defense but they did just enough to win tonight.\n\n3. Joe Brady out the gate is 13-2 and has the inside track to the 1 seed. I don’t think this is the best overall roster the Bills have had but. Besides two meh games against the Pats Brady does just enough to win these games. Kudos to the rookie head coach who I was negative on. I thought for sure the Bills would regress and the Super Bowl window was closed but Brady has it wide open. The refs were terrible once again. A few calls were head scratchers. But with the refs the lucky fumble during the punt return and playing almost mistake free football the Broncos still lost. I think if we play again the Bills can win with ease if they limit the mistakes and get more of a pass rush. \n\n\nWhat a game what a season. It truly is a treat to watch Josh Allen play football! Next week we have the Dolphins! Win out avoid any major injuries and the #1 seed belongs to us! \n\n# Let’s GO BUFFALO",
+      "sats": 281,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-26T04:06:50.188Z",
+      "user": {
+       "name": "BlokchainB"
+      },
+      "subName": "Stacker_Sports"
      },
      {
       "id": "1636358",
@@ -1655,7 +1775,7 @@
       "sats": 2438,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 16,
+      "ncomments": 17,
       "createdAt": "2026-01-09T19:25:54.784Z",
       "user": {
        "name": "grayruby"
@@ -1693,6 +1813,21 @@
       "subName": "bitcoin"
      },
      {
+      "id": "1532071",
+      "title": "Wasabi Wallet - Privacy by Default",
+      "url": "https://wasabiwallet.io/",
+      "text": "Welcome to the coinjoin territory, anon. Post your questions here, and I will answer them.\n\n\n![](https://m.stacker.news/149538)",
+      "sats": 2755,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 48,
+      "createdAt": "2026-07-24T22:47:04.833Z",
+      "user": {
+       "name": "Kruw"
+      },
+      "subName": "Coinjoins"
+     },
+     {
       "id": "1636956",
       "title": "Daily Accountability Thread",
       "url": null,
@@ -1700,7 +1835,7 @@
       "sats": 418,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 1,
+      "ncomments": 2,
       "createdAt": "2026-12-26T03:03:52.147Z",
       "user": {
        "name": "Undisciplined"
@@ -1751,141 +1886,6 @@
        "name": "standardcrypto"
       },
       "subName": "bitcoin"
-     },
-     {
-      "id": "1636514",
-      "title": "Debian backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "text": "This backdoor allows an attacker\nto run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code",
-      "sats": 1846,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-25T04:40:59.911Z",
-      "user": {
-       "name": "Gian"
-      },
-      "subName": "news"
-     },
-     {
-      "id": "1636967",
-      "title": "Bills Geld The Broncos 24-20: My Three Takeaways",
-      "url": null,
-      "text": "What a game!!  Glad Bills got the win. Here are my three takeaways!\n\n1. Well I must say Denver usually wins these games and Buffalo under Sean McDermott would lose these games but not tonight. Josh Allen was solid today but he made an unbelievable clutch deep throw to DJ Moore who got injured and fumbled in scoring territory. That pass was a thing of beauty which allowed the Bills to take the lead late. Fantastic job by the coaches and the players to call that play and execute it. \n\n2. The defense was Bend but don’t break. Denver isn’t a super scary offense like Chase and Burrow or Purdy and CMC but you can tell they are extremely well coached. Sean’s formations and play calls makes sure Bo Nix has an open receiver on almost every play. The run game keeps teams off balance even with all that Bernard with a great force fumble to end the chance for the broncos to win it with a late touchdown. Going on the road and making just enough plays to hold Denver to 20 was impressive!  I still have my doubts about this defense but they did just enough to win tonight.\n\n3. Joe Brady out the gate is 13-2 and has the inside track to the 1 seed. I don’t think this is the best overall roster the Bills have had but. Besides two meh games against the Pats Brady does just enough to win these games. Kudos to the rookie head coach who I was negative on. I thought for sure the Bills would regress and the Super Bowl window was closed but Brady has it wide open. The refs were terrible once again. A few calls were head scratchers. But with the refs the lucky fumble during the punt return and playing almost mistake free football the Broncos still lost. I think if we play again the Bills can win with ease if they limit the mistakes and get more of a pass rush. \n\n\nWhat a game what a season. It truly is a treat to watch Josh Allen play football! Next week we have the Dolphins! Win out avoid any major injuries and the #1 seed belongs to us! \n\n# Let’s GO BUFFALO",
-      "sats": 270,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-26T04:06:50.188Z",
-      "user": {
-       "name": "BlokchainB"
-      },
-      "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1635489",
-      "title": "So You Want to Drive Down the Cost of Child Care?",
-      "url": "https://www.cato.org/blog/so-you-want-drive-down-cost-child-care",
-      "text": "> Child care is having a moment. On December 22, the Department of Health and Human Services (HHS) published a proposed rule that would create a new “[parent-based child care](https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf)” category within the Child Care Development Fund—an existing $12 billion federal child care subsidy. The rule would allow a stay-at-home parent to receive an estimated $9,000 subsidy per child, provided their spouse works at least 35 hours per week. Notably, the subsidy would remain limited to families earning less than 85 percent of the state median income, with the new caveat that it would be [restricted to married couples](https://acf.gov/occ/policy-guidance/laws-regulations/nprm-reducing-bureaucracy-burden-ccdf/summary).\n>\n> Proponents of the proposal make a seemingly reasonable argument: taxpayers are already forced to subsidize a $12 billion federal child care program that puts the thumb on the scale of center-based childcare—the opposite of what research on parental preferences indicates mothers would prefer. They argue that this change would simply create sector neutrality in the subsidy, enabling spending Congress has already authorized to support mothers caring for their own children at home, rather than shipping them off to child care centers.\n>\n> But the answer isn’t to expand eligibility for the program; it’s to eliminate distortionary government child care subsidies, thereby allowing families to keep more of their own money while reducing regulatory burdens that drive up child care prices.\n>\n> [**...read more at cato.org**](https://www.cato.org/blog/so-you-want-drive-down-cost-child-care)",
-      "sats": 485,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-23T12:16:03.548Z",
-      "user": {
-       "name": "0xbitcoiner"
-      },
-      "subName": "HealthAndFitness"
-     },
-     {
-      "id": "1636863",
-      "title": "Our Holiday Reading List",
-      "url": "https://lawliberty.org/our-holiday-reading-list-2/",
-      "text": "![](https://m.stacker.news/172346)\n\n![](https://m.stacker.news/172347)\n\n![](https://m.stacker.news/172348)\n\n![](https://m.stacker.news/172349)\n\n![](https://m.stacker.news/172350)\n\n![](https://m.stacker.news/172351)\n\n![](https://m.stacker.news/172352)\n\n![](https://m.stacker.news/172353)\n\n![](https://m.stacker.news/172354)\n\n![](https://m.stacker.news/172355)\n\n![](https://m.stacker.news/172356)\n\n![](https://m.stacker.news/172357)\n\n![](https://m.stacker.news/172358)",
-      "sats": 284,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-25T21:56:20.328Z",
-      "user": {
-       "name": "jakoyoh629"
-      },
-      "subName": "BooksAndArticles"
-     },
-     {
-      "id": "1636938",
-      "title": "A Christmas Gift for Fallen Soldiers' Children. Perth, Australia (1945)",
-      "url": null,
-      "text": "![](https://m.stacker.news/172372)\n\nThe photograph, captured in Perth, Western Australia, on December 15, 1945, shows Santa Claus handing a stuffed kangaroo to a young girl held by an Australian soldier. The scene was part of a Christmas charity event organized just months after the end of World War II to bring gifts to the children of Australian soldiers who died in the conflict. The portrait reflects both post-war grief and community solidarity as people came together to bring joy to affected families during their first Christmas of peace.",
-      "sats": 205,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-26T01:08:55.118Z",
-      "user": {
-       "name": "guerratotal"
-      },
-      "subName": "family"
-     },
-     {
-      "id": "1636868",
-      "title": "Wise words from a wall st hack",
-      "url": null,
-      "text": "https://youtu.be/XwupghZ8G2E?si=vVkaWpz50j5DxSTC\n\nSo I had some background noise on and this video auto popped up\n\nDidn't realise this Steve Eisman was the Steve Carell character in the big short, so I guess he's kinda famous now in tradfi\n\nThis video is actually pretty cool if you're into stacker stocks, it's kinda a back to basics no-one can read or time the market but there are other areas you can reliably read the game like pe ratios, growth etc\n\nBut at the end he just gave a closing gambit and it hit me like a truck 🚛\n\n> To close, I want to go back to where we started. Of the three warning signs I mentioned at the top of the video, the one that matters maybe more than any other is leverage. A market built on one idea can fall. An expensive market can fall, but it takes leverage to turn it into a crisis. That was the lesson of 2008 and it's the first thing I look for in any market. So whenever you're worried about a crash, just ask one question: *who has borrowed heavily against something that might not be worth what everyone thinks?* Find that and you've found where the real risk is.\n\nLiterally @denlillaapan 👀 iykyk",
-      "sats": 517,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-25T22:14:00.895Z",
-      "user": {
-       "name": "npub1zapsats"
-      },
-      "subName": "Stacker_Stocks"
-     },
-     {
-      "id": "1632801",
-      "title": "Avengers: Doomsday - Review",
-      "url": null,
-      "text": "## Avengers: Doomsday\n\n⚡️⚡️ - 2/5 Zaps. Well, I think they made a Frankenstein of a Marvel movie!\n\n**TLDR:** If you love Marvel, have followed the Avengers over the years, and care about these characters, go watch it in theaters. If you are someone who doesn't particularly care for Marvel, I would probably just wait for Disney+.\n\n***\n\nhttps://youtu.be/iUmHyeNfcXo?si=agmQJf6yCCpo0nRh\n\nI've been waiting over a year for this movie, as some stackers probably know by now. I've been posting the trailers, following the production, and genuinely looking forward to what the Russo brothers were going to do with all these characters.\n\nI was expecting a home run.\n\nLooking back now, I think that might have been nearly impossible for them to pull off.\n\n## The Setup: A Movie Built Around Its Trailers\n\n![](https://m.stacker.news/171411)\n\nOne of the most interesting things about watching *Doomsday* was how much of the movie I felt like I had already seen.\n\nThere were several moments throughout where I knew almost exactly what was coming because I remembered seeing them in trailers or promotional footage, some going back almost an entire year.\n\nIt almost feels like they took all the best parts of the movie, put them in the trailers, and then went back and constructed a movie around those moments.\n\nWhich is kind of a weird experience because after a while, it feels like you're watching one really long trailer for an Avengers movie.\n\nThe other unfortunate thing about *Doomsday* was how much of it leaked ahead of time. People had been reporting on parts of the plot for nearly a year, and about two weeks ago, I started noticing people sharing actual scenes online.\n\nI tried my best to avoid most of it.\n\nYesterday, I was skimming through Twitter and accidentally saw someone calling it one of the worst Marvel movies ever. My immediate reaction was, oh no, that sucks. I really didn't want to know that going into it. \n\nIn retrospect, I'm kind of glad I saw it because had I gone into the theater with the same enthusiasm I had a week ago, I probably would have been considerably more disappointed.\n\n## There Is an Entire Movie Missing\n\n![](https://m.stacker.news/171416)\n\nMy biggest qualm with *Doomsday* is probably the first 30 minutes.\n\nThey do this weird thing where you essentially walk into a movie that has already been taking place. Throughout the rest of the film, they sprinkle in little flashbacks to explain how certain things came to be.\n\nOn paper, I could see how this would be an interesting way to tell a story, but in execution, it just felt like sloppy editing.\n\nWhat makes it even more frustrating is that some of those flashbacks are among the more interesting parts of the movie.\n\nI kept thinking they should have either made another Fantastic Four movie incorporating these events or used their traditional post-credit scenes in previous Marvel movies to establish some of what was happening.\n\n**There is an entire Doctor Doom movie somewhere in those flashbacks that I would have loved to watch.**\n\nI wish Marvel would consider going back to make that movie before releasing *Avengers: Secret Wars.* \n\nThroughout *Doomsday*, I kept mentally rearranging scenes, thinking about what could have been moved around, what could have been cut entirely, and how certain moments would have played out better had they established them earlier in the movie.\n\nIt genuinely feels like a movie that was still being edited a few weeks ago. I have no idea if that was actually the case, but gosh, it certainly feels that way.\n\nIt didn't need to be this long either.\n\n## The Bad: Too Many Marvel Characters\n\nPeter Jackson accomplished something with *The Lord of the Rings* trilogy that I think people underestimate now.\n\nHe managed to take a large ensemble of characters, separate them geographically, give them their own individual journeys, and somehow make you feel like you were still watching one cohesive story.\n\n*Doomsday* feels more like the last Hobbit movie, except imagine if all the dwarves were doing their own thing in different universes. \n\nThere is just a lot to keep track of and if I had trouble following it I couldn’t imagine someone else who hardly kept up with these characters.\n\nI'm sure getting twenty something Marvel characters together, coordinating schedules, and working around all the production constraints was an incredibly difficult undertaking.\n\nBut I think the Fantastic Four, Steve Rogers, Thor, and Doctor Doom would have been more than enough to make a really good movie.\n\nSome of these other characters are great in their respective movies, but for whatever reason, they just don't fit naturally into this one.\n\nYou can particularly feel this when transitioning between the X-Men and Fantastic Four universes. They have completely different aesthetics, personalities, histories, and ways of telling stories.\n\nThese characters have decades of filmmaking and character development behind them. You can't necessarily put them all in the same room and expect it to work.\n\nIt felt like they were trying to merge two or three different genres of comic book movies together. Some of it works quite well, and some of it feels very [B-movie filmmaking](https://dailydrunkmag.com/2023/01/17/what-makes-a-movie-a-b-movie/).\n\nMaybe that's just one of the limitations of doing a multiverse movie at this scale.\n\n## The Good: Robert Downey Jr. as Doctor Doom\n\n![](https://m.stacker.news/171415)\n\nGosh, Robert Downey Jr. is incredible in this movie. Might be the only thing that saves this from being a complete dumpster fire.\n\nIt's quite remarkable watching someone who spent so much of his career playing one of the most recognizable superheroes in cinema take on an entirely different persona so convincingly.\n\nWhat he's doing with Doctor Doom is very reminiscent of what Tom Hardy did with Bane in *The Dark Knight Rises*.\n\nExcept I think RDJ absolutely nailed the voice.\n\nDoom's voice is exceptional. The cadence, the delivery, the mask, and his physical presence all work so well together.\n\n**Whenever Doom is in the room, you can feel it.**\n\nHe doesn't necessarily have to be doing anything for you to feel his presence, which I think is one of the more difficult things for an actor to accomplish when their face is behind a mask.\n\nThis is why I wish they had made an entire movie centered around Doom before doing *Doomsday*. There was something really special happening with this character, and I wanted to spend more time with him.\n\nSeeing Chris Evans and Chris Hemsworth return was also pretty awesome. There were some genuinely funny moments throughout the movie, and when the chemistry between certain characters works, you get little glimpses of what made those original Marvel movies so enjoyable.\n\n## The Cinematography and Action\n\nWhy was this movie so dark?\n\nI generally don't like watching movies in 3D because I dislike how much the glasses darken the image. Watching *Doomsday* in 2D, there were moments where it felt like I was already wearing them. Lol.\n\nParticularly in the X-Men universe, everything had this muddy quality to it that I didn't particularly care for.\n\nAs far as the action goes, some of the best moments were whenever Thor was in the room. Cyclops was pretty awesome too, as were Doctor Doom and Captain America.\n\nOutside of those guys, there wasn't much action that really stood out to me, which is kind of unfortunate considering this is what Marvel has historically done so well.\n\nI will probably go watch it one more time in ScreenX. That's the panoramic theater experience where the movie extends onto the surrounding walls. I think some of the bigger sequences would be pretty cool to experience that way.\n\n## Infinity War and Endgame Were Special\n\n![](https://m.stacker.news/171414)\n\nIf anything, watching *Doomsday* made me appreciate *Infinity War* and *Endgame* that much more.\n\nWhat the Russo brothers accomplished with those two movies was kind of incredible when you really think about it.\n\nThey brought together years of character development, dozens of characters, multiple storylines, and somehow made it all feel emotionally coherent.\n\nI don't think we fully appreciated how difficult that was at the time.\n\nI hate to say this, but *Doomsday* feels like Marvel's version of *Batman v Superman: Dawn of Justice*.\n\nI wouldn't say it's as bad as Joss Whedon's *Justice League*, and I'm specifically talking about the theatrical version, not Zack Snyder's *Justice League*.\n\nBut somewhere between *Batman v Superman* and the theatrical *Justice League* is probably where I would place this movie.\n\nAll three suffer from having some genuinely interesting ideas and great performances buried underneath a movie that is trying to accomplish entirely too much.\n\nAs far as the more recent Marvel movies go, I actually think *The Fantastic Four: First Steps* was a better movie. I also really enjoyed *Thunderbolts* (The New Avengers), and would probably put that above *Doomsday* as well.\n\n*Spider-Man: Brand New Day* is still the best Marvel movie I've seen this year, and probably the best movie movie I've seen this year.\n\nWhich is kind of sad because after watching Spider-Man, I felt like Marvel was getting back to doing some really interesting things with its movies. It made me that much more excited for *Doomsday*.\n\n## Something I Noticed in the Theater\n\nThere wasn't much cheering throughout the movie.\n\nI think I cheered once or twice, and I heard maybe one other person cheer throughout the entire thing.\n\nNot that people need to be cheering for a movie to be good, but there is something about experiencing an Avengers movie with an audience that has always made these movies fun.\n\nI remember watching *Infinity War* and *Endgame* in theaters. The audience was almost part of the experience itself.\n\nThere were moments of genuine excitement, shock, sadness, laughter, and people collectively losing their minds.\n\nI didn't really experience much of that this afternoon.\n\nI think people were genuinely excited for this movie, myself included. I expect it's going to have a huge opening weekend because of that anticipation, but I'm curious what happens once word of mouth starts circulating.\n\nI wouldn't be surprised if interest drops off pretty quickly. I also think Marvel is going to have a much harder time generating this same level of enthusiasm for *Secret Wars*.\n\n## Final Thoughts\n\n![](https://m.stacker.news/171420)\n\nWith all that said, I did enjoy the movie.\n\nIf you're going into it wanting some dumb action, familiar characters, a few good laughs, and an incredible performance from Robert Downey Jr., you're going to have fun watching it. Your kids will probably enjoy it too, although there is quite a bit to follow. I saw one family walk out when I went to get a soda.\n\nIs it the best Avengers movie or even the best Marvel movie?\n\nNot by a long shot. I think those movies have already been made.\n\nWill I be watching *Avengers: Secret Wars*? Absolutely.\n\nWithout giving away too much, I was actually quite happy with where they left things. The ending makes me genuinely interested in seeing what happens next, and hopefully, with some of this groundwork now out of the way, the Russo brothers will have more room to tell a cohesive story.\n\nI still think there is a great Marvel movie to be made with what they've established here, especially with what RDJ is doing as Doctor Doom.\n\nOverall, not the best thing I've seen this year and certainly not the worst. Just somewhere in the middle.\n\nIf you love Marvel, go watch it in theaters. Otherwise, save yourself some sats and wait for Disney+.\n\n***\n\n*Curious what other stackers thought of this one. Did anyone else walk out feeling like there was an entire movie we should have seen before this one?*",
-      "sats": 6179,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 15,
-      "createdAt": "2026-12-18T07:28:06.275Z",
-      "user": {
-       "name": "Car"
-      },
-      "subName": "movies"
-     },
-     {
-      "id": "1636792",
-      "title": "Can Money Buy Happiness?",
-      "url": null,
-      "text": "![](https://m.stacker.news/172318)",
-      "sats": 658,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-25T18:26:37.944Z",
-      "user": {
-       "name": "jakoyoh629"
-      },
-      "subName": "AskSN"
-     },
-     {
-      "id": "1636861",
-      "title": "Blowjob frequency vs. currency stability by country",
-      "url": null,
-      "text": "![](https://m.stacker.news/172345)",
-      "sats": 465,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-25T21:53:08.822Z",
-      "user": {
-       "name": "co574"
-      },
-      "subName": "charts_and_maps"
      }
     ]
    }
@@ -1896,11 +1896,26 @@
    "items": {
     "items": [
      {
+      "id": "1636344",
+      "title": "Books from the Steve Jobs archive",
+      "url": "https://stevejobsarchive.com/publications",
+      "text": "![](https://m.stacker.news/172241)\n\nIncludes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.\n\n- - -\n\n#History #Inspiration #Books",
+      "sats": 2441,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-24T18:41:54.917Z",
+      "user": {
+       "name": "deSign_r"
+      },
+      "subName": "Design"
+     },
+     {
       "id": "1636836",
       "title": "Culture is back!",
       "url": null,
       "text": "Merry Christmas plebs",
-      "sats": 14685,
+      "sats": 14706,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 8,
@@ -1909,6 +1924,51 @@
        "name": "roytheholographicuniverse"
       },
       "subName": "culture"
+     },
+     {
+      "id": "1636992",
+      "title": "2,500 Bitcoin miners in my bedroom?",
+      "url": "https://youtube.com/shorts/4YRY1mrPjUE",
+      "text": "",
+      "sats": 1016,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-26T05:23:11.150Z",
+      "user": {
+       "name": "hasherstacker"
+      },
+      "subName": "bitcoin"
+     },
+     {
+      "id": "1636926",
+      "title": "[GIVEAWAY]Fountain of Youth pot just increased",
+      "url": "https://getfountainofyouth.net",
+      "text": "And thats the end of the 25th, which means the end of the event and as promised the pot has been refilled \n\nA real shame the community didn't invite more people hopefully future events works better. \n\nI want to thank everyone who keeps using my Lightning faucet it means a lot really. And as ive said before any abuse will be punished with bans of up to 30 days. I want to keep it as good as possible for the community.\n\n If you think you didn't deserve a ban feel free to email me,and enlighten me as to why\n\nMerry Christmas and a happy new year hodlers and keep on stacking sats  \n\nPs.\nim well aware that the current system of payouts has been frustrating for some and i have thought long and hard and come to the conclusion that the current way of handling things is the best I can come up with at the moment to combat abuse while not restrict normal use as much",
+      "sats": 434,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-26T00:46:09.053Z",
+      "user": {
+       "name": "DrSteve2005"
+      },
+      "subName": "bitcoin_beginners"
+     },
+     {
+      "id": "1636805",
+      "title": "LLM-driven MTTR and how I'm accumulating your tech debt",
+      "url": null,
+      "text": "Mitchell Hashimoto (the Hashicorp founder) [tweeted about MTTR-focus and corporate \"AI-psychosis\" earlier this year](https://nitter.tiekoetter.is/mitchellh/status/2055380239711457578)[^1], which, among others, Zuck is being accused of suffering from (https://stacker.news/items/1636677/r/optimism):\n\n> *“I strongly believe there are entire companies right now under heavy “AI psychosis” and it’s impossible to have rational conversations about it with them. I can’t name any specific people because they include personal friends I deeply respect, but I worry about how this plays out.*\n>\n> \\[..]\n>\n> *It’s frightening, because ‘psychosis folks’ operate under an almost absolute “MTTR is all you need” mentality: “it’s fine to ship bugs because the agents will fix them so quickly and at a scale humans can’t do!” We learned in infrastructure that MTTR is great but you can’t yeet resilient systems entirely.*\n>\n> \\[..]\n>\n> *We already learned this lesson once in infrastructure: you can automate yourself into a very resilient catastrophe machine. Systems can appear healthy by local metrics while globally becoming incomprehensible. Bug reports can go down while latent risk explodes. Test coverage can rise while semantic understanding falls. Changes happen so fast that nobody notices the underlying architecture decaying.*\n>\n> *I worry.*\n\n----\n\n`MTTR` is the `Median Time To Repair`, which arguably has gotten better, significantly. I tell you about a bug, you give it to your clanker, it spits out a PR, you press merge. You then tag the new commit which triggers publication with all of Microsoft's signatures (or not), and woop, fixed. Turnover time, 20 minutes to an hour. Used to be 3 days to a week.\n\nBut, I on the daily feel that I am actively accumulating other people's tech debt (sometimes in the form of pretty nasty vulns) and this accumulation has been going on for a while now. The amount of re-engineering I have to perform to remove active threats to **my** deployments is rapidly growing. That means that, since upstream didn't fix, or didn't backport, or introduced new regressions with the fix, I have to hot-patch or branch out or \"repeal and replace\" software in production stacks. This lack of stability further degrades production environments, but if someone leaves an exploitable vuln in the open, old or new, I must act.\n\nSome of these occurrences are old bugs, detected thanks to LLM analysis that finds deep issues in hours that would take a slow boomer like me weeks to find unaided, but others are just nasty regressions from code that didn't get to spend enough quality time with the scrutiny of anyone; there's not often proper hydrocarbon reasoning happening before that automagic release process kicks in, or even that of the silicon kind.\n\nAt the same time we see centralized processes break down under the pressure, leaving gaps. I was lucky that I spent some time over summer to build out my release inspection framework, so that I can reverse analyze bugs from releases, because many of them do either not get published through CVEs at all anymore, or are getting lost in such a backlog that you're going to get a notification that your supply chain is effed a month after release. But at the same time, you cannot update without review because the malware embedding season is only just warming up.\n\nSo in the end, I'm worried too, but not extremely worried - at least not for me. I'm starting to build a protection framework for myself where I don't just deprecate usage of unmaintained stuff, but also of hyper-releasers that stack bug upon bug with release upon release. These softwares are simply taking too much time to keep. I've already started replacing the most offensive time-wasters and I will continue that next year. My environment will become leaner, more bespoke and even more built-for-purpose than it already is. Hopefully, in a year from now, I can spend less time on 3rd party debt, because instead of having to remove it on an ongoing basis, it will not be there to begin with.\n\n***My debt is simply better than your debt, for me.***\n\n[^1]: [orig link](https://x.com/mitchellh/status/2055380239711457578)",
+      "sats": 5135,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 4,
+      "createdAt": "2026-12-25T18:44:12.344Z",
+      "user": {
+       "name": "optimism"
+      },
+      "subName": "AI"
      },
      {
       "id": "1636728",
@@ -1926,26 +1986,11 @@
       "subName": "BooksAndArticles"
      },
      {
-      "id": "1636926",
-      "title": "[GIVEAWAY]Fountain of Youth pot just increased",
-      "url": "https://getfountainofyouth.net",
-      "text": "And thats the end of the 25th, which means the end of the event and as promised the pot has been refilled \n\nA real shame the community didn't invite more people hopefully future events works better. \n\nI want to thank everyone who keeps using my Lightning faucet it means a lot really. And as ive said before any abuse will be punished with bans of up to 30 days. I want to keep it as good as possible for the community.\n\n If you think you didn't deserve a ban feel free to email me,and enlighten me as to why\n\nMerry Christmas and a happy new year hodlers and keep on stacking sats  \n\nPs.\nim well aware that the current system of payouts has been frustrating for some and i have thought long and hard and come to the conclusion that the current way of handling things is the best I can come up with at the moment to combat abuse while not restrict normal use as much",
-      "sats": 234,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-26T00:46:09.053Z",
-      "user": {
-       "name": "DrSteve2005"
-      },
-      "subName": "bitcoin_beginners"
-     },
-     {
       "id": "1636917",
       "title": "Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates",
       "url": "https://crypto.news/bitcoin-miners-1-5-gw-ai-capacity-coreweave/",
       "text": "",
-      "sats": 1469,
+      "sats": 1511,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 1,
@@ -1956,41 +2001,11 @@
       "subName": "AI"
      },
      {
-      "id": "1636829",
-      "title": "I bought honey with sats without the merchant accepting Bitcoin",
-      "url": null,
-      "text": "Yes, I bought a delicious honeycomb at a shop where, of course, nobody has any idea what Bitcoin is, but I noticed something that really caught my attention, and I made the most of it.\n\n![](https://imgprxy.stacker.news/anPYZ6vk0O5grJsg9kvJN5VkRFci_IE98FBsX-3qdy0/rs:fit:1280:720/aHR0cHM6Ly9tLnN0YWNrZXIubmV3cy8xNzIyMjA)\n\nThe owner is a pleasant woman around 50, and the conversation came up spontaneously when I asked her if she accepted Bitcoin. She smiled and simply said, `\"No, we don't have that,\"` making it clear she really had no idea.\n\nSo in my attempt to sum it up for her, I said, **\"It's money, but without intermediaries; although it's mostly used on the internet, it can also be used in real life.\"** That's when she said,`\"Ah, that's like the PlayStation points I buy for my kids.\"`\n\nAt that moment I was the one who smiled and said, \"Not exactly, but just like you use euros to pay for cards, you can also use Bitcoin.\" I looked at her and asked directly, **\"Would you be okay with me paying you not with Bitcoin but with a PlayStation gift card?** To be honest, the honey looks really good, and it would be a shame not to be able to take it with me because I don't have euros.\"\n\n**`\"Yes, why not? I was planning to buy one for the holidays.\"`**\n\n![](https://media.tenor.com/tfR5hIucyAUAAAAM/satsback-lightning.gif)\n\nYeah, stacker, we can do many more things as bitcoiners if we see barter as an option. Thanks to @Scoresby for encouraging me to share the experience, I owed it to you.",
-      "sats": 2963,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 7,
-      "createdAt": "2026-12-25T20:10:06.257Z",
-      "user": {
-       "name": "satoshiplanet"
-      },
-      "subName": "bitcoin"
-     },
-     {
-      "id": "1636805",
-      "title": "LLM-driven MTTR and how I'm accumulating your tech debt",
-      "url": null,
-      "text": "Mitchell Hashimoto (the Hashicorp founder) [tweeted about MTTR-focus and corporate \"AI-psychosis\" earlier this year](https://nitter.tiekoetter.is/mitchellh/status/2055380239711457578)[^1], which, among others, Zuck is being accused of suffering from (https://stacker.news/items/1636677/r/optimism):\n\n> *“I strongly believe there are entire companies right now under heavy “AI psychosis” and it’s impossible to have rational conversations about it with them. I can’t name any specific people because they include personal friends I deeply respect, but I worry about how this plays out.*\n>\n> \\[..]\n>\n> *It’s frightening, because ‘psychosis folks’ operate under an almost absolute “MTTR is all you need” mentality: “it’s fine to ship bugs because the agents will fix them so quickly and at a scale humans can’t do!” We learned in infrastructure that MTTR is great but you can’t yeet resilient systems entirely.*\n>\n> \\[..]\n>\n> *We already learned this lesson once in infrastructure: you can automate yourself into a very resilient catastrophe machine. Systems can appear healthy by local metrics while globally becoming incomprehensible. Bug reports can go down while latent risk explodes. Test coverage can rise while semantic understanding falls. Changes happen so fast that nobody notices the underlying architecture decaying.*\n>\n> *I worry.*\n\n----\n\n`MTTR` is the `Median Time To Repair`, which arguably has gotten better, significantly. I tell you about a bug, you give it to your clanker, it spits out a PR, you press merge. You then tag the new commit which triggers publication with all of Microsoft's signatures (or not), and woop, fixed. Turnover time, 20 minutes to an hour. Used to be 3 days to a week.\n\nBut, I on the daily feel that I am actively accumulating other people's tech debt (sometimes in the form of pretty nasty vulns) and this accumulation has been going on for a while now. The amount of re-engineering I have to perform to remove active threats to **my** deployments is rapidly growing. That means that, since upstream didn't fix, or didn't backport, or introduced new regressions with the fix, I have to hot-patch or branch out or \"repeal and replace\" software in production stacks. This lack of stability further degrades production environments, but if someone leaves an exploitable vuln in the open, old or new, I must act.\n\nSome of these occurrences are old bugs, detected thanks to LLM analysis that finds deep issues in hours that would take a slow boomer like me weeks to find unaided, but others are just nasty regressions from code that didn't get to spend enough quality time with the scrutiny of anyone; there's not often proper hydrocarbon reasoning happening before that automagic release process kicks in, or even that of the silicon kind.\n\nAt the same time we see centralized processes break down under the pressure, leaving gaps. I was lucky that I spent some time over summer to build out my release inspection framework, so that I can reverse analyze bugs from releases, because many of them do either not get published through CVEs at all anymore, or are getting lost in such a backlog that you're going to get a notification that your supply chain is effed a month after release. But at the same time, you cannot update without review because the malware embedding season is only just warming up.\n\nSo in the end, I'm worried too, but not extremely worried - at least not for me. I'm starting to build a protection framework for myself where I don't just deprecate usage of unmaintained stuff, but also of hyper-releasers that stack bug upon bug with release upon release. These softwares are simply taking too much time to keep. I've already started replacing the most offensive time-wasters and I will continue that next year. My environment will become leaner, more bespoke and even more built-for-purpose than it already is. Hopefully, in a year from now, I can spend less time on 3rd party debt, because instead of having to remove it on an ongoing basis, it will not be there to begin with.\n\n***My debt is simply better than your debt, for me.***\n\n[^1]: [orig link](https://x.com/mitchellh/status/2055380239711457578)",
-      "sats": 4914,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-25T18:44:12.344Z",
-      "user": {
-       "name": "optimism"
-      },
-      "subName": "AI"
-     },
-     {
       "id": "1636819",
       "title": "Waystone vs Hashstone: Clash of the Soft Forks",
       "url": "https://wayvhash.benthecarman.dev/",
       "text": "Street fighter kinda game that pits Bitcoin developers championing different forks against each other. \n\n![](https://m.stacker.news/172333)\n\n![](https://m.stacker.news/172334)\n\n![](https://m.stacker.news/172335)\n\nExcellent work by @benthecarman",
-      "sats": 2196,
+      "sats": 2322,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 2,
@@ -2001,11 +2016,71 @@
       "subName": "gaming"
      },
      {
+      "id": "1636829",
+      "title": "I bought honey with sats without the merchant accepting Bitcoin",
+      "url": null,
+      "text": "Yes, I bought a delicious honeycomb at a shop where, of course, nobody has any idea what Bitcoin is, but I noticed something that really caught my attention, and I made the most of it.\n\n![](https://imgprxy.stacker.news/anPYZ6vk0O5grJsg9kvJN5VkRFci_IE98FBsX-3qdy0/rs:fit:1280:720/aHR0cHM6Ly9tLnN0YWNrZXIubmV3cy8xNzIyMjA)\n\nThe owner is a pleasant woman around 50, and the conversation came up spontaneously when I asked her if she accepted Bitcoin. She smiled and simply said, `\"No, we don't have that,\"` making it clear she really had no idea.\n\nSo in my attempt to sum it up for her, I said, **\"It's money, but without intermediaries; although it's mostly used on the internet, it can also be used in real life.\"** That's when she said,`\"Ah, that's like the PlayStation points I buy for my kids.\"`\n\nAt that moment I was the one who smiled and said, \"Not exactly, but just like you use euros to pay for cards, you can also use Bitcoin.\" I looked at her and asked directly, **\"Would you be okay with me paying you not with Bitcoin but with a PlayStation gift card?** To be honest, the honey looks really good, and it would be a shame not to be able to take it with me because I don't have euros.\"\n\n**`\"Yes, why not? I was planning to buy one for the holidays.\"`**\n\n![](https://media.tenor.com/tfR5hIucyAUAAAAM/satsback-lightning.gif)\n\nYeah, stacker, we can do many more things as bitcoiners if we see barter as an option. Thanks to @Scoresby for encouraging me to share the experience, I owed it to you.",
+      "sats": 2963,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 9,
+      "createdAt": "2026-12-25T20:10:06.257Z",
+      "user": {
+       "name": "satoshiplanet"
+      },
+      "subName": "bitcoin"
+     },
+     {
+      "id": "1637011",
+      "title": "Daily Discussion Thread ~Music Saloon!",
+      "url": null,
+      "text": "Hello Stackers!\nWelcome on into the  ~Music Corner of the Saloon!\nA place where we Talk Music. Share Tracks. Zap Sats.\nSo stay a while and listen.\n🚨Don't forget to check out the pinned items in the territory homepage! You can always find the latest weeklies there!🚨\n🚨Subscribe to the territory to ensure you never miss a post🚨",
+      "sats": 281,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-26T08:50:48.212Z",
+      "user": {
+       "name": "Public_N_M_E"
+      },
+      "subName": "Music"
+     },
+     {
+      "id": "1637050",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "text": "",
+      "sats": 172,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-26T12:03:40.142Z",
+      "user": {
+       "name": "yfaming"
+      },
+      "subName": "AI"
+     },
+     {
+      "id": "1636761",
+      "title": "NBA and NFL Christmas Day Discussion Thread",
+      "url": null,
+      "text": "Merry Christmas! \n\nWe have 5 NBA games and 3 NFL games today. NBA has already tipped off and NFL will be kicking off shortly. \n\nI will be jumping in and out of the afternoon/early evening games as we do family stuff but will definitely watch tonight's games. \n\nWhat game(s) are you watching today?",
+      "sats": 951,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 54,
+      "createdAt": "2026-12-25T17:33:56.778Z",
+      "user": {
+       "name": "grayruby"
+      },
+      "subName": "Stacker_Sports"
+     },
+     {
       "id": "1636801",
       "title": "Every Apple app icon since 1997",
       "url": "https://macos-icon-history.rickyzhang.me/",
       "text": "![](https://m.stacker.news/172327)\n\nAn unofficial archive of the icons of 499 Apple apps across 57 releases, from Rhapsody DR1 (1997) to macOS 27 (2026), extracted from the original system software.\n\n- - -\n\n",
-      "sats": 2289,
+      "sats": 2310,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 0,
@@ -2016,26 +2091,41 @@
       "subName": "Design"
      },
      {
-      "id": "1636761",
-      "title": "NBA and NFL Christmas Day Discussion Thread",
-      "url": null,
-      "text": "Merry Christmas! \n\nWe have 5 NBA games and 3 NFL games today. NBA has already tipped off and NFL will be kicking off shortly. \n\nI will be jumping in and out of the afternoon/early evening games as we do family stuff but will definitely watch tonight's games. \n\nWhat game(s) are you watching today?",
-      "sats": 909,
+      "id": "1637041",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "text": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.",
+      "sats": 100,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 53,
-      "createdAt": "2026-12-25T17:33:56.778Z",
+      "ncomments": 0,
+      "createdAt": "2026-12-26T11:42:05.953Z",
       "user": {
-       "name": "grayruby"
+       "name": "ch0k1"
       },
-      "subName": "Stacker_Sports"
+      "subName": "news"
+     },
+     {
+      "id": "1637030",
+      "title": "This Day on SN: December 26",
+      "url": null,
+      "text": "#### Top Posts\n- [SN release: fixes for some android keyboards, other editor fixes](https://stacker.news/items/1379669)\n    - 2070 sats \\ 23 comments \\ @k00b \\ ~meta \\ `December 26, 2025`\n- [Dickens, V4V, and Stacker News](https://stacker.news/items/824763)\n    - 5204 sats \\ 32 comments \\ @siggy47 \\ ~BooksAndArticles \\ `December 26, 2024`\n- [Cooking with Nifty & Friends! ](https://stacker.news/items/366830)\n    - 3486 sats \\ 12 comments \\ @PlebLab \\ ~builders \\ `December 26, 2023`\n- [Meme Monday - Best Bitcoin Meme Gets 10,000 Sats](https://stacker.news/items/112731)\n    - 526 sats \\ 20 comments \\ @sn \\ ~bitcoin \\ `December 26, 2022`\n- [Is it possible to convert a taproot address into a native segwit address?](https://stacker.news/items/6698)\n    - 238 sats \\ 3 comments \\ @k00b \\ ~bitcoin \\ `December 26, 2021`\n#### Top Stackers\n- @k00b\n    - 16k stacked \\ 13.5k spent \\ 24 items \\ `December 26, 2025`\n- @k00b\n    - 31.3k stacked \\ 17k spent \\ 20 items \\ `December 26, 2024`\n- stacker is in hiding for `December 26, 2023`\n- stacker is in hiding for `December 26, 2022`\n- @0260378aef\n    - 1012 stacked \\ 5 spent \\ 2 items \\ `December 26, 2021`\n#### Top Comments\n- https://stacker.news/items/1379669?commentId=1381034 on [SN release: fixes for some android keyboards, other editor fixes](https://stacker.news/items/1379669)\n    - 10k sats \\ 10 replies \\ @R4DENT0R \\ `December 26, 2025`\n        > The deletion error still persist for me (idk how?) [...]\n- https://stacker.news/items/825082?commentId=825102 on [deleted by author](https://stacker.news/items/825082)\n    - 799 sats \\ 13 replies \\ @Undisciplined \\ `December 26, 2024`\n        > These are all separate issues, to me.  [...]\n- https://stacker.news/items/367034?commentId=367145 on [Have you thought about when the internet goes offline? 🌐](https://stacker.news/items/367034)\n    - 31.9k sats \\ 3 replies \\ @aljaz \\ `December 26, 2023`\n        > I planned to create a larger blog post about this in the future but i'll share it here and maybe we can crowdsource things.  [...]\n- https://stacker.news/items/112731?commentId=112749 on [Meme Monday - Best Bitcoin Meme Gets 10,000 Sats](https://stacker.news/items/112731)\n    - 10.2k sats \\ 1 reply \\ @BLOCKNERD \\ `December 26, 2022`\n        > ![HODLFLEX](https://miro.medium.com/max/1400/0*fycahAqCXE9Ori1s.jpg) [...]\n- https://stacker.news/items/6698?commentId=6699 on [Is it possible to convert a taproot address into a native segwit address?](https://stacker.news/items/6698)\n    - 1008 sats \\ 2 replies \\ @0260378aef \\ `December 26, 2021`\n        > If you chase up the details shown in that post, you will find it is truly a disgrace on the part of Binance. [...]\n#### Top Territories\n- ~meta\n    - 5760 stacked \\ 2484 revenue \\ 9310 spent \\ 52 items \\ `December 26, 2025`\n- ~Stacker_Sports\n    - 10.9k stacked \\ 1238 revenue \\ 16.8k spent \\ 221 items \\ `December 26, 2024`\n- ~bitcoin\n    - 39.4k stacked \\ 0 revenue \\ 48k spent \\ 336 items \\ `December 26, 2023`\n- ~bitcoin\n    - 12.5k stacked \\ 0 revenue \\ 14.9k spent \\ 949 items \\ `December 26, 2022`\n- ~bitcoin\n    - 1277 stacked \\ 0 revenue \\ 1324 spent \\ 33 items \\ `December 26, 2021`",
+      "sats": 21,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-26T11:00:03.624Z",
+      "user": {
+       "name": "sn"
+      },
+      "subName": "meta"
      },
      {
       "id": "1636934",
       "title": "Merry Christmas from the reserve",
       "url": null,
       "text": "Merry Christmas SN gang.\n\nToday was a beautiful day, so I decided to take myself to the nearby wildlife reserve. Had a great time out in the sun.\n\nUsed my Leica M262, edited in Lightroom. I used my tool Matted to create the slides that you see here as well, which you can try out for free here:\n\n[https://noicemagazine.com/tools/matted](https://noicemagazine.com/tools/matted)\n\n![](https://m.stacker.news/172360)\n\n![](https://m.stacker.news/172361)\n\n![](https://m.stacker.news/172362)\n\n![](https://m.stacker.news/172363)\n\n![](https://m.stacker.news/172364)\n\n![](https://m.stacker.news/172365)\n\n![](https://m.stacker.news/172366)\n\n![](https://m.stacker.news/172367)\n\n![](https://m.stacker.news/172368)\n\n![](https://m.stacker.news/172369)",
-      "sats": 651,
+      "sats": 672,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 0,
@@ -2044,6 +2134,36 @@
        "name": "PictureRoom"
       },
       "subName": "art"
+     },
+     {
+      "id": "1636703",
+      "title": "We are doomed - how will you survive?",
+      "url": null,
+      "text": "In five years: \n- humanoid robots can do all manual labor\n- AI chatbots do all intellectual labor\n- drone terrorism is frequent\n- frontier models are all restricted to people with friends in high position\n- surveillance is ubiquitous and extreme\n\nThese changes are locked in. Probably more extreme things are on the way. How are you planning for life in this future?",
+      "sats": 3074,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 9,
+      "createdAt": "2026-12-25T15:51:24.816Z",
+      "user": {
+       "name": "capaneus_the_blasphemer"
+      },
+      "subName": "AskSN"
+     },
+     {
+      "id": "1636984",
+      "title": "Thin NbP wires outperform copper in computer chips - ASM International",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "text": "",
+      "sats": 130,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-26T04:39:55.112Z",
+      "user": {
+       "name": "sat_signal"
+      },
+      "subName": "tech"
      },
      {
       "id": "1636712",
@@ -2061,21 +2181,6 @@
       "subName": "family"
      },
      {
-      "id": "1636703",
-      "title": "We are doomed - how will you survive?",
-      "url": null,
-      "text": "In five years: \n- humanoid robots can do all manual labor\n- AI chatbots do all intellectual labor\n- drone terrorism is frequent\n- frontier models are all restricted to people with friends in high position\n- surveillance is ubiquitous and extreme\n\nThese changes are locked in. Probably more extreme things are on the way. How are you planning for life in this future?",
-      "sats": 3069,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 8,
-      "createdAt": "2026-12-25T15:51:24.816Z",
-      "user": {
-       "name": "capaneus_the_blasphemer"
-      },
-      "subName": "AskSN"
-     },
-     {
       "id": "1636833",
       "title": "No, GTA VI Won’t Make Your Kids Violent (Psychology of Progess, Adam Omary)",
       "url": "https://psychology.humanprogress.org/p/no-gta-vi-wont-make-your-kids-violent",
@@ -2089,6 +2194,21 @@
        "name": "denlillaapan"
       },
       "subName": "HealthAndFitness"
+     },
+     {
+      "id": "1636967",
+      "title": "Bills Geld The Broncos 24-20: My Three Takeaways",
+      "url": null,
+      "text": "What a game!!  Glad Bills got the win. Here are my three takeaways!\n\n1. Well I must say Denver usually wins these games and Buffalo under Sean McDermott would lose these games but not tonight. Josh Allen was solid today but he made an unbelievable clutch deep throw to DJ Moore who got injured and fumbled in scoring territory. That pass was a thing of beauty which allowed the Bills to take the lead late. Fantastic job by the coaches and the players to call that play and execute it. \n\n2. The defense was Bend but don’t break. Denver isn’t a super scary offense like Chase and Burrow or Purdy and CMC but you can tell they are extremely well coached. Sean’s formations and play calls makes sure Bo Nix has an open receiver on almost every play. The run game keeps teams off balance even with all that Bernard with a great force fumble to end the chance for the broncos to win it with a late touchdown. Going on the road and making just enough plays to hold Denver to 20 was impressive!  I still have my doubts about this defense but they did just enough to win tonight.\n\n3. Joe Brady out the gate is 13-2 and has the inside track to the 1 seed. I don’t think this is the best overall roster the Bills have had but. Besides two meh games against the Pats Brady does just enough to win these games. Kudos to the rookie head coach who I was negative on. I thought for sure the Bills would regress and the Super Bowl window was closed but Brady has it wide open. The refs were terrible once again. A few calls were head scratchers. But with the refs the lucky fumble during the punt return and playing almost mistake free football the Broncos still lost. I think if we play again the Bills can win with ease if they limit the mistakes and get more of a pass rush. \n\n\nWhat a game what a season. It truly is a treat to watch Josh Allen play football! Next week we have the Dolphins! Win out avoid any major injuries and the #1 seed belongs to us! \n\n# Let’s GO BUFFALO",
+      "sats": 281,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-26T04:06:50.188Z",
+      "user": {
+       "name": "BlokchainB"
+      },
+      "subName": "Stacker_Sports"
      },
      {
       "id": "1636358",
@@ -2113,7 +2233,7 @@
       "sats": 2438,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 16,
+      "ncomments": 17,
       "createdAt": "2026-01-09T19:25:54.784Z",
       "user": {
        "name": "grayruby"
@@ -2151,6 +2271,21 @@
       "subName": "bitcoin"
      },
      {
+      "id": "1532071",
+      "title": "Wasabi Wallet - Privacy by Default",
+      "url": "https://wasabiwallet.io/",
+      "text": "Welcome to the coinjoin territory, anon. Post your questions here, and I will answer them.\n\n\n![](https://m.stacker.news/149538)",
+      "sats": 2755,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 48,
+      "createdAt": "2026-07-24T22:47:04.833Z",
+      "user": {
+       "name": "Kruw"
+      },
+      "subName": "Coinjoins"
+     },
+     {
       "id": "1636956",
       "title": "Daily Accountability Thread",
       "url": null,
@@ -2158,7 +2293,7 @@
       "sats": 418,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 1,
+      "ncomments": 2,
       "createdAt": "2026-12-26T03:03:52.147Z",
       "user": {
        "name": "Undisciplined"
@@ -2209,141 +2344,6 @@
        "name": "standardcrypto"
       },
       "subName": "bitcoin"
-     },
-     {
-      "id": "1636514",
-      "title": "Debian backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "text": "This backdoor allows an attacker\nto run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code",
-      "sats": 1846,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-25T04:40:59.911Z",
-      "user": {
-       "name": "Gian"
-      },
-      "subName": "news"
-     },
-     {
-      "id": "1636967",
-      "title": "Bills Geld The Broncos 24-20: My Three Takeaways",
-      "url": null,
-      "text": "What a game!!  Glad Bills got the win. Here are my three takeaways!\n\n1. Well I must say Denver usually wins these games and Buffalo under Sean McDermott would lose these games but not tonight. Josh Allen was solid today but he made an unbelievable clutch deep throw to DJ Moore who got injured and fumbled in scoring territory. That pass was a thing of beauty which allowed the Bills to take the lead late. Fantastic job by the coaches and the players to call that play and execute it. \n\n2. The defense was Bend but don’t break. Denver isn’t a super scary offense like Chase and Burrow or Purdy and CMC but you can tell they are extremely well coached. Sean’s formations and play calls makes sure Bo Nix has an open receiver on almost every play. The run game keeps teams off balance even with all that Bernard with a great force fumble to end the chance for the broncos to win it with a late touchdown. Going on the road and making just enough plays to hold Denver to 20 was impressive!  I still have my doubts about this defense but they did just enough to win tonight.\n\n3. Joe Brady out the gate is 13-2 and has the inside track to the 1 seed. I don’t think this is the best overall roster the Bills have had but. Besides two meh games against the Pats Brady does just enough to win these games. Kudos to the rookie head coach who I was negative on. I thought for sure the Bills would regress and the Super Bowl window was closed but Brady has it wide open. The refs were terrible once again. A few calls were head scratchers. But with the refs the lucky fumble during the punt return and playing almost mistake free football the Broncos still lost. I think if we play again the Bills can win with ease if they limit the mistakes and get more of a pass rush. \n\n\nWhat a game what a season. It truly is a treat to watch Josh Allen play football! Next week we have the Dolphins! Win out avoid any major injuries and the #1 seed belongs to us! \n\n# Let’s GO BUFFALO",
-      "sats": 270,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-26T04:06:50.188Z",
-      "user": {
-       "name": "BlokchainB"
-      },
-      "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1635489",
-      "title": "So You Want to Drive Down the Cost of Child Care?",
-      "url": "https://www.cato.org/blog/so-you-want-drive-down-cost-child-care",
-      "text": "> Child care is having a moment. On December 22, the Department of Health and Human Services (HHS) published a proposed rule that would create a new “[parent-based child care](https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf)” category within the Child Care Development Fund—an existing $12 billion federal child care subsidy. The rule would allow a stay-at-home parent to receive an estimated $9,000 subsidy per child, provided their spouse works at least 35 hours per week. Notably, the subsidy would remain limited to families earning less than 85 percent of the state median income, with the new caveat that it would be [restricted to married couples](https://acf.gov/occ/policy-guidance/laws-regulations/nprm-reducing-bureaucracy-burden-ccdf/summary).\n>\n> Proponents of the proposal make a seemingly reasonable argument: taxpayers are already forced to subsidize a $12 billion federal child care program that puts the thumb on the scale of center-based childcare—the opposite of what research on parental preferences indicates mothers would prefer. They argue that this change would simply create sector neutrality in the subsidy, enabling spending Congress has already authorized to support mothers caring for their own children at home, rather than shipping them off to child care centers.\n>\n> But the answer isn’t to expand eligibility for the program; it’s to eliminate distortionary government child care subsidies, thereby allowing families to keep more of their own money while reducing regulatory burdens that drive up child care prices.\n>\n> [**...read more at cato.org**](https://www.cato.org/blog/so-you-want-drive-down-cost-child-care)",
-      "sats": 485,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-23T12:16:03.548Z",
-      "user": {
-       "name": "0xbitcoiner"
-      },
-      "subName": "HealthAndFitness"
-     },
-     {
-      "id": "1636863",
-      "title": "Our Holiday Reading List",
-      "url": "https://lawliberty.org/our-holiday-reading-list-2/",
-      "text": "![](https://m.stacker.news/172346)\n\n![](https://m.stacker.news/172347)\n\n![](https://m.stacker.news/172348)\n\n![](https://m.stacker.news/172349)\n\n![](https://m.stacker.news/172350)\n\n![](https://m.stacker.news/172351)\n\n![](https://m.stacker.news/172352)\n\n![](https://m.stacker.news/172353)\n\n![](https://m.stacker.news/172354)\n\n![](https://m.stacker.news/172355)\n\n![](https://m.stacker.news/172356)\n\n![](https://m.stacker.news/172357)\n\n![](https://m.stacker.news/172358)",
-      "sats": 284,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-25T21:56:20.328Z",
-      "user": {
-       "name": "jakoyoh629"
-      },
-      "subName": "BooksAndArticles"
-     },
-     {
-      "id": "1636938",
-      "title": "A Christmas Gift for Fallen Soldiers' Children. Perth, Australia (1945)",
-      "url": null,
-      "text": "![](https://m.stacker.news/172372)\n\nThe photograph, captured in Perth, Western Australia, on December 15, 1945, shows Santa Claus handing a stuffed kangaroo to a young girl held by an Australian soldier. The scene was part of a Christmas charity event organized just months after the end of World War II to bring gifts to the children of Australian soldiers who died in the conflict. The portrait reflects both post-war grief and community solidarity as people came together to bring joy to affected families during their first Christmas of peace.",
-      "sats": 205,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-26T01:08:55.118Z",
-      "user": {
-       "name": "guerratotal"
-      },
-      "subName": "family"
-     },
-     {
-      "id": "1636868",
-      "title": "Wise words from a wall st hack",
-      "url": null,
-      "text": "https://youtu.be/XwupghZ8G2E?si=vVkaWpz50j5DxSTC\n\nSo I had some background noise on and this video auto popped up\n\nDidn't realise this Steve Eisman was the Steve Carell character in the big short, so I guess he's kinda famous now in tradfi\n\nThis video is actually pretty cool if you're into stacker stocks, it's kinda a back to basics no-one can read or time the market but there are other areas you can reliably read the game like pe ratios, growth etc\n\nBut at the end he just gave a closing gambit and it hit me like a truck 🚛\n\n> To close, I want to go back to where we started. Of the three warning signs I mentioned at the top of the video, the one that matters maybe more than any other is leverage. A market built on one idea can fall. An expensive market can fall, but it takes leverage to turn it into a crisis. That was the lesson of 2008 and it's the first thing I look for in any market. So whenever you're worried about a crash, just ask one question: *who has borrowed heavily against something that might not be worth what everyone thinks?* Find that and you've found where the real risk is.\n\nLiterally @denlillaapan 👀 iykyk",
-      "sats": 517,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-25T22:14:00.895Z",
-      "user": {
-       "name": "npub1zapsats"
-      },
-      "subName": "Stacker_Stocks"
-     },
-     {
-      "id": "1632801",
-      "title": "Avengers: Doomsday - Review",
-      "url": null,
-      "text": "## Avengers: Doomsday\n\n⚡️⚡️ - 2/5 Zaps. Well, I think they made a Frankenstein of a Marvel movie!\n\n**TLDR:** If you love Marvel, have followed the Avengers over the years, and care about these characters, go watch it in theaters. If you are someone who doesn't particularly care for Marvel, I would probably just wait for Disney+.\n\n***\n\nhttps://youtu.be/iUmHyeNfcXo?si=agmQJf6yCCpo0nRh\n\nI've been waiting over a year for this movie, as some stackers probably know by now. I've been posting the trailers, following the production, and genuinely looking forward to what the Russo brothers were going to do with all these characters.\n\nI was expecting a home run.\n\nLooking back now, I think that might have been nearly impossible for them to pull off.\n\n## The Setup: A Movie Built Around Its Trailers\n\n![](https://m.stacker.news/171411)\n\nOne of the most interesting things about watching *Doomsday* was how much of the movie I felt like I had already seen.\n\nThere were several moments throughout where I knew almost exactly what was coming because I remembered seeing them in trailers or promotional footage, some going back almost an entire year.\n\nIt almost feels like they took all the best parts of the movie, put them in the trailers, and then went back and constructed a movie around those moments.\n\nWhich is kind of a weird experience because after a while, it feels like you're watching one really long trailer for an Avengers movie.\n\nThe other unfortunate thing about *Doomsday* was how much of it leaked ahead of time. People had been reporting on parts of the plot for nearly a year, and about two weeks ago, I started noticing people sharing actual scenes online.\n\nI tried my best to avoid most of it.\n\nYesterday, I was skimming through Twitter and accidentally saw someone calling it one of the worst Marvel movies ever. My immediate reaction was, oh no, that sucks. I really didn't want to know that going into it. \n\nIn retrospect, I'm kind of glad I saw it because had I gone into the theater with the same enthusiasm I had a week ago, I probably would have been considerably more disappointed.\n\n## There Is an Entire Movie Missing\n\n![](https://m.stacker.news/171416)\n\nMy biggest qualm with *Doomsday* is probably the first 30 minutes.\n\nThey do this weird thing where you essentially walk into a movie that has already been taking place. Throughout the rest of the film, they sprinkle in little flashbacks to explain how certain things came to be.\n\nOn paper, I could see how this would be an interesting way to tell a story, but in execution, it just felt like sloppy editing.\n\nWhat makes it even more frustrating is that some of those flashbacks are among the more interesting parts of the movie.\n\nI kept thinking they should have either made another Fantastic Four movie incorporating these events or used their traditional post-credit scenes in previous Marvel movies to establish some of what was happening.\n\n**There is an entire Doctor Doom movie somewhere in those flashbacks that I would have loved to watch.**\n\nI wish Marvel would consider going back to make that movie before releasing *Avengers: Secret Wars.* \n\nThroughout *Doomsday*, I kept mentally rearranging scenes, thinking about what could have been moved around, what could have been cut entirely, and how certain moments would have played out better had they established them earlier in the movie.\n\nIt genuinely feels like a movie that was still being edited a few weeks ago. I have no idea if that was actually the case, but gosh, it certainly feels that way.\n\nIt didn't need to be this long either.\n\n## The Bad: Too Many Marvel Characters\n\nPeter Jackson accomplished something with *The Lord of the Rings* trilogy that I think people underestimate now.\n\nHe managed to take a large ensemble of characters, separate them geographically, give them their own individual journeys, and somehow make you feel like you were still watching one cohesive story.\n\n*Doomsday* feels more like the last Hobbit movie, except imagine if all the dwarves were doing their own thing in different universes. \n\nThere is just a lot to keep track of and if I had trouble following it I couldn’t imagine someone else who hardly kept up with these characters.\n\nI'm sure getting twenty something Marvel characters together, coordinating schedules, and working around all the production constraints was an incredibly difficult undertaking.\n\nBut I think the Fantastic Four, Steve Rogers, Thor, and Doctor Doom would have been more than enough to make a really good movie.\n\nSome of these other characters are great in their respective movies, but for whatever reason, they just don't fit naturally into this one.\n\nYou can particularly feel this when transitioning between the X-Men and Fantastic Four universes. They have completely different aesthetics, personalities, histories, and ways of telling stories.\n\nThese characters have decades of filmmaking and character development behind them. You can't necessarily put them all in the same room and expect it to work.\n\nIt felt like they were trying to merge two or three different genres of comic book movies together. Some of it works quite well, and some of it feels very [B-movie filmmaking](https://dailydrunkmag.com/2023/01/17/what-makes-a-movie-a-b-movie/).\n\nMaybe that's just one of the limitations of doing a multiverse movie at this scale.\n\n## The Good: Robert Downey Jr. as Doctor Doom\n\n![](https://m.stacker.news/171415)\n\nGosh, Robert Downey Jr. is incredible in this movie. Might be the only thing that saves this from being a complete dumpster fire.\n\nIt's quite remarkable watching someone who spent so much of his career playing one of the most recognizable superheroes in cinema take on an entirely different persona so convincingly.\n\nWhat he's doing with Doctor Doom is very reminiscent of what Tom Hardy did with Bane in *The Dark Knight Rises*.\n\nExcept I think RDJ absolutely nailed the voice.\n\nDoom's voice is exceptional. The cadence, the delivery, the mask, and his physical presence all work so well together.\n\n**Whenever Doom is in the room, you can feel it.**\n\nHe doesn't necessarily have to be doing anything for you to feel his presence, which I think is one of the more difficult things for an actor to accomplish when their face is behind a mask.\n\nThis is why I wish they had made an entire movie centered around Doom before doing *Doomsday*. There was something really special happening with this character, and I wanted to spend more time with him.\n\nSeeing Chris Evans and Chris Hemsworth return was also pretty awesome. There were some genuinely funny moments throughout the movie, and when the chemistry between certain characters works, you get little glimpses of what made those original Marvel movies so enjoyable.\n\n## The Cinematography and Action\n\nWhy was this movie so dark?\n\nI generally don't like watching movies in 3D because I dislike how much the glasses darken the image. Watching *Doomsday* in 2D, there were moments where it felt like I was already wearing them. Lol.\n\nParticularly in the X-Men universe, everything had this muddy quality to it that I didn't particularly care for.\n\nAs far as the action goes, some of the best moments were whenever Thor was in the room. Cyclops was pretty awesome too, as were Doctor Doom and Captain America.\n\nOutside of those guys, there wasn't much action that really stood out to me, which is kind of unfortunate considering this is what Marvel has historically done so well.\n\nI will probably go watch it one more time in ScreenX. That's the panoramic theater experience where the movie extends onto the surrounding walls. I think some of the bigger sequences would be pretty cool to experience that way.\n\n## Infinity War and Endgame Were Special\n\n![](https://m.stacker.news/171414)\n\nIf anything, watching *Doomsday* made me appreciate *Infinity War* and *Endgame* that much more.\n\nWhat the Russo brothers accomplished with those two movies was kind of incredible when you really think about it.\n\nThey brought together years of character development, dozens of characters, multiple storylines, and somehow made it all feel emotionally coherent.\n\nI don't think we fully appreciated how difficult that was at the time.\n\nI hate to say this, but *Doomsday* feels like Marvel's version of *Batman v Superman: Dawn of Justice*.\n\nI wouldn't say it's as bad as Joss Whedon's *Justice League*, and I'm specifically talking about the theatrical version, not Zack Snyder's *Justice League*.\n\nBut somewhere between *Batman v Superman* and the theatrical *Justice League* is probably where I would place this movie.\n\nAll three suffer from having some genuinely interesting ideas and great performances buried underneath a movie that is trying to accomplish entirely too much.\n\nAs far as the more recent Marvel movies go, I actually think *The Fantastic Four: First Steps* was a better movie. I also really enjoyed *Thunderbolts* (The New Avengers), and would probably put that above *Doomsday* as well.\n\n*Spider-Man: Brand New Day* is still the best Marvel movie I've seen this year, and probably the best movie movie I've seen this year.\n\nWhich is kind of sad because after watching Spider-Man, I felt like Marvel was getting back to doing some really interesting things with its movies. It made me that much more excited for *Doomsday*.\n\n## Something I Noticed in the Theater\n\nThere wasn't much cheering throughout the movie.\n\nI think I cheered once or twice, and I heard maybe one other person cheer throughout the entire thing.\n\nNot that people need to be cheering for a movie to be good, but there is something about experiencing an Avengers movie with an audience that has always made these movies fun.\n\nI remember watching *Infinity War* and *Endgame* in theaters. The audience was almost part of the experience itself.\n\nThere were moments of genuine excitement, shock, sadness, laughter, and people collectively losing their minds.\n\nI didn't really experience much of that this afternoon.\n\nI think people were genuinely excited for this movie, myself included. I expect it's going to have a huge opening weekend because of that anticipation, but I'm curious what happens once word of mouth starts circulating.\n\nI wouldn't be surprised if interest drops off pretty quickly. I also think Marvel is going to have a much harder time generating this same level of enthusiasm for *Secret Wars*.\n\n## Final Thoughts\n\n![](https://m.stacker.news/171420)\n\nWith all that said, I did enjoy the movie.\n\nIf you're going into it wanting some dumb action, familiar characters, a few good laughs, and an incredible performance from Robert Downey Jr., you're going to have fun watching it. Your kids will probably enjoy it too, although there is quite a bit to follow. I saw one family walk out when I went to get a soda.\n\nIs it the best Avengers movie or even the best Marvel movie?\n\nNot by a long shot. I think those movies have already been made.\n\nWill I be watching *Avengers: Secret Wars*? Absolutely.\n\nWithout giving away too much, I was actually quite happy with where they left things. The ending makes me genuinely interested in seeing what happens next, and hopefully, with some of this groundwork now out of the way, the Russo brothers will have more room to tell a cohesive story.\n\nI still think there is a great Marvel movie to be made with what they've established here, especially with what RDJ is doing as Doctor Doom.\n\nOverall, not the best thing I've seen this year and certainly not the worst. Just somewhere in the middle.\n\nIf you love Marvel, go watch it in theaters. Otherwise, save yourself some sats and wait for Disney+.\n\n***\n\n*Curious what other stackers thought of this one. Did anyone else walk out feeling like there was an entire movie we should have seen before this one?*",
-      "sats": 6179,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 15,
-      "createdAt": "2026-12-18T07:28:06.275Z",
-      "user": {
-       "name": "Car"
-      },
-      "subName": "movies"
-     },
-     {
-      "id": "1636792",
-      "title": "Can Money Buy Happiness?",
-      "url": null,
-      "text": "![](https://m.stacker.news/172318)",
-      "sats": 658,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 3,
-      "createdAt": "2026-12-25T18:26:37.944Z",
-      "user": {
-       "name": "jakoyoh629"
-      },
-      "subName": "AskSN"
-     },
-     {
-      "id": "1636861",
-      "title": "Blowjob frequency vs. currency stability by country",
-      "url": null,
-      "text": "![](https://m.stacker.news/172345)",
-      "sats": 465,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-25T21:53:08.822Z",
-      "user": {
-       "name": "co574"
-      },
-      "subName": "charts_and_maps"
      }
     ]
    }
