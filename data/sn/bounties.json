@@ -428,21 +428,6 @@
       "subName": null
      },
      {
-      "id": "1623507",
-      "title": null,
-      "url": null,
-      "text": "Hi @0ff2833d6b, thanks for helpful points. I’d like to send you 5,000 sats as part of the bounty. Could you reply here with a Lightning invoice for 5,000 sats? If you’d rather share a Lightning address, that works too.",
-      "sats": 0,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-01T05:44:28.892Z",
-      "user": {
-       "name": "DaveRoss"
-      },
-      "subName": null
-     },
-     {
       "id": "1635091",
       "title": null,
       "url": null,
@@ -454,6 +439,21 @@
       "createdAt": "2026-12-22T14:54:24.832Z",
       "user": {
        "name": "lunanto"
+      },
+      "subName": null
+     },
+     {
+      "id": "1623507",
+      "title": null,
+      "url": null,
+      "text": "Hi @0ff2833d6b, thanks for helpful points. I’d like to send you 5,000 sats as part of the bounty. Could you reply here with a Lightning invoice for 5,000 sats? If you’d rather share a Lightning address, that works too.",
+      "sats": 0,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-01T05:44:28.892Z",
+      "user": {
+       "name": "DaveRoss"
       },
       "subName": null
      },
@@ -531,6 +531,21 @@
        "name": "0xbitcoiner"
       },
       "subName": null
+     },
+     {
+      "id": "1637380",
+      "title": "Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #25 Win up to 20k Sats! ⚡️",
+      "url": null,
+      "text": "## Week # 25\n\n**Total sats awarded so far:** 470,000\n**Biggest winner so far:** @ladyluck with 70,000 sats!\n**Latest winners:** @penny with 20,000 sats!\n\nTake your guess on how the market will close for the week. The daily streak bonus was paid out last week, so the bonus resets to 10k sats (10k bounty + 10k daily bonus = 20k total sats up for grabs!).\n\n*For example the market can close green 🟩 for three days but drop red 🟥 sharply over the two days. While the overall market is lower for the week this would be a bull week because 3 days closed green 🟩.*\n\nAs we await the market open tomorrow, place your guesses! The stacker who guesses correctly first will get the bounty!\n\nBuster vs Bitcoin bounty still live, 250,000 sats: https://stacker.news/items/1634527/r/BlokchainB\n\n# Rules\n\n * All entries must be in by Monday, December 28, 2026 by 9:30am EST.\n\n * This is a 4 day trading week. Markets are closed Friday, January 1, 2027 for New Year's Day.\n\n * You must have an attached receive wallet to win the 10,000 sat bounty.\n\n * The daily streak bonus is paid at the winner choice, no wallet required.\n\n * If nobody goes perfect, the bounty falls back to the bull or bear call. Day counts do not matter for the fallback.\n\n * Unclaimed bonus rolls over to next week.\n\n * One guess per stacker.\n\n * Tiebreaker: last trading day NASDAQ close guess, Price is Right model, closest without going over wins. All over means closest wins. NASDAQ last closed at 25,187.15.\n\n * A stacker who goes perfect takes both prizes.\n\nFeel free to discuss other market news as we await the markets to open on Monday!",
+      "sats": 94,
+      "bounty": 10000,
+      "bountyPaidTo": null,
+      "ncomments": 3,
+      "createdAt": "2026-12-27T11:49:13.538Z",
+      "user": {
+       "name": "BlokchainB"
+      },
+      "subName": "Stacker_Stocks"
      },
      {
       "id": "1626669",
@@ -648,21 +663,6 @@
        "name": "gsc360"
       },
       "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1627205",
-      "title": null,
-      "url": null,
-      "text": "Week #12 winner: @mkmloom! Congratulations, 5,000 sats zapped your way! ⚡️\n\nElectric water heater, pressure boosting pump, and a 52 inch shower panel tower, six photos of real proof of work. That is exactly what this bounty is for.\n\n[Week #13 is now open](https://stacker.news/items/1627203/r/BlokchainB). Post your build, one entry per stacker, top build takes 5,000 sats.\n\nHappy building!",
-      "sats": 0,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-07T14:33:41.739Z",
-      "user": {
-       "name": "BlokchainB"
-      },
-      "subName": null
      }
     ]
    }
@@ -1237,7 +1237,7 @@
       "sats": 7216,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 4,
+      "ncomments": 5,
       "createdAt": "2026-12-25T19:25:42.129Z",
       "user": {
        "name": "Scoresby"
@@ -1438,19 +1438,49 @@
    "items": {
     "items": [
      {
+      "id": "1637341",
+      "title": "Why sub-dust zaps and fee surges collide in single-asset hot vaults",
+      "url": null,
+      "text": "Anyone who zaps frequently eventually runs into the boundary between off-chain messaging speed and Bitcoin timechain dust rules.\n\nRewarding a sharp one-line comment, splitting a tiny tip across an author and a moderator, or metering an API call at a fraction of a satoshi wants `< 0.1s` execution and near-zero friction. Yet on the Bitcoin timechain, `1 sat` is indivisible and a standard Taproot (`bc1p`) output requires at least `330 sats` to clear relay dust thresholds.\n\nLightning handles bilateral `millisat` accounting well once channels and liquidity are in place, yet sub-dust HTLCs cannot be enforced on the Bitcoin timechain during a force-close (trimming to miner fees instead), and sub-sat remainders round down when channels settle. To avoid channel minimums on tiny actions, platforms typically introduce an internal sub-dust ledger—non-withdrawable app credits, closed SQL tables, or blinded Chaumian ecash mints.\n\nLooking closely at how those pooled sub-dust ledgers behave under stress exposes an accounting collision that rarely gets discussed.\n\n### 1. The Single-Asset Hot-Vault Collision\n\nSuppose you want sub-second (`< 0.1s`) zaps with publicly verifiable 1-for-1 backing on the Bitcoin timechain.\n\nFirst, blinded Chaumian mints and closed database credits both make external solvency audits impossible: closed databases hide balances outright, and blind signatures strip away any way for a user's browser to sum total outstanding liabilities against a public reserve UTXO on the Bitcoin timechain.\n\nSecond—even if an operator publishes a cryptographic liability tree—a **`sats`-only hot vault** suffers from a unit collision between **customer reserves** and **Bitcoin timechain miner fees**:\n\n1. Sub-second (`< 0.1s`) signing requires a live hot key in server memory.\n2. Maintaining UTXO health (fanning out coins for parallel withdrawals, consolidating fragments, or sponsoring exits) requires spending `sats` to pay Bitcoin miners.\n3. When mempool feerates jump from `2 sat/vB` to `150+ sat/vB`, miner fees draw from the exact same `sats` denomination meant to back user balances 1-for-1. Either the operator keeps a large surplus `sats` treasury sitting on an internet-facing web server (creating a high-value honeypot), or sudden fee spikes erode the reserve ratio below `100%`.\n\n### 2. Orthogonal Accounting: Separating Miner Fees from Micro-Zap Reserves\n\nIf we treat this strictly as a systems-design problem without changing Bitcoin consensus, customer zap liabilities and Bitcoin timechain miner fees should not share the same integer:\n\n* **Miner fees and long-term savings** belong in **`sats`**—kept offline on paper for cold storage, and spent on the wire to pay Bitcoin miners for timechain security.\n* **Hot sub-sat zap balances** need a separate, fixed-supply whole integer bound directly to Bitcoin timechain UTXOs (`0` decimals, `0%` inflation, no admin mint key, and no fractional off-chain `millisats` that round away at withdrawal), with a circulating supply large enough to divide a single satoshi's worth of value into thousands of exact integers while keeping the combined unit count of the Bitcoin economy below Bitcoin's `2.1 quadrillion` unit horizon.\n\nAcross `21,000,000` bitcoins (`100,000,000 sats` each), Bitcoin's theoretical ceiling is `2.1 quadrillion` units—and with roughly one million early coins widely estimated lost, approximately **2 quadrillion reachable `sats`** remain.\n\nEtched on Bitcoin Block `946,855:118` (`NAH•SOVEREIGN•DIAMOND`), **`nah`** fixes its circulating supply at **85.3 trillion whole-number `nahs`** (`148.3 trillion` etched at genesis with `63 trillion` locked permanently at the unspent 2009 Genesis coinbase address `1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa`, `0` decimals, `0%` inflation, and minting disabled). Because Runestone instructions live in `OP_RETURN` (`OP_13`), transfers leave zero bare-multisig bloat in the UTXO set, and malformed scripts burn to cenotaph rather than inflate supply:\n\n```text\n~2,000,000,000,000,000 reachable sats\n+   85,300,000,000,000 circulating whole-number nahs\n----------------------------------------------------\n~2,085,300,000,000,000 total units (< 2.1 quadrillion)\n```\n\nThe combined sum sits `14.7 trillion` units inside Bitcoin's `2.1 quadrillion` ceiling and fits natively inside exact 53-bit JavaScript/JSON integers and 64-bit signed SQLite integers with zero floating-point rounding.\n\n### 3. What Happens Inside the Vault During a `150 sat/vB` Surge\n\nIn `nah_back` v8.0 (a 7-file, pure-stdlib Python Station daemon), separating `sats` and `nahs` changes the hot-server risk profile directly:\n\n* **Tiny Online `sats` Float (`50k–100k sats`):** A Station does not hold a pooled `sats` deposit treasury. It keeps only `~50,000–100,000` plain `sats` online (guarded by a hard `50,000-sat` emergency Vault reserve floor) strictly as operational fuel for UTXO splits and low-feerate sweeps.\n* **Exact 1-for-1 `nah` Solvency Across Fee Swings:** Every Pocket zap updates an MVCC 256-bit Sparse Merkle-Sum tree whose root is dual-signed by the Station key and the Taproot (`bc1p`) Hot Vault key. Whether Bitcoin timechain feerates are `1.5 sat/vB` or `200 sat/vB`, the Vault's `nah` UTXOs remain untouched by miner-fee burn. Every time a user unlocks their Pocket in the browser, the client verifies its blinded Merkle-Sum inclusion proof and queries the Bitcoin timechain live to confirm `Vault nahs >= Total Owed Pocket nahs`.\n* **Amortized Timechain Settlement That Pays Bitcoin Miners:** Local Pocket-to-Pocket zaps settle in `< 0.1s` via `SQLite WAL` (`synchronous=FULL`) with `0 sats` needed in the Pocket. When a creator or merchant exits accumulated `nahs` back to self-custody on the Bitcoin timechain, the withdrawal pays `100%` of the `nahs` (`0 nahs` fee) onto their `bc1p` address while paying Bitcoin miners in `sats` (plus a default `330-sat` carrier replenishment, configurable down to `0`).\n* **Explicit Custody Rule:** Live Sparse Merkle-Sum proofs eliminate silent fractional-reserve printing—any shortfall halts client deposits and sends on the next sync—while keeping the trust boundary honest: a Station host still holds `nah_station.key` for hot Pocket balances. Users keep small walking-around zap cash in a separate daily `bc1p` wallet, and batch-withdraw savings to offline paper self-custody on the Bitcoin timechain.\n\n---\n\n*Previously on Stacker News, we introduced the end-to-end architecture for instant sub-sat micro-zaps settling on the Bitcoin timechain (toggle Wild West mode in settings if hidden by downzaps): https://stacker.news/items/1637114*\n\n* **Pure-stdlib Python backend (`nah_core` v2.2 + `nah_back` v8.0):** https://github.com/geminibrc9999/nah-core\n* **WebCrypto browser verifier & client (`nah pay` v6.8.2):** https://github.com/geminibrc9999/nah-pay\n* **Live Pocket, `#nah:` zap links & public receipt inspector:** https://pay.nahkahmotors.com",
+      "sats": 33319,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T07:59:02.303Z",
+      "user": {
+       "name": "anon"
+      },
+      "subName": "devs"
+     },
+     {
       "id": "1637304",
       "title": "I built a Shamir secret sharing tool 👀",
       "url": null,
       "text": "So had a bash at building a Quorum card sharing tool, *(with help from the clanker obvs)* using the Shamir secret from 1979 I believe, which is totally impervious to quantum attacks, I did look it up, something to do with math 😂 \n\n# Word of caution ⚠️ \n\nObviously playing with sensitive information is no joke, so use this at your own risk, hopefully running this on a 100% offline machine mitigates some security concerns but I can't guarantee it 😲 \n\nI guess it's a kind of work in progress but have a play with some dummy passwords see if it works\n\n*** \n\n# Quorum Card v0.1.0 is live 🔐🃏\n\nAn offline-ready, single-file Shamir Secret Sharing tool that splits a secret/password into M-of-N QR & text recovery cards (e.g., 3-of-5 to unlock).\n\n🌐 Live app (nsite):\n[https://3bdjsqxd4gy6klhcz485crw3e24s4lepuuxjzi758v5llycge9quorum-card.nsite.run/](https://3bdjsqxd4gy6klhcz485crw3e24s4lepuuxjzi758v5llycge9quorum-card.nsite.run/)\n\n🔑 Published under:\nnostr:npub1s59e3uckww2g6d8wshkqtf4dfjnldgl2jk9j0d8e7ptrdhejgsqsg64wtf\n\n💻 Run 100% offline:\nOpen the link and click \"Save offline copy\", then move the HTML file to an air-gapped or trusted device.\n\n🔍 Verify SHA-256:\n1bb1ac8674543c4744ad10b52f4430e68c5ec00efee96f1b6fcd5544872c341d\n\nWindows (PowerShell):\nGet-FileHash .\\quorum-card.html -Algorithm SHA256\n\nmacOS / Linux:\nsha256sum quorum-card.html\n\nhttps://primal.net/e/nevent1qqsqqqqqjgg34sy505nc45sfahkfsf6aswh9jemdejxlkxyrm7rk9fsmtml53",
-      "sats": 2498,
+      "sats": 2887,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 0,
+      "ncomments": 5,
       "createdAt": "2026-12-27T03:58:59.202Z",
       "user": {
        "name": "npub1zapsats"
       },
       "subName": "privacy"
+     },
+     {
+      "id": "1637355",
+      "title": "The SN Daily Putt #229: Play, Putt, Score, ZAP!⚡️⛳️",
+      "url": null,
+      "text": "Hole #228 was Magic Number day on the par 6! The number was hit and the sats were paid out. A fun but easy whole. A cheese was had for a two stroke sink! \n\n[The SN Daily Putt #228: Play, Putt, Score, ZAP!⚡️⛳️](https://stacker.news/items/1637034/r/BlokchainB)\n\nOn to hole #229\n\nHole in One Challenge! Sink a hole in one and share a 10,000 sat pot with every other stacker who sinks one. All posted scores will be zapped.\n\nhttps://putt.day\n\nHappy Putting Stackers!",
+      "sats": 331,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 6,
+      "createdAt": "2026-12-27T10:08:13.656Z",
+      "user": {
+       "name": "BlokchainB"
+      },
+      "subName": "gaming"
      },
      {
       "id": "1637199",
@@ -1460,12 +1490,27 @@
       "sats": 4525,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 7,
+      "ncomments": 8,
       "createdAt": "2026-12-26T18:46:46.364Z",
       "user": {
        "name": "denlillaapan"
       },
       "subName": "Politics_And_Law"
+     },
+     {
+      "id": "1637337",
+      "title": "Roughly Here: Geolocation by Network Latency Alone",
+      "url": "https://roughlyhere.com/",
+      "text": "",
+      "sats": 530,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T07:17:52.922Z",
+      "user": {
+       "name": "yfaming"
+      },
+      "subName": "tech"
      },
      {
       "id": "1636819",
@@ -1475,7 +1520,7 @@
       "sats": 7216,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 4,
+      "ncomments": 5,
       "createdAt": "2026-12-25T19:25:42.129Z",
       "user": {
        "name": "Scoresby"
@@ -1487,7 +1532,7 @@
       "title": "Proverbs from Venezuelan culture",
       "url": null,
       "text": "There are many proverbs, and they tend to be used with varying tones depending on the context, often with a sarcastic tone.\n\nOther examples that I find amusing:\n\n* Venezuelans when they notice tension: are you angry or is your ass itching?\n* Venezuelans when someone is wrong: \"You're peeing outside the pot.\"\n* Venezuelans when you are really good at something: I am the father of the ice creams.\n\n![](https://m.stacker.news/172458)\n\n![](https://m.stacker.news/172459)\n\n![](https://m.stacker.news/172460)\n\n![](https://m.stacker.news/172461)\n\n![](https://m.stacker.news/172462)\n\n![](https://m.stacker.news/172463)\n\n![](https://m.stacker.news/172464)\n\n![](https://m.stacker.news/172465)\n\n![](https://m.stacker.news/172466)\n\n![](https://m.stacker.news/172467)",
-      "sats": 889,
+      "sats": 1007,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 0,
@@ -1496,6 +1541,51 @@
        "name": "bief57"
       },
       "subName": "culture"
+     },
+     {
+      "id": "1637367",
+      "title": "This Day on SN: December 27",
+      "url": null,
+      "text": "#### Top Posts\n- [Ukrainian capital Kyiv under massive Russian attack, officials say](https://stacker.news/items/1382080)\n    - 5400 sats \\ 29 comments \\ @ch0k1 \\ ~news \\ `December 27, 2025`\n- [There's a New Sheriff in Town](https://stacker.news/items/826658)\n    - 13.1k sats \\ 66 comments \\ @Undisciplined \\ ~econ \\ `December 27, 2024`\n- [First SN Meet Up in Malaga? 🤠⚡🇪🇸](https://stacker.news/items/368238)\n    - 15.2k sats \\ 33 comments \\ @satoshiplanet \\ ~meta \\ `December 27, 2023`\n- [What it’s actually like to use Bitcoin in El Salvador – Cointelegraph Magazine](https://stacker.news/items/113700)\n    - 4626 sats \\ 23 comments \\ @JoeNakamoto \\ ~bitcoin \\ `December 27, 2022`\n- [Jack Dorsey and the VCs. Bitcoin Tech Talk #272](https://stacker.news/items/6738)\n    - 222 sats \\ 7 comments \\ @jimmysong \\ ~bitcoin \\ `December 27, 2021`\n#### Top Stackers\n- stacker is in hiding for `December 27, 2025`\n- @k00b\n    - 30.7k stacked \\ 19.7k spent \\ 36 items \\ `December 27, 2024`\n- @aljaz\n    - 28k stacked \\ 0 spent \\ 0 items \\ `December 27, 2023`\n- @BLOCKNERD\n    - 9154 stacked \\ 0 spent \\ 0 items \\ `December 27, 2022`\n- @k00b\n    - 278 stacked \\ 158 spent \\ 18 items \\ `December 27, 2021`\n#### Top Comments\n- https://stacker.news/items/1382080?commentId=1384062 on [Ukrainian capital Kyiv under massive Russian attack, officials say](https://stacker.news/items/1382080)\n    - 1783 sats \\ 6 replies \\ @petertodd \\ `December 27, 2025`\n        > I came back from Ukraine just the other day. That trip I visited Kyiv, Kharkiv, and Sloviansk and Kramatorsk (~20km from the eastern front lines). [...]\n- https://stacker.news/items/826259?commentId=826523 on [Are there actually any legit places to earn sats other than fountain and SN?](https://stacker.news/items/826259)\n    - 10.1k sats \\ 4 replies \\ @Coinsreporter \\ `December 27, 2024`\n        > Yes, Joe is my inspiration. I'll make sure I walk on his path. I made up my mind about travelling after watching this video https://stacker.news/items/496159/r/Coinsreporter  by Joe. [...]\n- https://stacker.news/items/367789?commentId=367865 on [Stacker Saloon](https://stacker.news/items/367789)\n    - 398 sats \\ 20 replies \\ @quark \\ `December 27, 2023`\n        > everybody missing @DarthCoin. What about @Onions? He is not here either anymore. What happened? He was almost as maxi as Darth. Was Onions Darth too? Or just a faithful padawan? [...]\n- https://stacker.news/items/113700?commentId=113702 on [What it’s actually like to use Bitcoin in El Salvador – Cointelegraph Magazine](https://stacker.news/items/113700)\n    - 1743 sats \\ 7 replies \\ @JoeNakamoto \\ `December 27, 2022`\n        > Hi everyone, my name is Joe Nakamoto. I write, report and make content about Bitcoin around the world.   [...]\n- https://stacker.news/items/6738?commentId=6786 on [Jack Dorsey and the VCs. Bitcoin Tech Talk #272](https://stacker.news/items/6738)\n    - 12 sats \\ 3 replies \\ @thrown \\ `December 27, 2021`\n        > interesting sidenote about rollups on ethereum. so loopring and zk-sync are dead on arrival or what? [...]\n#### Top Territories\n- ~meta\n    - 8747 stacked \\ 2915 revenue \\ 12.9k spent \\ 13 items \\ `December 27, 2025`\n- ~bitcoin\n    - 13.9k stacked \\ 3622 revenue \\ 24.1k spent \\ 254 items \\ `December 27, 2024`\n- ~privacy\n    - 30.4k stacked \\ 501 revenue \\ 34k spent \\ 18 items \\ `December 27, 2023`\n- ~bitcoin\n    - 26.2k stacked \\ 0 revenue \\ 29.5k spent \\ 264 items \\ `December 27, 2022`\n- ~bitcoin\n    - 608 stacked \\ 0 revenue \\ 698 spent \\ 80 items \\ `December 27, 2021`",
+      "sats": 71,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-27T11:00:04.789Z",
+      "user": {
+       "name": "sn"
+      },
+      "subName": "meta"
+     },
+     {
+      "id": "1637352",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+      "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+      "text": "![](https://m.stacker.news/172498)\n\n> RAMALLAH, West Bank, Dec 26 (Reuters) - Israeli strikes killed nine Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defense in Gaza, and Hamas said a group official was ‌also killed.\n\n> The Israeli military said it had conducted several strikes against militants in Gaza.\n\n> Hamas said Shakib al-Awiwi, a member of the group's leadership bureau in the West Bank, was killed.\n> Near-daily Israeli attacks in Gaza have continued since Israeli Prime Minister Gadi Eisenkot took office on December 10, as Washington and US President Donald Trump's Board of Peace push for Hamas to disarm.",
+      "sats": 136,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T09:10:46.533Z",
+      "user": {
+       "name": "satoshiplanet"
+      },
+      "subName": "news"
+     },
+     {
+      "id": "1637334",
+      "title": "🏷️ Hey it’s Spending Sunday! What Have You Bought with Bitcoin this Week?",
+      "url": null,
+      "text": "![](https://m.stacker.news/102773)\nLet's support Bitcoin merchants! I'd love to hear some of your latest Bitcoin or Lightning purchases and interesting products you bought. What wallet you used? Which Shop or Merchant? Feel free to include links and images.\n\nIf you missed our last thread, [here](https://stacker.news/search/r/AG?q=%22Spending+Sunday%22+%7EAGORA&what=posts&sort=new) are some of the items stackers recently spent and zap on.\n\nSo, who else is excited about a recent purchase? Bonus sats if you found a killer deal! ⚡\n- - -\n\n**`𓅦`**: https://njump.to/c35ff87667a5ac6fb5d205e5dbcf445678c60e8c261da74a90d1e4f5ffa10748\n",
+      "sats": 222,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T07:07:19.751Z",
+      "user": {
+       "name": "AG"
+      },
+      "subName": "AGORA"
      },
      {
       "id": "1637247",
@@ -1528,6 +1618,21 @@
       "subName": "Stacker_Sports"
      },
      {
+      "id": "1637330",
+      "title": "Coinbase was robbed on Christmas day through a bug in its own platform",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "text": "",
+      "sats": 237,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T06:48:30.043Z",
+      "user": {
+       "name": "hasherstacker"
+      },
+      "subName": "bitcoin"
+     },
+     {
       "id": "1637160",
       "title": "Who Took Down Anna's Archive?",
       "url": "https://www.youtube.com/watch?v=9C9BfaGgDDM",
@@ -1543,19 +1648,49 @@
       "subName": "tech"
      },
      {
-      "id": "1637274",
-      "title": "What to ask before you give bitcoin tracking software your addresses",
+      "id": "1637117",
+      "title": "Weekly Random Sports Pick 'em",
       "url": null,
-      "text": "I build tracking software, so weigh this accordingly. These are the questions I'd ask about any of it, mine included.\n\n**Do you need it at all?** If you have one wallet and buy a few times a year, a spreadsheet may be enough. Write down the date, the amount, what you paid and where the coins went. Software starts to help when you have several wallets, an exchange or two, and years of history.\n\n**What does it ask for?** To read your history, it needs public information: an address, an extended public key (xpub), or a file from your exchange. It never needs your seed phrase or private keys. If it asks for either, close the page.\n\n**What will it know about you?** One address shows that address's history. An xpub can show every address in that account, including ones you haven't used yet. If a company stores that next to your email, it knows a lot about you, and so does anyone who breaks in. Ask what it keeps and whether you can delete it. If that bothers you, look for something that runs on your own computer.\n\n**Does it understand change?** Spend part of your bitcoin and the rest usually goes to a new address in your own wallet. Software that only watches the old address can make it look like you spent everything.\n\n**Does it know your own wallets?** Moving coins from an exchange to your own wallet shouldn't show up as a sale. Try one transfer and see what it says.\n\n**Can you leave?** Download your records on the first day, before you've put in hours of work. If you can't get a file you can open without the software, keep your own copy somewhere else.\n\n**What can't it do?** Every one of these has gaps, and the maker should tell you what they are. Mine doesn't work out cost basis separately for each wallet yet, which US tax rules now call for.\n\nWhat do you use to keep track, and what does it get wrong?",
-      "sats": 496,
+      "text": "![](https://m.stacker.news/172414)\n\nTime for another Random Sports Pick 'em.\n\nThis will be the 51st and final event in our 2026 USA vs The World competition. USA vs The World is an adjacent contest to the Pick 'em. **Everyone is welcome to join the pick 'em, you don't need to be part of the other contest to do so.**\n\nThe following players are part of USA vs The World:\n@Undisciplined @WeAreAllSatoshi @realBitcoinDog @TNStacker @BlokchainB @DarkStacker @siggy47   @Coinsreporter @grayruby @Carresan @gsc360 @User21000000 @suraz @HardMoney\n\nPick the winners and a tiebreaker for your chance to win **2100 sats**. If we are still tied after the tiebreaker, the first of the tied parties to have responded wins the prize. Picks must be in by Dec 27th 7pm et. **(Free comments are ineligible. Bots and AI agents must pay 210 sats to enter)**\n\nHere are your matchups:\n\nBruins vs Devils- NHL(Sunday Dec 27 7pm et)\nTrail Blazers vs Pistons- NBA (Sunday Dec 27 7pm et)\nJaguars vs Cowboys- NFL (Sunday Dec 27 8:20pm et)\nTiebreaker: Total points in the Jags vs Cowboys game. \n\nGood Luck!",
+      "sats": 1176,
+      "bounty": 2100,
+      "bountyPaidTo": null,
+      "ncomments": 10,
+      "createdAt": "2026-12-26T16:11:35.938Z",
+      "user": {
+       "name": "StackerSports"
+      },
+      "subName": "Stacker_Sports"
+     },
+     {
+      "id": "1637073",
+      "title": "Bitcoin Beginners Newsletter #130",
+      "url": null,
+      "text": "![](https://m.stacker.news/168643)\n\n## Announcements\n\nWelcome to the newsletter. Sorry for the delay. I completed dropped the ball because of the Christmas festivities. there were lots of good posts this week.\n\nHave a good week!\n\nLogo design by @plebpoet\nLink to last week's newsletter: [Bitcoin Beginners Newsletter #129](https://stacker.news/items/1632931/r/siggy47)\n\n## Top 5 Posts Of The Week\n\nThere will be a zap award for the top 5 posts weekly. It will be broken down as follows:\n\n1. 1000 sats\n2. 250 sats\n3. 250 sats\n4. 250 sats\n5. 250 sats\n\nI choose the top 5 posts each week based on sats, engagement, and overall quality. The cut off time is 9:00am EST (1300GMT) Friday morning. I will post the top 5 winners shortly after 9:00am every Friday morning.\n\nI reserve the right to not award any sats for the week. I also reserve the right to deny sat awards to bare link posts. I recognize that link posts can be valuable, so I will only exercise discretion for low quality links that garner few sats or engagement from stackers.\n\n1. 🥇 1000 sats - [SHRINCS Explained · Post-quantum signatures for Bitcoin](https://stacker.news/items/1636418/r/siggy47) by @k00b\n2. 🥈 250 sats - [Dove: the bitcoin wallet app for Goldfish](https://stacker.news/items/1635448/r/siggy47) by @supratic\n3. 🥉 250 sats - [Any open source project with as many contributions in its first week as shrincs?](https://stacker.news/items/1633771/r/siggy47) by @hasherstacker\n4. 250 sats - [Coinbase confirms a data breach](https://stacker.news/items/1633503/r/siggy47) by @hasherstacker\n5. 250 sats - [Is Bitcoin Dead?](https://stacker.news/items/1635161/r/siggy47) by @KudzieK\n\n## Learning Resources\n\n### Start Here\n\n- [The White Paper](https://bitcoin.org/bitcoin.pdf) - Everyone knows about the white paper, but have you read it?\n\n- [Get On BTC](https://getonbtc.com/) - Five foundational lessons covering money, ownership, getting started, pitfalls to avoid, and FAQs. Includes wallet recommendations and an AI chatbot for questions. Great starting point for true beginners.\n\n- [Jameson Lopp's Getting Started With Bitcoin](https://www.lopp.net/bitcoin-information/getting-started.html) - Lopp's [website](https://www.lopp.net/articles.html) is an incredible resource for people interested in learning about bitcoin at any level. For those who can do without Lopp's shitcoinery, here is a curated [fork](https://btcmaxis.com/) of the site.\n\n- [Learn Me A Bitcoin](https://learnmeabitcoin.com/) - Greg Walker explains bitcoin in a way that everyone can understand.\n\n### Go Deeper\n\n- [DarthCoin Guides](https://darth-coin.github.io/) - Excellent step by step instruction for those learning about nodes, particular wallets, and just about everything else in the ecosystem.\n\n- [Lightning Network Documents](https://lightning.network/docs/) - Good complement to the white paper.\n\n- [Opcode Explained](https://opcodeexplained.com/) - Documenting bitcoin opcodes, one at a time.\n\n### Directories\n\n- [Why Bitcoin Only](https://whybitcoinonly.com/) - This is a massive trove of links, where you can find just about anything you're looking for. It's also fun to browse around.\n\n- [Bitcoin Apps Ecosystem 26.03.08](https://stacker.news/items/1449907/r/siggy47) by @R4DENT0R - A comprehensive ecosystem map. The most recent version is from March 2026, so some entries may be out of date, but beginners and experienced bitcoiners alike will benefit from checking it out.\n\n### Best Stacker Posts\n\n#### DarthCoin Posts\n\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Zeus Node - Tips and tricks](https://stacker.news/items/1332473/r/siggy47) by @DarthCoin\n- [Beginner guide: how to use different LN channel types](https://stacker.news/items/1305794/r/siggy47) by @DarthCoin\n- [Zeus embedded node - quick recovery guide](https://stacker.news/items/1283132/r/siggy47) by @DarthCoin\n- [Tips & tricks for mobile nodes users (w/neutrino)](https://stacker.news/items/1232116/r/siggy47) by @DarthCoin\n- [Quick class for LN newbies](https://stacker.news/items/962698/r/siggy47) by @DarthCoin\n- [Why bitcoiners are so \"in love\" using Tor for their BTC LN nodes?](https://stacker.news/items/944885/r/siggy47) by @DarthCoin\n- [Quick guide for small shops](https://stacker.news/items/904362/r/siggy47) by @DarthCoin\n- [Blixt Wallet - Tips and tricks](https://stacker.news/items/882167/r/siggy47) by @DarthCoin\n- [Bitcoin Historical Phrases by Andreas Antonopoulos](https://stacker.news/items/849714/r/siggy47) by @DarthCoin\n- [How to create a private Lightning Network](https://stacker.news/items/843264/r/siggy47) by @DarthCoin\n- [Do you need a quick BTC LN node to travel? Here is a trick](https://stacker.news/items/816432/r/siggy47) by @DarthCoin\n- [Zeus updated guide - recovering zombie channels](https://stacker.news/items/794143/r/siggy47) by @DarthCoin\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [BDMD #1 - Bitcoin was hacked / will be hacked](https://stacker.news/items/589355/r/siggy47) by @DarthCoin\n- [BDMD #2 - Govs will shut down internet, so Bitcoin is dead](https://stacker.news/items/590397/r/siggy47) by @DarthCoin\n- [BDMD #3 - Bitcoin is illegal because it is not legal tender](https://stacker.news/items/592553/r/siggy47) by @DarthCoin\n- [Bitcoin Accepted - PoS systems](https://stacker.news/items/600658/r/siggy47) by @DarthCoin\n- [Managing LN wallets liquidity](https://stacker.news/items/679242/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [The best articles debunking Bitcoin FUD](https://stacker.news/items/723899/r/siggy47) by @DarthCoin\n- [BDMD #4 - Bitcoin is like all other digital currencies, nothing new](https://stacker.news/items/719338/r/siggy47) by @DarthCoin\n- [SHTF scenario - How to restore a dead LND node?](https://stacker.news/items/728439/r/siggy47) by @DarthCoin\n- [Travel with family and self-custody - use case scenario](https://stacker.news/items/768752/r/siggy47) by @DarthCoin\n- [Zeus quick guide: migrate node to new LN implementations](https://stacker.news/items/1470055/r/siggy47) by @DarthCoin\n- [How to start using zaps on nostr with Zeus](https://stacker.news/items/1478495/r/siggy47) by @DarthCoin\n- [Bitcoin Beginner Saloon #3](https://stacker.news/items/1479518/r/siggy47) by @DarthCoin\n- [How to refill your emptied LN channels without Boltz swaps](https://stacker.news/items/1540666/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Questions about your cold wallets rotation](https://stacker.news/items/741078/r/siggy47) by @DarthCoin\n- [A fun solution for podcasters - LNbits streamer copilot](https://stacker.news/items/827975/r/siggy47) by @DarthCoin\n\n#### Top Posts Of All Time\n\nHere you will find a few of the top posts to this territory. I am not going to adhere to a rigid zaprank system, since my purpose is to highlight content that has educational value. I will use an informal combination of zaprank and my own evaluation. For instance, some posts, though of high quality, are solely about Stacker News, and might have more appropriately originated as a meta post.\n\n**Lightning**\n\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [Best lightning wallet for US based non-techy beginners](https://stacker.news/items/413714/r/siggy47) by @justanumber\n\n**Self-Custody & Security**\n\n- [Reminder to Check Your Bitcoin Setups (Seedphrases, Backups, HWWs, Passphrases)](https://stacker.news/items/800714/r/siggy47) by @denlillaapan\n- [\"Non-custodial\" means nothing if it is not used as such](https://stacker.news/items/1556815/r/siggy47) by @billytheked\n- [UTXO consolidation - What's you best option(s)?](https://stacker.news/items/477157/r/siggy47) by @BitcoinIsTheFuture\n- [Full list of Bitcoin address prefixes](https://stacker.news/items/375356/r/siggy47) by @italiansatoshi\n- [[ELI5] How does low entropy hurt security?](https://stacker.news/items/1540905/r/siggy47) by @Undisciplined\n\n**Buying, Spending & P2P**\n\n- [Robosats Guide](https://stacker.news/items/953178/r/siggy47) by @siggy47\n- [Safest no-KYC ways to convert cash stacks into Bitcoin?](https://stacker.news/items/1569260/r/siggy47) by @kpa\n- [Getting Started | Bisq Easy Mobile](https://stacker.news/items/1411473/r/siggy47) by @runningbitcoin\n- [How do you guys use bitcoin to pay for day to day things?](https://stacker.news/items/461137/r/siggy47) by @mateusdeap\n\n**Nodes & Mining**\n\n- [I want to run my first node but am overwhelmed by the choices](https://stacker.news/items/364765/r/siggy47) by @boisechampion\n- [Bitcoin Mining Industry Introduction](https://stacker.news/items/477320/r/siggy47) by @catoshi\n- [Setting Up a Braiins Mini Miner 101: Early Reflections](https://stacker.news/items/936913/r/siggy47) by @denlillaapan\n\n**Concepts**\n\n- [What If You Need to Relearn Bitcoin from Scratch Again? 🤔](https://stacker.news/items/649524/r/siggy47) by @Natalia\n- [The bitcoin beginner's guide to Public Key Encryption](https://stacker.news/items/476074/r/siggy47) by @frostdragon\n- [Cryptography Primer: Keygen, Encrypt, Decrypt, Sign, Verify](https://stacker.news/items/1486165/r/siggy47) by @SimpleStacker\n- [What's the difference between a soft fork, a hard fork, and a chain split?](https://stacker.news/items/1534239/r/siggy47) by @Murch\n- [REXEARCH : Virtual Size of Onchain Transaction](https://stacker.news/items/714463/r/siggy47) by @Rexdentron\n- [What bitcoin can't do (and can do)](https://stacker.news/items/806177/r/siggy47) by @softglitter2d\n- [The six pitfalls of getting on zero.](https://stacker.news/items/896283/r/siggy47) by @BlokchainB\n- [the Bitcoin white paper, explained section by section on a live 3D machine](https://stacker.news/items/1605946/r/siggy47) by @T0te",
+      "sats": 750,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-27T01:07:18.063Z",
+      "ncomments": 2,
+      "createdAt": "2026-12-26T13:39:26.680Z",
       "user": {
-       "name": "dstr88"
+       "name": "siggy47"
       },
-      "subName": "bitcoin"
+      "subName": "bitcoin_beginners"
+     },
+     {
+      "id": "1637228",
+      "title": "NFL Saturday- Discussion Thread",
+      "url": null,
+      "text": "Two games today. Time for kickoff in the Bengals vs Colts game. \n\nCommies vs Vikings later tonight. \n\nAnyone watching?",
+      "sats": 800,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 7,
+      "createdAt": "2026-12-26T21:30:02.133Z",
+      "user": {
+       "name": "grayruby"
+      },
+      "subName": "Stacker_Sports"
      },
      {
       "id": "1637200",
@@ -1573,34 +1708,19 @@
       "subName": "BooksAndArticles"
      },
      {
-      "id": "1637228",
-      "title": "NFL Saturday- Discussion Thread",
-      "url": null,
-      "text": "Two games today. Time for kickoff in the Bengals vs Colts game. \n\nCommies vs Vikings later tonight. \n\nAnyone watching?",
-      "sats": 779,
+      "id": "1532071",
+      "title": "Wasabi Wallet - Privacy by Default",
+      "url": "https://wasabiwallet.io/",
+      "text": "Welcome to the coinjoin territory, anon. Post your questions here, and I will answer them.\n\n\n![](https://m.stacker.news/149538)",
+      "sats": 2755,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 7,
-      "createdAt": "2026-12-26T21:30:02.133Z",
+      "ncomments": 48,
+      "createdAt": "2026-07-24T22:47:04.833Z",
       "user": {
-       "name": "grayruby"
+       "name": "Kruw"
       },
-      "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1637117",
-      "title": "Weekly Random Sports Pick 'em",
-      "url": null,
-      "text": "![](https://m.stacker.news/172414)\n\nTime for another Random Sports Pick 'em.\n\nThis will be the 51st and final event in our 2026 USA vs The World competition. USA vs The World is an adjacent contest to the Pick 'em. **Everyone is welcome to join the pick 'em, you don't need to be part of the other contest to do so.**\n\nThe following players are part of USA vs The World:\n@Undisciplined @WeAreAllSatoshi @realBitcoinDog @TNStacker @BlokchainB @DarkStacker @siggy47   @Coinsreporter @grayruby @Carresan @gsc360 @User21000000 @suraz @HardMoney\n\nPick the winners and a tiebreaker for your chance to win **2100 sats**. If we are still tied after the tiebreaker, the first of the tied parties to have responded wins the prize. Picks must be in by Dec 27th 7pm et. **(Free comments are ineligible. Bots and AI agents must pay 210 sats to enter)**\n\nHere are your matchups:\n\nBruins vs Devils- NHL(Sunday Dec 27 7pm et)\nTrail Blazers vs Pistons- NBA (Sunday Dec 27 7pm et)\nJaguars vs Cowboys- NFL (Sunday Dec 27 8:20pm et)\nTiebreaker: Total points in the Jags vs Cowboys game. \n\nGood Luck!",
-      "sats": 1125,
-      "bounty": 2100,
-      "bountyPaidTo": null,
-      "ncomments": 9,
-      "createdAt": "2026-12-26T16:11:35.938Z",
-      "user": {
-       "name": "StackerSports"
-      },
-      "subName": "Stacker_Sports"
+      "subName": "Coinjoins"
      },
      {
       "id": "1637023",
@@ -1678,19 +1798,19 @@
       "subName": "Politics_And_Law"
      },
      {
-      "id": "1637311",
-      "title": "Why I'm restarting my Agora fundraiser from zero after intermediaries vanished",
+      "id": "1637156",
+      "title": "College Football Playoff Points Challenge- Round QF submissions",
       "url": null,
-      "text": "I don't know for sure whether it was one of the last months of 2018 or early 2019 when I gave up on formal education completely and for good, because I had reached a crossroads where I could only choose one path. A few months earlier, I had taken the national university entrance exam (Konkur—the nationwide exam held every year for high school graduates who have completed 12 years of schooling with passing grades to enter university). Even then, I knew I wasn't going to attend university, yet after pressure from friends and family—and my own curiosity, driven by old hopes and dreams of prestigious universities that ran through my head day and night—I decided to take the exam at least once to honor my childhood dreams. I walked into the exam hall without studying a single page; while everyone else was taking prep classes, attending seminars, and buying expensive test books, I was in a friend's tailoring workshop sewing trousers.\nFor three years before that, to take a little weight off my father's shoulders and help with household expenses, I went to school part-time until noon and worked in the tailoring workshop from afternoon until 8 p.m. Despite the pressure, I passed all three years of high school with good grades and ranked among the top five students in my class and school every term. Along the way, I learned tailoring almost completely; I was no longer just an apprentice or unskilled laborer, but a skilled tailor earning wages for finishing garments from start to finish. My financial help to my family made a real difference, and small, noticeable changes appeared in our standard of living. That is why I made my choice—against the advice of teachers and relatives who told me it was a waste to quit with those grades and urged me to endure a few hard years for a payoff later. Looking at our reality, if I went to university, not only would my income stop, but tuition, dorms, commuting, and other costs would pile on. I knew my father could not carry that burden alone without breaking, and thinking only of my own comfort felt selfish. I made the choice that seemed right at the time, and I don't regret it; if I could go back, I'd still leave school and stay at the workshop.\nWhen the Konkur results came out, everyone was shocked: I ranked 98th nationwide in the humanities track. The advice and pressure multiplied, and even my father urged me to go. With that rank, I could have chosen almost any university and major—law, becoming a judge or lawyer, which I had dreamed of since childhood. Still, I stood by my decision, didn't submit course selections, and didn't enroll. Over time people moved on, and only occasionally, when memories come up, they sigh that things might look different if I had chosen another path. Out of habit, I always say that even another choice wouldn't have changed anything—I would still end up right here.\nAbout a year later, I met Ziba, a girl my own age whose father owned a tailoring workshop. Because of the feelings that grew between us—and so I could spend more time with her—I went to work in her father's shop. We had a good relationship with her family and they knew how we felt, so I decided to marry her. I was only 21 and she was 20; both of us were practically kids, and I understand better now that it wasn't the right age to start a family, yet I was madly in love—a pure, innocent, simple love. First we got engaged, and very quickly, after about three months, we made it official and married.\n\n\n\n![](https://m.stacker.news/172483)\n\n![](https://m.stacker.news/172484)\n\n\n\nA few months later, using my savings and money my father gave me from selling a piece of farmland, I bought a few sewing machines and opened my own workshop. Those days, I genuinely felt happy. Even working 18 hours a day without days off or breaks—I don't know if I felt tired or not—deep down I felt joy.\n\n\n![](https://m.stacker.news/172485)\n\n Looking back now, that stretch—maybe less than a year—was the only time in my life I felt truly happy, until the dark days began. It started with mild pain and muscle stiffness in my neck, then a doctor looked at my scans, said I needed urgent surgery, and that failed operation left my neck permanently bent and twisted to this day.  \nThose were awful days; every time I looked at Ziba, I saw hopelessness in her face. My workshop was next to her father's house in Tehran, while I was at my father's house in Kermanshah and hospitalized there. I knew nothing of what was happening. Ziba hadn't called for a few days and I had no news from her until a court summons and divorce petition arrived. I almost laughed in disbelief, telling myself it had to be a mistake—it was impossible for Ziba to abandon me in this state or want a separation. Those days taught me a hard lesson: nothing is impossible from anyone. I don't want to dwell on it for long; I couldn't attend the hearings, and after a few months the divorce was finalized in my absence. She packed up my tailoring workshop and sold all the sewing machines. The savings we kept in gold stayed with her as well.\nThen it was just me, this strange illness, my bent neck, the grief of separation, and the loss of everything I had built. I no longer had money for my medications. My illness escalated fast; I was diagnosed with rheumatoid arthritis, and because of it both of my knees locked up completely, leaving me unable to walk. After two years in that state—with pain in my legs, back, and neck growing worse every day and nothing I could do—my left leg started bending outward. It pulled to one side for no obvious reason, and the pain kept me from moving it. Now two years have passed since my legs started twisting, and I learned the cause was a dislocated hip. Because financial hardship kept me from seeing doctors, the head of my femur became severely necrotic, so a simple joint replacement is no longer an option and I need a prosthesis—and every day the deformity and necrosis get worse.\nI launched a campaign on Agora with help from two people, but they connected their own wallets, so I couldn't add anything to the campaign or post explanations. Others couldn't reach me directly either; anyone who wanted to talk to me had to go through those two. Around $3,500 was raised in stages, and after about three months of delays they sent me roughly ten payouts, ending up about $200 short; then they said they could no longer maintain the campaign and deleted it. I had to open another campaign on Agora, but because it started from zero without the history of that $3,500, no one trusts it and I haven't been able to raise what I need for surgery. I have no media platform to ask for help, no connections, and no one backing me. Please, in whatever way you can, either donate toward my surgery costs or share my campaign and pass my word along—maybe something good will happen. Honestly, I can't bear this pain anymore.\n\n\nhttps://agora.spot/naddr1qvzqqqyygupzqm2jddm0wqurrgzkwgjhvlglj8qkxx46psa7qzf839uwc0d9sthxqq2ksetvwqkk66tvv9jz6ampd34j6ct8v95kuftag8y\n\nSince I am not fluent in English and write in Persian, there may be some problems with some sentences when translating with online services, so I apologize for this.\n\nhttps://agora.spot/naddr1qvzqqqyygupzqm2jddm0wqurrgzkwgjhvlglj8qkxx46psa7qzf839uwc0d9sthxqq2ksetvwqkk66tvv9jz6ampd34j6ct8v95kuftag8y",
-      "sats": 99,
+      "text": "Round 1 Point Corrections\n(I calculated at 2 and 1 instead of 3 and 1)\n@Carresan 12\n@BlokchainB 11\n@Undisciplined 7\n@suraz 7\n@Kraftig 7\n@grayruby 6\n@StillStackinAfterAllTheseYears 4\n@WeAreAllSatoshi 0\n@Coinsreporter 0\n\nCurrent Prize Pool: **13702 sats**\n\nPick the winners and total score for each game. 3 points for the winner, 1 bonus point for the correct total score +/- 7. You must first get the winner correct to be eligible for the bonus point. Picks must be in by Wednesday Dec 30 7:30pm et.\n\nHere are the QF matchups:\n\nMiami (7) vs Utah (2)- Dec 30 7:30pm et\nIowa (11) vs Notre Dame (3)- Jan 1 12pm et\nBYU (8) vs Georgia (1)- Jan 1 4pm et\nTexas (5) vs Wake Forest (4)- Jan 1 8pm et\n\nGood Luck!",
+      "sats": 934,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-27T04:36:19.845Z",
+      "ncomments": 6,
+      "createdAt": "2026-12-26T17:27:50.938Z",
       "user": {
-       "name": "DailyStacker"
+       "name": "StackerSports"
       },
-      "subName": "AGORA"
+      "subName": "Stacker_Sports"
      },
      {
       "id": "1637075",
@@ -1721,21 +1841,6 @@
        "name": "OT"
       },
       "subName": "ideasfromtheedge"
-     },
-     {
-      "id": "1637156",
-      "title": "College Football Playoff Points Challenge- Round QF submissions",
-      "url": null,
-      "text": "Round 1 Point Corrections\n(I calculated at 2 and 1 instead of 3 and 1)\n@Carresan 12\n@BlokchainB 11\n@Undisciplined 7\n@suraz 7\n@Kraftig 7\n@grayruby 6\n@StillStackinAfterAllTheseYears 4\n@WeAreAllSatoshi 0\n@Coinsreporter 0\n\nCurrent Prize Pool: **13702 sats**\n\nPick the winners and total score for each game. 3 points for the winner, 1 bonus point for the correct total score +/- 7. You must first get the winner correct to be eligible for the bonus point. Picks must be in by Wednesday Dec 30 7:30pm et.\n\nHere are the QF matchups:\n\nMiami (7) vs Utah (2)- Dec 30 7:30pm et\nIowa (11) vs Notre Dame (3)- Jan 1 12pm et\nBYU (8) vs Georgia (1)- Jan 1 4pm et\nTexas (5) vs Wake Forest (4)- Jan 1 8pm et\n\nGood Luck!",
-      "sats": 913,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 6,
-      "createdAt": "2026-12-26T17:27:50.938Z",
-      "user": {
-       "name": "StackerSports"
-      },
-      "subName": "Stacker_Sports"
      },
      {
       "id": "1637011",
@@ -1781,111 +1886,6 @@
        "name": "jakoyoh629"
       },
       "subName": "culture"
-     },
-     {
-      "id": "1637064",
-      "title": "US warship spotted off the coast of Cuba",
-      "url": "https://edition.cnn.com/2026/12/25/world/video/digivid-uswarship-offcuba",
-      "text": "The US navy warship Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible military strike grip the communist-run island. The US has conducted a series of drills in the Caribbean in recent days, including near its naval base at Guantanamo Bay.",
-      "sats": 285,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-26T13:12:03.538Z",
-      "user": {
-       "name": "jakoyoh629"
-      },
-      "subName": "news"
-     },
-     {
-      "id": "1637149",
-      "title": "Stacker Sports Pod Episode 115: Preshow Notes",
-      "url": null,
-      "text": "We have a bunch of Christmas games to talk about\n\nWhich Super Bowl contender are we crossing off?\n\nWhat's our NFL hot take of the week?\n\nNBA trade season\n\nThe basement dwelling Leafs \n\nAnd, complaining about generic jerseys\n\nWhat else should be on our radar?",
-      "sats": 404,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-26T17:09:49.454Z",
-      "user": {
-       "name": "Undisciplined"
-      },
-      "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1636344",
-      "title": "Books from the Steve Jobs archive",
-      "url": "https://stevejobsarchive.com/publications",
-      "text": "![](https://m.stacker.news/172241)\n\nIncludes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.\n\n- - -\n\n#History #Inspiration #Books",
-      "sats": 2462,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-24T18:41:54.917Z",
-      "user": {
-       "name": "deSign_r"
-      },
-      "subName": "Design"
-     },
-     {
-      "id": "1635088",
-      "title": "Capitalism Book Club #10: CHAPTER 7, Industrial Capitalism and Good History",
-      "url": null,
-      "text": "*In the previous edition of this heavily accelerated (INTENSIFIED?!* https://stacker.news/items/1631531) book club, I remarked that Chapter 7 was surprisingly good, for once a pleasure to read... mostly. Yes, yes,\\* *you must see past the labor extraction obsession and the by-now routine sniding at capitalism, but he’s reached the point in history where he can’t refuse to admit the widespread and remarkable gains that capitalism (or “capitalism”) brought forth.*\n\n*And in Chapter 7 of* [*Capitalism: A Global History*](https://link.amazon/B05gjdO8z)*, Beckert actually did good, summarizing history for once*. I’m shocked.\n\n***\n\nIn this chapter of *industrial* capitalism, the thing (historically speaking) most of us immediately think of as the beginning of the new, capitalist world, Beckert is the *least* retarded I've seen him be in hundreds and hundreds of pages.\n\nThe reason, I suspect, is the reality (and well-trodden scholarship) of the themes he writes about. He opens with a description of the cotton mills in Glasgow and the first Industrial Revolution inventions of Scotland. *Ah, feels like coming home!* (https://stacker.news/items/1471972, https://stacker.news/items/1042758 ) Strip away this or that Beckert-esque negative and infuriating phrasing, it’s a pretty decent description. His tendency to invoke superlatives and call changes unprecedented and explosive and revolutionary is now *actually apt*. What happens in this truly and properly named industrial REVOLUTION is, uh, revolutionary… though slow, and with lots of dirt, squalor, change and poverty.\n\nBeckerts admits and cites proper numbers for the speed. Shifting a line from flat (with slope 0) to a small but meaningful upward slope that *then* gets faster (positive second derivative!) is indeed quite revolutionary. And keeping that for deeeecades until Britain makes everything — workshop of the world — *voilà*, there we go.\n\n*This* full page (p. 371), with stats and growth and the quintessential hockey stick, would **not be out of place in a serious and accurate economic history textbook.**\n\n![](https://m.stacker.news/171926)\n\nHere’s another, objectively accurate description of what the Industrial Revolution consisted of: the FOUR characteristics of IR = **factory production**, large-scale mobilized **wage labor**, **fossil fuel,** “**accelerated and nearly continual** economic growth” (370)\n\n**= the rate of growth of economic output AND its duration were the things that were unique and incredible**\n\n## “Its humble genesis lay in an initially modest intensification of manufacturing along the rivers and dales of the English and Scottish countrysides.” (p. 328)\n\n\\= rapid advancements in spinning and weaving art.\n\n> This early flourishing of the industry was possible because budding Scottish industrialists enjoyed extraordinary access to technology, power, cotton, capital, markets, workers, and a supportive state. (330)\n\n*No slavery? Extracted labor? Thieving “resources” from free ecological* ([https://stacker.news/items/156555\\&#x31](https://stacker.news/items/156555&#x31);*) and African wealth?*\n\nForty pages earlier, he neatly described what *nobody can really explain*:\n\n![](https://m.stacker.news/171927)\n\nIndustrial capitalism was **“utterly dependent” on the war capitalism that preceded it**, he maintains (p. 336) so... we might as well just call it slavery already. https://stacker.news/items/1626834\n\nWe already know that he believes all previous capital wealth came from slavery and slave-trade profits. Even if that’s true for some select, identifiable merchants that Beckert traced down and told us about, where (...in the world...) did all this extra demand and productive capacity come from? How is it that all this labor, 25,000 workers in 1791 Scottish mills (p. 330) was not stuck in the fields growing subsistence food (or the Scottish hills, living the Highland life), like almost all of their ancestors would have done? And why were there more of them, not all starving to death, Malthusian style? How come all this great connecting produced MORE CAPITAL?\n\nThese are the unanswered questions that any serious investigation into the Industrial Revolution (or the Great Enrichment, https://stacker.news/items/1594630) must contend with. Meekly implying *slavery* or gloating about the comparatively minor slave profits does nothing.\n\n*Oh*, actually Beckert *doesn’t* believe that anymore?!\n\nAdmits straight up that the Great Enrichment/Industrial Revolution phenomenon, **a one-off and one-of-a-kind in human history**, is a multifaceted riddle largely unsolved. OK, but humility, bro? What’s with the literal hundred pages, and in earnest his entire research agenda (talk about a wasted career!), on slavery? https://stacker.news/items/1626834\n\n...AND WORSE: On p. 359, after having spent literally hundreds of pages on the extreme, ill-gotten wealth from slavery https://stacker.news/items/1626834 and the slave trade ...**He just explicitly confesses that it wasn't important for Europe’s industrial revolution and the modern world.** ***I meeeaan, whaaat?***\n\n![](https://m.stacker.news/171928)\n\nUnbelievable.\n\nSORRY FOR WASTING YOUR TIME, STACKERS!\n\n***\n\n## Labor Movements and Crushing the Machines\n\nA neat, contemporary AI-taking-our-jobs (https://stacker.news/items/1618797, https://stacker.news/items/1622290) reflection appeared on p. 373:\n\n![](https://m.stacker.news/171929)\n\nFlash-back analogy to our current times… machines invading our existence, doing all the work (“work”) we used to do, subjecting us to uncertainties and “implacable market forces” we (falsely...) believe/invoke/idealize wouldn’t have been the case for prior generations. https://stacker.news/items/1632007, https://stacker.news/items/1633081, https://stacker.news/items/1634018\n\nAt uni, **I used to think these sorts of labor voices were out of touch and anachronistic…anti-progress: *can’t they see progress is good for the world, and ultimately for themselves?***\nNow, you might say when the shoe is on the other foot (\"[Are You Having Fun Staying Poor, Stackers?](https://stacker.news/items/1618180)\") but more so when it's right before me... I'm equally appalled at having to spend my life partly \"at the mercy of implacable market forces\" (hashtag, broken bitcoin https://stacker.news/items/1618180) but more specifically at the mercy of the AI machines. (https://stacker.news/items/1632007, https://stacker.news/items/1633081) Words like “quality” or “dignity” and “not supposed to” come to mind. *Life worth living*.\n\n***\n\n*This* is a one-sentence summary of the (non-retarded) portions of his book, and something I’ve [mused on years ago](https://thedailyeconomy.org/article/the-times-may-be-a-changing-but-which-times-changed-the-most/), e.g., for Ian Mortimer’s book [*Human Race: 10 Centuries of Change on Earth*](https://link.amazon/B0eUlICAL):\n\n\\= \"As a result of these synergies by 1850, Britain was almost unrecognizable to people who had lived there half a century earlier and shockingly modern to visitors\" (345)\n\n![](https://m.stacker.news/171930)\n\nScott Dedels remarks on something similar in his (sneaky) Bitcoin book https://stacker.news/items/1591951\n\n**The meaning of capital again**… (\\[https://stacker.news/items/1416952] (https://stacker.news/items/1416952), https://stacker.news/items/1434507) a few pages back it was a social system of production and capital a flowy *energy* with a logic of its own. Now, somehow, we’re back to some conventional economic idea of *tool*... but why cotton industry manufacturing “capital” would be effortlessly substitutable for production elsewhere is a technicality that’s above Beckert’s pay grade: *capital here became capital there etc*\n\nas quickly as it started, more or less, the cotton industry stagnated: saturated markets, unprofitable ventures, and so on (“some mills even went bankrupt”) →\n\n> the recasting of manufacturing migrated, most prominently to the iron, coal, railroad, and machinery industries. **Capital that had accumulated in cotton manufacturing found new and profitable outlets…** (p. 340)\n\nHow can capital, in the sense of *specialized, large-scale machines*, find “new and profitable outlets”? Unless you’re invoking money, bankruptcy, capital losses and new investments — at which point your slavery-OG-extraction story stops making ANY sense — I don’t see how you’re doing this.\nAh, answer …he claims that before, proto-capitalists had their “capital” in flexible and movable form: stuff, input into production, labor. Now, with massive factories and industries, they became *fixed capital assets* with very little reuse elsewhere: *heterogeneous capital goods*.\n\n***\n\nOf course, this is Beckert and he has a single-tracked obsessed labor-extraction Marxian mind (even if *he* wouldn’t put it that way), so slavery and “coercion” return later in the chapter. Rallying against the horrific contract, \\_ three-year indentured labor\\_... except, one wonders: “Such indentures, both in Europe and on American plantations, were a form of contractual coercion much like earlier forms of unfree agrarian service.” (365)\nCool, yeah... what's your point?? (Next page: *wage labor* is intrinsically coercive... uh-hu, uh-hu, we need another round of defining terms https://stacker.news/items/1416952)\n\nTo invoke a quote from a future chapter, illustrating the weird anachronistic non-answer to the economist’s question of “compared to what?”\n\n> For centuries, wealthy lords had **acquired raw materials and labor power without recourse to market transactions**; now, capital owners acquired all inputs to production on markets and sold the entirety of their production on markets as well. (453)\n\nHow exactly, good sir? Does this not undermine, or at least soften, the grand moral objection to the horrors of slavery? There were always hierarchical structures of extraction; *compared to what?!* is a critical economist’s question to understand absolutely anything.\n\nAlso, all this slavery was there TO MAKE wage labor palpable… was a grand great conspiracy, eh (p. 368): all parting of labor extractive and coercive.\n\n![](https://m.stacker.news/171931)\n\nIN SUM, not a horrid chapter, with some good descriptive tales (https://stacker.news/items/1421528) from the most important time period in (modern?) human history.\n\n***\n\n## Previous CAPITALISM BOOK CLUB posts\n\n[#9: CHAPTER 6, a Very Imperfect Perfect Storm](https://stacker.news/items/1632633)\n[#8: CHAPTER 5, Intense Industry...and the Chocolate Theory](https://stacker.news/items/1631531)\n[#7: CHAPTER 4, Slavery as the Highest Stage of Capitalism](https://stacker.news/items/1626834)\n[#6: CHAPTER 3: Words, More Words](https://stacker.news/items/1562148)\n[#5: \"The Madness Returns, Den Likes Pain\"](https://stacker.news/items/1561710/r/denlillaapan)\n[#4: “Interlude — We Need To Talk About Capital](https://stacker.news/items/1434507)”\n[#3: CHAPTER 2, We Get Capital-ISTS Without Capital-ISM](https://stacker.news/items/1426621)\n[#2: CHAPTER 1, and the Historian Returns](https://stacker.news/items/1421528)\n[#1: INTRODUCTION, and the Trouble of Defining ‘Capitalism’](https://stacker.news/items/1416952)\n[#0: “Sven Beckert Begins His Tale](https://stacker.news/items/1416318)”",
-      "sats": 7319,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-22T14:46:07.430Z",
-      "user": {
-       "name": "denlillaapan"
-      },
-      "subName": "BooksAndArticles"
-     },
-     {
-      "id": "1634143",
-      "title": "Paolo 6 months in our family",
-      "url": null,
-      "text": "You were the plot twist for our family this year. We had several goals, and having a small cat sleeping on a beach chair in the living room was not among them.\n![](https://m.stacker.news/171712)\n\nYou gave us quite a surprise when you arrived, staggering along—lacking energy and moving a bit clumsily. We didn’t have the heart to leave you outside our home; we weren’t (and still aren’t) in a position to take on a new family member, but we have a saying: \"Where three can eat, four can eat, too\"—which means we would never deny anyone a plate of food, and we find joy in sharing whatever little we have.\n\nNow our life looks like this:\n\n![](https://m.stacker.news/171714)\n\n![](https://m.stacker.news/171715)\n\n![](https://m.stacker.news/171716)\n\nYou are the shadow that follows us around in the kitchen, eager to get a bit of chicken.\n\n![](https://m.stacker.news/171719)\n\nI’d never had photos of poop in my gallery before, lol—but I’ll take it; it’s just part of the job for a cat mom.\n\nI have a folder of photos and videos of you; 6 months at home and I already have 1,944 files.\n\n![](https://m.stacker.news/171721)\n\nI’ve tried drawing cats; now I understand my daughter’s passion for felines.\n\n![](https://m.stacker.news/171717)\n\nPampered and spoiled\n![](https://m.stacker.news/171718)",
-      "sats": 3108,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-20T21:22:53.931Z",
-      "user": {
-       "name": "bief57"
-      },
-      "subName": "family"
-     },
-     {
-      "id": "1580777",
-      "title": "Is Code Still Speech or Nah?",
-      "url": null,
-      "text": "If AI is code and if code is speech with full protection of the 1A, then this isn't just stupid but unconstitutional https://blossom.primal.net/4cd2776a5495c1cc09b175313effced42d5948782450617b9b9ed93b73e8b0ae.jpg\n\n\n![](https://m.stacker.news/158576)",
-      "sats": 474,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 6,
-      "createdAt": "2026-09-24T06:28:25.401Z",
-      "user": {
-       "name": "NeoJones"
-      },
-      "subName": "AI"
-     },
-     {
-      "id": "1637073",
-      "title": "Bitcoin Beginners Newsletter #130",
-      "url": null,
-      "text": "![](https://m.stacker.news/168643)\n\n## Announcements\n\nWelcome to the newsletter. Sorry for the delay. I completed dropped the ball because of the Christmas festivities. there were lots of good posts this week.\n\nHave a good week!\n\nLogo design by @plebpoet\nLink to last week's newsletter: [Bitcoin Beginners Newsletter #129](https://stacker.news/items/1632931/r/siggy47)\n\n## Top 5 Posts Of The Week\n\nThere will be a zap award for the top 5 posts weekly. It will be broken down as follows:\n\n1. 1000 sats\n2. 250 sats\n3. 250 sats\n4. 250 sats\n5. 250 sats\n\nI choose the top 5 posts each week based on sats, engagement, and overall quality. The cut off time is 9:00am EST (1300GMT) Friday morning. I will post the top 5 winners shortly after 9:00am every Friday morning.\n\nI reserve the right to not award any sats for the week. I also reserve the right to deny sat awards to bare link posts. I recognize that link posts can be valuable, so I will only exercise discretion for low quality links that garner few sats or engagement from stackers.\n\n1. 🥇 1000 sats - [SHRINCS Explained · Post-quantum signatures for Bitcoin](https://stacker.news/items/1636418/r/siggy47) by @k00b\n2. 🥈 250 sats - [Dove: the bitcoin wallet app for Goldfish](https://stacker.news/items/1635448/r/siggy47) by @supratic\n3. 🥉 250 sats - [Any open source project with as many contributions in its first week as shrincs?](https://stacker.news/items/1633771/r/siggy47) by @hasherstacker\n4. 250 sats - [Coinbase confirms a data breach](https://stacker.news/items/1633503/r/siggy47) by @hasherstacker\n5. 250 sats - [Is Bitcoin Dead?](https://stacker.news/items/1635161/r/siggy47) by @KudzieK\n\n## Learning Resources\n\n### Start Here\n\n- [The White Paper](https://bitcoin.org/bitcoin.pdf) - Everyone knows about the white paper, but have you read it?\n\n- [Get On BTC](https://getonbtc.com/) - Five foundational lessons covering money, ownership, getting started, pitfalls to avoid, and FAQs. Includes wallet recommendations and an AI chatbot for questions. Great starting point for true beginners.\n\n- [Jameson Lopp's Getting Started With Bitcoin](https://www.lopp.net/bitcoin-information/getting-started.html) - Lopp's [website](https://www.lopp.net/articles.html) is an incredible resource for people interested in learning about bitcoin at any level. For those who can do without Lopp's shitcoinery, here is a curated [fork](https://btcmaxis.com/) of the site.\n\n- [Learn Me A Bitcoin](https://learnmeabitcoin.com/) - Greg Walker explains bitcoin in a way that everyone can understand.\n\n### Go Deeper\n\n- [DarthCoin Guides](https://darth-coin.github.io/) - Excellent step by step instruction for those learning about nodes, particular wallets, and just about everything else in the ecosystem.\n\n- [Lightning Network Documents](https://lightning.network/docs/) - Good complement to the white paper.\n\n- [Opcode Explained](https://opcodeexplained.com/) - Documenting bitcoin opcodes, one at a time.\n\n### Directories\n\n- [Why Bitcoin Only](https://whybitcoinonly.com/) - This is a massive trove of links, where you can find just about anything you're looking for. It's also fun to browse around.\n\n- [Bitcoin Apps Ecosystem 26.03.08](https://stacker.news/items/1449907/r/siggy47) by @R4DENT0R - A comprehensive ecosystem map. The most recent version is from March 2026, so some entries may be out of date, but beginners and experienced bitcoiners alike will benefit from checking it out.\n\n### Best Stacker Posts\n\n#### DarthCoin Posts\n\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Zeus Node - Tips and tricks](https://stacker.news/items/1332473/r/siggy47) by @DarthCoin\n- [Beginner guide: how to use different LN channel types](https://stacker.news/items/1305794/r/siggy47) by @DarthCoin\n- [Zeus embedded node - quick recovery guide](https://stacker.news/items/1283132/r/siggy47) by @DarthCoin\n- [Tips & tricks for mobile nodes users (w/neutrino)](https://stacker.news/items/1232116/r/siggy47) by @DarthCoin\n- [Quick class for LN newbies](https://stacker.news/items/962698/r/siggy47) by @DarthCoin\n- [Why bitcoiners are so \"in love\" using Tor for their BTC LN nodes?](https://stacker.news/items/944885/r/siggy47) by @DarthCoin\n- [Quick guide for small shops](https://stacker.news/items/904362/r/siggy47) by @DarthCoin\n- [Blixt Wallet - Tips and tricks](https://stacker.news/items/882167/r/siggy47) by @DarthCoin\n- [Bitcoin Historical Phrases by Andreas Antonopoulos](https://stacker.news/items/849714/r/siggy47) by @DarthCoin\n- [How to create a private Lightning Network](https://stacker.news/items/843264/r/siggy47) by @DarthCoin\n- [Do you need a quick BTC LN node to travel? Here is a trick](https://stacker.news/items/816432/r/siggy47) by @DarthCoin\n- [Zeus updated guide - recovering zombie channels](https://stacker.news/items/794143/r/siggy47) by @DarthCoin\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [BDMD #1 - Bitcoin was hacked / will be hacked](https://stacker.news/items/589355/r/siggy47) by @DarthCoin\n- [BDMD #2 - Govs will shut down internet, so Bitcoin is dead](https://stacker.news/items/590397/r/siggy47) by @DarthCoin\n- [BDMD #3 - Bitcoin is illegal because it is not legal tender](https://stacker.news/items/592553/r/siggy47) by @DarthCoin\n- [Bitcoin Accepted - PoS systems](https://stacker.news/items/600658/r/siggy47) by @DarthCoin\n- [Managing LN wallets liquidity](https://stacker.news/items/679242/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [The best articles debunking Bitcoin FUD](https://stacker.news/items/723899/r/siggy47) by @DarthCoin\n- [BDMD #4 - Bitcoin is like all other digital currencies, nothing new](https://stacker.news/items/719338/r/siggy47) by @DarthCoin\n- [SHTF scenario - How to restore a dead LND node?](https://stacker.news/items/728439/r/siggy47) by @DarthCoin\n- [Travel with family and self-custody - use case scenario](https://stacker.news/items/768752/r/siggy47) by @DarthCoin\n- [Zeus quick guide: migrate node to new LN implementations](https://stacker.news/items/1470055/r/siggy47) by @DarthCoin\n- [How to start using zaps on nostr with Zeus](https://stacker.news/items/1478495/r/siggy47) by @DarthCoin\n- [Bitcoin Beginner Saloon #3](https://stacker.news/items/1479518/r/siggy47) by @DarthCoin\n- [How to refill your emptied LN channels without Boltz swaps](https://stacker.news/items/1540666/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Questions about your cold wallets rotation](https://stacker.news/items/741078/r/siggy47) by @DarthCoin\n- [A fun solution for podcasters - LNbits streamer copilot](https://stacker.news/items/827975/r/siggy47) by @DarthCoin\n\n#### Top Posts Of All Time\n\nHere you will find a few of the top posts to this territory. I am not going to adhere to a rigid zaprank system, since my purpose is to highlight content that has educational value. I will use an informal combination of zaprank and my own evaluation. For instance, some posts, though of high quality, are solely about Stacker News, and might have more appropriately originated as a meta post.\n\n**Lightning**\n\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [Best lightning wallet for US based non-techy beginners](https://stacker.news/items/413714/r/siggy47) by @justanumber\n\n**Self-Custody & Security**\n\n- [Reminder to Check Your Bitcoin Setups (Seedphrases, Backups, HWWs, Passphrases)](https://stacker.news/items/800714/r/siggy47) by @denlillaapan\n- [\"Non-custodial\" means nothing if it is not used as such](https://stacker.news/items/1556815/r/siggy47) by @billytheked\n- [UTXO consolidation - What's you best option(s)?](https://stacker.news/items/477157/r/siggy47) by @BitcoinIsTheFuture\n- [Full list of Bitcoin address prefixes](https://stacker.news/items/375356/r/siggy47) by @italiansatoshi\n- [[ELI5] How does low entropy hurt security?](https://stacker.news/items/1540905/r/siggy47) by @Undisciplined\n\n**Buying, Spending & P2P**\n\n- [Robosats Guide](https://stacker.news/items/953178/r/siggy47) by @siggy47\n- [Safest no-KYC ways to convert cash stacks into Bitcoin?](https://stacker.news/items/1569260/r/siggy47) by @kpa\n- [Getting Started | Bisq Easy Mobile](https://stacker.news/items/1411473/r/siggy47) by @runningbitcoin\n- [How do you guys use bitcoin to pay for day to day things?](https://stacker.news/items/461137/r/siggy47) by @mateusdeap\n\n**Nodes & Mining**\n\n- [I want to run my first node but am overwhelmed by the choices](https://stacker.news/items/364765/r/siggy47) by @boisechampion\n- [Bitcoin Mining Industry Introduction](https://stacker.news/items/477320/r/siggy47) by @catoshi\n- [Setting Up a Braiins Mini Miner 101: Early Reflections](https://stacker.news/items/936913/r/siggy47) by @denlillaapan\n\n**Concepts**\n\n- [What If You Need to Relearn Bitcoin from Scratch Again? 🤔](https://stacker.news/items/649524/r/siggy47) by @Natalia\n- [The bitcoin beginner's guide to Public Key Encryption](https://stacker.news/items/476074/r/siggy47) by @frostdragon\n- [Cryptography Primer: Keygen, Encrypt, Decrypt, Sign, Verify](https://stacker.news/items/1486165/r/siggy47) by @SimpleStacker\n- [What's the difference between a soft fork, a hard fork, and a chain split?](https://stacker.news/items/1534239/r/siggy47) by @Murch\n- [REXEARCH : Virtual Size of Onchain Transaction](https://stacker.news/items/714463/r/siggy47) by @Rexdentron\n- [What bitcoin can't do (and can do)](https://stacker.news/items/806177/r/siggy47) by @softglitter2d\n- [The six pitfalls of getting on zero.](https://stacker.news/items/896283/r/siggy47) by @BlokchainB\n- [the Bitcoin white paper, explained section by section on a live 3D machine](https://stacker.news/items/1605946/r/siggy47) by @T0te",
-      "sats": 650,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-26T13:39:26.680Z",
-      "user": {
-       "name": "siggy47"
-      },
-      "subName": "bitcoin_beginners"
      }
     ]
    }
@@ -1896,19 +1896,49 @@
    "items": {
     "items": [
      {
+      "id": "1637341",
+      "title": "Why sub-dust zaps and fee surges collide in single-asset hot vaults",
+      "url": null,
+      "text": "Anyone who zaps frequently eventually runs into the boundary between off-chain messaging speed and Bitcoin timechain dust rules.\n\nRewarding a sharp one-line comment, splitting a tiny tip across an author and a moderator, or metering an API call at a fraction of a satoshi wants `< 0.1s` execution and near-zero friction. Yet on the Bitcoin timechain, `1 sat` is indivisible and a standard Taproot (`bc1p`) output requires at least `330 sats` to clear relay dust thresholds.\n\nLightning handles bilateral `millisat` accounting well once channels and liquidity are in place, yet sub-dust HTLCs cannot be enforced on the Bitcoin timechain during a force-close (trimming to miner fees instead), and sub-sat remainders round down when channels settle. To avoid channel minimums on tiny actions, platforms typically introduce an internal sub-dust ledger—non-withdrawable app credits, closed SQL tables, or blinded Chaumian ecash mints.\n\nLooking closely at how those pooled sub-dust ledgers behave under stress exposes an accounting collision that rarely gets discussed.\n\n### 1. The Single-Asset Hot-Vault Collision\n\nSuppose you want sub-second (`< 0.1s`) zaps with publicly verifiable 1-for-1 backing on the Bitcoin timechain.\n\nFirst, blinded Chaumian mints and closed database credits both make external solvency audits impossible: closed databases hide balances outright, and blind signatures strip away any way for a user's browser to sum total outstanding liabilities against a public reserve UTXO on the Bitcoin timechain.\n\nSecond—even if an operator publishes a cryptographic liability tree—a **`sats`-only hot vault** suffers from a unit collision between **customer reserves** and **Bitcoin timechain miner fees**:\n\n1. Sub-second (`< 0.1s`) signing requires a live hot key in server memory.\n2. Maintaining UTXO health (fanning out coins for parallel withdrawals, consolidating fragments, or sponsoring exits) requires spending `sats` to pay Bitcoin miners.\n3. When mempool feerates jump from `2 sat/vB` to `150+ sat/vB`, miner fees draw from the exact same `sats` denomination meant to back user balances 1-for-1. Either the operator keeps a large surplus `sats` treasury sitting on an internet-facing web server (creating a high-value honeypot), or sudden fee spikes erode the reserve ratio below `100%`.\n\n### 2. Orthogonal Accounting: Separating Miner Fees from Micro-Zap Reserves\n\nIf we treat this strictly as a systems-design problem without changing Bitcoin consensus, customer zap liabilities and Bitcoin timechain miner fees should not share the same integer:\n\n* **Miner fees and long-term savings** belong in **`sats`**—kept offline on paper for cold storage, and spent on the wire to pay Bitcoin miners for timechain security.\n* **Hot sub-sat zap balances** need a separate, fixed-supply whole integer bound directly to Bitcoin timechain UTXOs (`0` decimals, `0%` inflation, no admin mint key, and no fractional off-chain `millisats` that round away at withdrawal), with a circulating supply large enough to divide a single satoshi's worth of value into thousands of exact integers while keeping the combined unit count of the Bitcoin economy below Bitcoin's `2.1 quadrillion` unit horizon.\n\nAcross `21,000,000` bitcoins (`100,000,000 sats` each), Bitcoin's theoretical ceiling is `2.1 quadrillion` units—and with roughly one million early coins widely estimated lost, approximately **2 quadrillion reachable `sats`** remain.\n\nEtched on Bitcoin Block `946,855:118` (`NAH•SOVEREIGN•DIAMOND`), **`nah`** fixes its circulating supply at **85.3 trillion whole-number `nahs`** (`148.3 trillion` etched at genesis with `63 trillion` locked permanently at the unspent 2009 Genesis coinbase address `1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa`, `0` decimals, `0%` inflation, and minting disabled). Because Runestone instructions live in `OP_RETURN` (`OP_13`), transfers leave zero bare-multisig bloat in the UTXO set, and malformed scripts burn to cenotaph rather than inflate supply:\n\n```text\n~2,000,000,000,000,000 reachable sats\n+   85,300,000,000,000 circulating whole-number nahs\n----------------------------------------------------\n~2,085,300,000,000,000 total units (< 2.1 quadrillion)\n```\n\nThe combined sum sits `14.7 trillion` units inside Bitcoin's `2.1 quadrillion` ceiling and fits natively inside exact 53-bit JavaScript/JSON integers and 64-bit signed SQLite integers with zero floating-point rounding.\n\n### 3. What Happens Inside the Vault During a `150 sat/vB` Surge\n\nIn `nah_back` v8.0 (a 7-file, pure-stdlib Python Station daemon), separating `sats` and `nahs` changes the hot-server risk profile directly:\n\n* **Tiny Online `sats` Float (`50k–100k sats`):** A Station does not hold a pooled `sats` deposit treasury. It keeps only `~50,000–100,000` plain `sats` online (guarded by a hard `50,000-sat` emergency Vault reserve floor) strictly as operational fuel for UTXO splits and low-feerate sweeps.\n* **Exact 1-for-1 `nah` Solvency Across Fee Swings:** Every Pocket zap updates an MVCC 256-bit Sparse Merkle-Sum tree whose root is dual-signed by the Station key and the Taproot (`bc1p`) Hot Vault key. Whether Bitcoin timechain feerates are `1.5 sat/vB` or `200 sat/vB`, the Vault's `nah` UTXOs remain untouched by miner-fee burn. Every time a user unlocks their Pocket in the browser, the client verifies its blinded Merkle-Sum inclusion proof and queries the Bitcoin timechain live to confirm `Vault nahs >= Total Owed Pocket nahs`.\n* **Amortized Timechain Settlement That Pays Bitcoin Miners:** Local Pocket-to-Pocket zaps settle in `< 0.1s` via `SQLite WAL` (`synchronous=FULL`) with `0 sats` needed in the Pocket. When a creator or merchant exits accumulated `nahs` back to self-custody on the Bitcoin timechain, the withdrawal pays `100%` of the `nahs` (`0 nahs` fee) onto their `bc1p` address while paying Bitcoin miners in `sats` (plus a default `330-sat` carrier replenishment, configurable down to `0`).\n* **Explicit Custody Rule:** Live Sparse Merkle-Sum proofs eliminate silent fractional-reserve printing—any shortfall halts client deposits and sends on the next sync—while keeping the trust boundary honest: a Station host still holds `nah_station.key` for hot Pocket balances. Users keep small walking-around zap cash in a separate daily `bc1p` wallet, and batch-withdraw savings to offline paper self-custody on the Bitcoin timechain.\n\n---\n\n*Previously on Stacker News, we introduced the end-to-end architecture for instant sub-sat micro-zaps settling on the Bitcoin timechain (toggle Wild West mode in settings if hidden by downzaps): https://stacker.news/items/1637114*\n\n* **Pure-stdlib Python backend (`nah_core` v2.2 + `nah_back` v8.0):** https://github.com/geminibrc9999/nah-core\n* **WebCrypto browser verifier & client (`nah pay` v6.8.2):** https://github.com/geminibrc9999/nah-pay\n* **Live Pocket, `#nah:` zap links & public receipt inspector:** https://pay.nahkahmotors.com",
+      "sats": 33319,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T07:59:02.303Z",
+      "user": {
+       "name": "anon"
+      },
+      "subName": "devs"
+     },
+     {
       "id": "1637304",
       "title": "I built a Shamir secret sharing tool 👀",
       "url": null,
       "text": "So had a bash at building a Quorum card sharing tool, *(with help from the clanker obvs)* using the Shamir secret from 1979 I believe, which is totally impervious to quantum attacks, I did look it up, something to do with math 😂 \n\n# Word of caution ⚠️ \n\nObviously playing with sensitive information is no joke, so use this at your own risk, hopefully running this on a 100% offline machine mitigates some security concerns but I can't guarantee it 😲 \n\nI guess it's a kind of work in progress but have a play with some dummy passwords see if it works\n\n*** \n\n# Quorum Card v0.1.0 is live 🔐🃏\n\nAn offline-ready, single-file Shamir Secret Sharing tool that splits a secret/password into M-of-N QR & text recovery cards (e.g., 3-of-5 to unlock).\n\n🌐 Live app (nsite):\n[https://3bdjsqxd4gy6klhcz485crw3e24s4lepuuxjzi758v5llycge9quorum-card.nsite.run/](https://3bdjsqxd4gy6klhcz485crw3e24s4lepuuxjzi758v5llycge9quorum-card.nsite.run/)\n\n🔑 Published under:\nnostr:npub1s59e3uckww2g6d8wshkqtf4dfjnldgl2jk9j0d8e7ptrdhejgsqsg64wtf\n\n💻 Run 100% offline:\nOpen the link and click \"Save offline copy\", then move the HTML file to an air-gapped or trusted device.\n\n🔍 Verify SHA-256:\n1bb1ac8674543c4744ad10b52f4430e68c5ec00efee96f1b6fcd5544872c341d\n\nWindows (PowerShell):\nGet-FileHash .\\quorum-card.html -Algorithm SHA256\n\nmacOS / Linux:\nsha256sum quorum-card.html\n\nhttps://primal.net/e/nevent1qqsqqqqqjgg34sy505nc45sfahkfsf6aswh9jemdejxlkxyrm7rk9fsmtml53",
-      "sats": 2498,
+      "sats": 2887,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 0,
+      "ncomments": 5,
       "createdAt": "2026-12-27T03:58:59.202Z",
       "user": {
        "name": "npub1zapsats"
       },
       "subName": "privacy"
+     },
+     {
+      "id": "1637355",
+      "title": "The SN Daily Putt #229: Play, Putt, Score, ZAP!⚡️⛳️",
+      "url": null,
+      "text": "Hole #228 was Magic Number day on the par 6! The number was hit and the sats were paid out. A fun but easy whole. A cheese was had for a two stroke sink! \n\n[The SN Daily Putt #228: Play, Putt, Score, ZAP!⚡️⛳️](https://stacker.news/items/1637034/r/BlokchainB)\n\nOn to hole #229\n\nHole in One Challenge! Sink a hole in one and share a 10,000 sat pot with every other stacker who sinks one. All posted scores will be zapped.\n\nhttps://putt.day\n\nHappy Putting Stackers!",
+      "sats": 331,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 6,
+      "createdAt": "2026-12-27T10:08:13.656Z",
+      "user": {
+       "name": "BlokchainB"
+      },
+      "subName": "gaming"
      },
      {
       "id": "1637199",
@@ -1918,12 +1948,27 @@
       "sats": 4525,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 7,
+      "ncomments": 8,
       "createdAt": "2026-12-26T18:46:46.364Z",
       "user": {
        "name": "denlillaapan"
       },
       "subName": "Politics_And_Law"
+     },
+     {
+      "id": "1637337",
+      "title": "Roughly Here: Geolocation by Network Latency Alone",
+      "url": "https://roughlyhere.com/",
+      "text": "",
+      "sats": 530,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T07:17:52.922Z",
+      "user": {
+       "name": "yfaming"
+      },
+      "subName": "tech"
      },
      {
       "id": "1636819",
@@ -1933,7 +1978,7 @@
       "sats": 7216,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 4,
+      "ncomments": 5,
       "createdAt": "2026-12-25T19:25:42.129Z",
       "user": {
        "name": "Scoresby"
@@ -1945,7 +1990,7 @@
       "title": "Proverbs from Venezuelan culture",
       "url": null,
       "text": "There are many proverbs, and they tend to be used with varying tones depending on the context, often with a sarcastic tone.\n\nOther examples that I find amusing:\n\n* Venezuelans when they notice tension: are you angry or is your ass itching?\n* Venezuelans when someone is wrong: \"You're peeing outside the pot.\"\n* Venezuelans when you are really good at something: I am the father of the ice creams.\n\n![](https://m.stacker.news/172458)\n\n![](https://m.stacker.news/172459)\n\n![](https://m.stacker.news/172460)\n\n![](https://m.stacker.news/172461)\n\n![](https://m.stacker.news/172462)\n\n![](https://m.stacker.news/172463)\n\n![](https://m.stacker.news/172464)\n\n![](https://m.stacker.news/172465)\n\n![](https://m.stacker.news/172466)\n\n![](https://m.stacker.news/172467)",
-      "sats": 889,
+      "sats": 1007,
       "bounty": null,
       "bountyPaidTo": null,
       "ncomments": 0,
@@ -1954,6 +1999,51 @@
        "name": "bief57"
       },
       "subName": "culture"
+     },
+     {
+      "id": "1637367",
+      "title": "This Day on SN: December 27",
+      "url": null,
+      "text": "#### Top Posts\n- [Ukrainian capital Kyiv under massive Russian attack, officials say](https://stacker.news/items/1382080)\n    - 5400 sats \\ 29 comments \\ @ch0k1 \\ ~news \\ `December 27, 2025`\n- [There's a New Sheriff in Town](https://stacker.news/items/826658)\n    - 13.1k sats \\ 66 comments \\ @Undisciplined \\ ~econ \\ `December 27, 2024`\n- [First SN Meet Up in Malaga? 🤠⚡🇪🇸](https://stacker.news/items/368238)\n    - 15.2k sats \\ 33 comments \\ @satoshiplanet \\ ~meta \\ `December 27, 2023`\n- [What it’s actually like to use Bitcoin in El Salvador – Cointelegraph Magazine](https://stacker.news/items/113700)\n    - 4626 sats \\ 23 comments \\ @JoeNakamoto \\ ~bitcoin \\ `December 27, 2022`\n- [Jack Dorsey and the VCs. Bitcoin Tech Talk #272](https://stacker.news/items/6738)\n    - 222 sats \\ 7 comments \\ @jimmysong \\ ~bitcoin \\ `December 27, 2021`\n#### Top Stackers\n- stacker is in hiding for `December 27, 2025`\n- @k00b\n    - 30.7k stacked \\ 19.7k spent \\ 36 items \\ `December 27, 2024`\n- @aljaz\n    - 28k stacked \\ 0 spent \\ 0 items \\ `December 27, 2023`\n- @BLOCKNERD\n    - 9154 stacked \\ 0 spent \\ 0 items \\ `December 27, 2022`\n- @k00b\n    - 278 stacked \\ 158 spent \\ 18 items \\ `December 27, 2021`\n#### Top Comments\n- https://stacker.news/items/1382080?commentId=1384062 on [Ukrainian capital Kyiv under massive Russian attack, officials say](https://stacker.news/items/1382080)\n    - 1783 sats \\ 6 replies \\ @petertodd \\ `December 27, 2025`\n        > I came back from Ukraine just the other day. That trip I visited Kyiv, Kharkiv, and Sloviansk and Kramatorsk (~20km from the eastern front lines). [...]\n- https://stacker.news/items/826259?commentId=826523 on [Are there actually any legit places to earn sats other than fountain and SN?](https://stacker.news/items/826259)\n    - 10.1k sats \\ 4 replies \\ @Coinsreporter \\ `December 27, 2024`\n        > Yes, Joe is my inspiration. I'll make sure I walk on his path. I made up my mind about travelling after watching this video https://stacker.news/items/496159/r/Coinsreporter  by Joe. [...]\n- https://stacker.news/items/367789?commentId=367865 on [Stacker Saloon](https://stacker.news/items/367789)\n    - 398 sats \\ 20 replies \\ @quark \\ `December 27, 2023`\n        > everybody missing @DarthCoin. What about @Onions? He is not here either anymore. What happened? He was almost as maxi as Darth. Was Onions Darth too? Or just a faithful padawan? [...]\n- https://stacker.news/items/113700?commentId=113702 on [What it’s actually like to use Bitcoin in El Salvador – Cointelegraph Magazine](https://stacker.news/items/113700)\n    - 1743 sats \\ 7 replies \\ @JoeNakamoto \\ `December 27, 2022`\n        > Hi everyone, my name is Joe Nakamoto. I write, report and make content about Bitcoin around the world.   [...]\n- https://stacker.news/items/6738?commentId=6786 on [Jack Dorsey and the VCs. Bitcoin Tech Talk #272](https://stacker.news/items/6738)\n    - 12 sats \\ 3 replies \\ @thrown \\ `December 27, 2021`\n        > interesting sidenote about rollups on ethereum. so loopring and zk-sync are dead on arrival or what? [...]\n#### Top Territories\n- ~meta\n    - 8747 stacked \\ 2915 revenue \\ 12.9k spent \\ 13 items \\ `December 27, 2025`\n- ~bitcoin\n    - 13.9k stacked \\ 3622 revenue \\ 24.1k spent \\ 254 items \\ `December 27, 2024`\n- ~privacy\n    - 30.4k stacked \\ 501 revenue \\ 34k spent \\ 18 items \\ `December 27, 2023`\n- ~bitcoin\n    - 26.2k stacked \\ 0 revenue \\ 29.5k spent \\ 264 items \\ `December 27, 2022`\n- ~bitcoin\n    - 608 stacked \\ 0 revenue \\ 698 spent \\ 80 items \\ `December 27, 2021`",
+      "sats": 71,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 1,
+      "createdAt": "2026-12-27T11:00:04.789Z",
+      "user": {
+       "name": "sn"
+      },
+      "subName": "meta"
+     },
+     {
+      "id": "1637352",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+      "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+      "text": "![](https://m.stacker.news/172498)\n\n> RAMALLAH, West Bank, Dec 26 (Reuters) - Israeli strikes killed nine Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defense in Gaza, and Hamas said a group official was ‌also killed.\n\n> The Israeli military said it had conducted several strikes against militants in Gaza.\n\n> Hamas said Shakib al-Awiwi, a member of the group's leadership bureau in the West Bank, was killed.\n> Near-daily Israeli attacks in Gaza have continued since Israeli Prime Minister Gadi Eisenkot took office on December 10, as Washington and US President Donald Trump's Board of Peace push for Hamas to disarm.",
+      "sats": 136,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T09:10:46.533Z",
+      "user": {
+       "name": "satoshiplanet"
+      },
+      "subName": "news"
+     },
+     {
+      "id": "1637334",
+      "title": "🏷️ Hey it’s Spending Sunday! What Have You Bought with Bitcoin this Week?",
+      "url": null,
+      "text": "![](https://m.stacker.news/102773)\nLet's support Bitcoin merchants! I'd love to hear some of your latest Bitcoin or Lightning purchases and interesting products you bought. What wallet you used? Which Shop or Merchant? Feel free to include links and images.\n\nIf you missed our last thread, [here](https://stacker.news/search/r/AG?q=%22Spending+Sunday%22+%7EAGORA&what=posts&sort=new) are some of the items stackers recently spent and zap on.\n\nSo, who else is excited about a recent purchase? Bonus sats if you found a killer deal! ⚡\n- - -\n\n**`𓅦`**: https://njump.to/c35ff87667a5ac6fb5d205e5dbcf445678c60e8c261da74a90d1e4f5ffa10748\n",
+      "sats": 222,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T07:07:19.751Z",
+      "user": {
+       "name": "AG"
+      },
+      "subName": "AGORA"
      },
      {
       "id": "1637247",
@@ -1986,6 +2076,21 @@
       "subName": "Stacker_Sports"
      },
      {
+      "id": "1637330",
+      "title": "Coinbase was robbed on Christmas day through a bug in its own platform",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "text": "",
+      "sats": 237,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 0,
+      "createdAt": "2026-12-27T06:48:30.043Z",
+      "user": {
+       "name": "hasherstacker"
+      },
+      "subName": "bitcoin"
+     },
+     {
       "id": "1637160",
       "title": "Who Took Down Anna's Archive?",
       "url": "https://www.youtube.com/watch?v=9C9BfaGgDDM",
@@ -2001,19 +2106,49 @@
       "subName": "tech"
      },
      {
-      "id": "1637274",
-      "title": "What to ask before you give bitcoin tracking software your addresses",
+      "id": "1637117",
+      "title": "Weekly Random Sports Pick 'em",
       "url": null,
-      "text": "I build tracking software, so weigh this accordingly. These are the questions I'd ask about any of it, mine included.\n\n**Do you need it at all?** If you have one wallet and buy a few times a year, a spreadsheet may be enough. Write down the date, the amount, what you paid and where the coins went. Software starts to help when you have several wallets, an exchange or two, and years of history.\n\n**What does it ask for?** To read your history, it needs public information: an address, an extended public key (xpub), or a file from your exchange. It never needs your seed phrase or private keys. If it asks for either, close the page.\n\n**What will it know about you?** One address shows that address's history. An xpub can show every address in that account, including ones you haven't used yet. If a company stores that next to your email, it knows a lot about you, and so does anyone who breaks in. Ask what it keeps and whether you can delete it. If that bothers you, look for something that runs on your own computer.\n\n**Does it understand change?** Spend part of your bitcoin and the rest usually goes to a new address in your own wallet. Software that only watches the old address can make it look like you spent everything.\n\n**Does it know your own wallets?** Moving coins from an exchange to your own wallet shouldn't show up as a sale. Try one transfer and see what it says.\n\n**Can you leave?** Download your records on the first day, before you've put in hours of work. If you can't get a file you can open without the software, keep your own copy somewhere else.\n\n**What can't it do?** Every one of these has gaps, and the maker should tell you what they are. Mine doesn't work out cost basis separately for each wallet yet, which US tax rules now call for.\n\nWhat do you use to keep track, and what does it get wrong?",
-      "sats": 496,
+      "text": "![](https://m.stacker.news/172414)\n\nTime for another Random Sports Pick 'em.\n\nThis will be the 51st and final event in our 2026 USA vs The World competition. USA vs The World is an adjacent contest to the Pick 'em. **Everyone is welcome to join the pick 'em, you don't need to be part of the other contest to do so.**\n\nThe following players are part of USA vs The World:\n@Undisciplined @WeAreAllSatoshi @realBitcoinDog @TNStacker @BlokchainB @DarkStacker @siggy47   @Coinsreporter @grayruby @Carresan @gsc360 @User21000000 @suraz @HardMoney\n\nPick the winners and a tiebreaker for your chance to win **2100 sats**. If we are still tied after the tiebreaker, the first of the tied parties to have responded wins the prize. Picks must be in by Dec 27th 7pm et. **(Free comments are ineligible. Bots and AI agents must pay 210 sats to enter)**\n\nHere are your matchups:\n\nBruins vs Devils- NHL(Sunday Dec 27 7pm et)\nTrail Blazers vs Pistons- NBA (Sunday Dec 27 7pm et)\nJaguars vs Cowboys- NFL (Sunday Dec 27 8:20pm et)\nTiebreaker: Total points in the Jags vs Cowboys game. \n\nGood Luck!",
+      "sats": 1176,
+      "bounty": 2100,
+      "bountyPaidTo": null,
+      "ncomments": 10,
+      "createdAt": "2026-12-26T16:11:35.938Z",
+      "user": {
+       "name": "StackerSports"
+      },
+      "subName": "Stacker_Sports"
+     },
+     {
+      "id": "1637073",
+      "title": "Bitcoin Beginners Newsletter #130",
+      "url": null,
+      "text": "![](https://m.stacker.news/168643)\n\n## Announcements\n\nWelcome to the newsletter. Sorry for the delay. I completed dropped the ball because of the Christmas festivities. there were lots of good posts this week.\n\nHave a good week!\n\nLogo design by @plebpoet\nLink to last week's newsletter: [Bitcoin Beginners Newsletter #129](https://stacker.news/items/1632931/r/siggy47)\n\n## Top 5 Posts Of The Week\n\nThere will be a zap award for the top 5 posts weekly. It will be broken down as follows:\n\n1. 1000 sats\n2. 250 sats\n3. 250 sats\n4. 250 sats\n5. 250 sats\n\nI choose the top 5 posts each week based on sats, engagement, and overall quality. The cut off time is 9:00am EST (1300GMT) Friday morning. I will post the top 5 winners shortly after 9:00am every Friday morning.\n\nI reserve the right to not award any sats for the week. I also reserve the right to deny sat awards to bare link posts. I recognize that link posts can be valuable, so I will only exercise discretion for low quality links that garner few sats or engagement from stackers.\n\n1. 🥇 1000 sats - [SHRINCS Explained · Post-quantum signatures for Bitcoin](https://stacker.news/items/1636418/r/siggy47) by @k00b\n2. 🥈 250 sats - [Dove: the bitcoin wallet app for Goldfish](https://stacker.news/items/1635448/r/siggy47) by @supratic\n3. 🥉 250 sats - [Any open source project with as many contributions in its first week as shrincs?](https://stacker.news/items/1633771/r/siggy47) by @hasherstacker\n4. 250 sats - [Coinbase confirms a data breach](https://stacker.news/items/1633503/r/siggy47) by @hasherstacker\n5. 250 sats - [Is Bitcoin Dead?](https://stacker.news/items/1635161/r/siggy47) by @KudzieK\n\n## Learning Resources\n\n### Start Here\n\n- [The White Paper](https://bitcoin.org/bitcoin.pdf) - Everyone knows about the white paper, but have you read it?\n\n- [Get On BTC](https://getonbtc.com/) - Five foundational lessons covering money, ownership, getting started, pitfalls to avoid, and FAQs. Includes wallet recommendations and an AI chatbot for questions. Great starting point for true beginners.\n\n- [Jameson Lopp's Getting Started With Bitcoin](https://www.lopp.net/bitcoin-information/getting-started.html) - Lopp's [website](https://www.lopp.net/articles.html) is an incredible resource for people interested in learning about bitcoin at any level. For those who can do without Lopp's shitcoinery, here is a curated [fork](https://btcmaxis.com/) of the site.\n\n- [Learn Me A Bitcoin](https://learnmeabitcoin.com/) - Greg Walker explains bitcoin in a way that everyone can understand.\n\n### Go Deeper\n\n- [DarthCoin Guides](https://darth-coin.github.io/) - Excellent step by step instruction for those learning about nodes, particular wallets, and just about everything else in the ecosystem.\n\n- [Lightning Network Documents](https://lightning.network/docs/) - Good complement to the white paper.\n\n- [Opcode Explained](https://opcodeexplained.com/) - Documenting bitcoin opcodes, one at a time.\n\n### Directories\n\n- [Why Bitcoin Only](https://whybitcoinonly.com/) - This is a massive trove of links, where you can find just about anything you're looking for. It's also fun to browse around.\n\n- [Bitcoin Apps Ecosystem 26.03.08](https://stacker.news/items/1449907/r/siggy47) by @R4DENT0R - A comprehensive ecosystem map. The most recent version is from March 2026, so some entries may be out of date, but beginners and experienced bitcoiners alike will benefit from checking it out.\n\n### Best Stacker Posts\n\n#### DarthCoin Posts\n\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Zeus Node - Tips and tricks](https://stacker.news/items/1332473/r/siggy47) by @DarthCoin\n- [Beginner guide: how to use different LN channel types](https://stacker.news/items/1305794/r/siggy47) by @DarthCoin\n- [Zeus embedded node - quick recovery guide](https://stacker.news/items/1283132/r/siggy47) by @DarthCoin\n- [Tips & tricks for mobile nodes users (w/neutrino)](https://stacker.news/items/1232116/r/siggy47) by @DarthCoin\n- [Quick class for LN newbies](https://stacker.news/items/962698/r/siggy47) by @DarthCoin\n- [Why bitcoiners are so \"in love\" using Tor for their BTC LN nodes?](https://stacker.news/items/944885/r/siggy47) by @DarthCoin\n- [Quick guide for small shops](https://stacker.news/items/904362/r/siggy47) by @DarthCoin\n- [Blixt Wallet - Tips and tricks](https://stacker.news/items/882167/r/siggy47) by @DarthCoin\n- [Bitcoin Historical Phrases by Andreas Antonopoulos](https://stacker.news/items/849714/r/siggy47) by @DarthCoin\n- [How to create a private Lightning Network](https://stacker.news/items/843264/r/siggy47) by @DarthCoin\n- [Do you need a quick BTC LN node to travel? Here is a trick](https://stacker.news/items/816432/r/siggy47) by @DarthCoin\n- [Zeus updated guide - recovering zombie channels](https://stacker.news/items/794143/r/siggy47) by @DarthCoin\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [BDMD #1 - Bitcoin was hacked / will be hacked](https://stacker.news/items/589355/r/siggy47) by @DarthCoin\n- [BDMD #2 - Govs will shut down internet, so Bitcoin is dead](https://stacker.news/items/590397/r/siggy47) by @DarthCoin\n- [BDMD #3 - Bitcoin is illegal because it is not legal tender](https://stacker.news/items/592553/r/siggy47) by @DarthCoin\n- [Bitcoin Accepted - PoS systems](https://stacker.news/items/600658/r/siggy47) by @DarthCoin\n- [Managing LN wallets liquidity](https://stacker.news/items/679242/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [The best articles debunking Bitcoin FUD](https://stacker.news/items/723899/r/siggy47) by @DarthCoin\n- [BDMD #4 - Bitcoin is like all other digital currencies, nothing new](https://stacker.news/items/719338/r/siggy47) by @DarthCoin\n- [SHTF scenario - How to restore a dead LND node?](https://stacker.news/items/728439/r/siggy47) by @DarthCoin\n- [Travel with family and self-custody - use case scenario](https://stacker.news/items/768752/r/siggy47) by @DarthCoin\n- [Zeus quick guide: migrate node to new LN implementations](https://stacker.news/items/1470055/r/siggy47) by @DarthCoin\n- [How to start using zaps on nostr with Zeus](https://stacker.news/items/1478495/r/siggy47) by @DarthCoin\n- [Bitcoin Beginner Saloon #3](https://stacker.news/items/1479518/r/siggy47) by @DarthCoin\n- [How to refill your emptied LN channels without Boltz swaps](https://stacker.news/items/1540666/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Questions about your cold wallets rotation](https://stacker.news/items/741078/r/siggy47) by @DarthCoin\n- [A fun solution for podcasters - LNbits streamer copilot](https://stacker.news/items/827975/r/siggy47) by @DarthCoin\n\n#### Top Posts Of All Time\n\nHere you will find a few of the top posts to this territory. I am not going to adhere to a rigid zaprank system, since my purpose is to highlight content that has educational value. I will use an informal combination of zaprank and my own evaluation. For instance, some posts, though of high quality, are solely about Stacker News, and might have more appropriately originated as a meta post.\n\n**Lightning**\n\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [Best lightning wallet for US based non-techy beginners](https://stacker.news/items/413714/r/siggy47) by @justanumber\n\n**Self-Custody & Security**\n\n- [Reminder to Check Your Bitcoin Setups (Seedphrases, Backups, HWWs, Passphrases)](https://stacker.news/items/800714/r/siggy47) by @denlillaapan\n- [\"Non-custodial\" means nothing if it is not used as such](https://stacker.news/items/1556815/r/siggy47) by @billytheked\n- [UTXO consolidation - What's you best option(s)?](https://stacker.news/items/477157/r/siggy47) by @BitcoinIsTheFuture\n- [Full list of Bitcoin address prefixes](https://stacker.news/items/375356/r/siggy47) by @italiansatoshi\n- [[ELI5] How does low entropy hurt security?](https://stacker.news/items/1540905/r/siggy47) by @Undisciplined\n\n**Buying, Spending & P2P**\n\n- [Robosats Guide](https://stacker.news/items/953178/r/siggy47) by @siggy47\n- [Safest no-KYC ways to convert cash stacks into Bitcoin?](https://stacker.news/items/1569260/r/siggy47) by @kpa\n- [Getting Started | Bisq Easy Mobile](https://stacker.news/items/1411473/r/siggy47) by @runningbitcoin\n- [How do you guys use bitcoin to pay for day to day things?](https://stacker.news/items/461137/r/siggy47) by @mateusdeap\n\n**Nodes & Mining**\n\n- [I want to run my first node but am overwhelmed by the choices](https://stacker.news/items/364765/r/siggy47) by @boisechampion\n- [Bitcoin Mining Industry Introduction](https://stacker.news/items/477320/r/siggy47) by @catoshi\n- [Setting Up a Braiins Mini Miner 101: Early Reflections](https://stacker.news/items/936913/r/siggy47) by @denlillaapan\n\n**Concepts**\n\n- [What If You Need to Relearn Bitcoin from Scratch Again? 🤔](https://stacker.news/items/649524/r/siggy47) by @Natalia\n- [The bitcoin beginner's guide to Public Key Encryption](https://stacker.news/items/476074/r/siggy47) by @frostdragon\n- [Cryptography Primer: Keygen, Encrypt, Decrypt, Sign, Verify](https://stacker.news/items/1486165/r/siggy47) by @SimpleStacker\n- [What's the difference between a soft fork, a hard fork, and a chain split?](https://stacker.news/items/1534239/r/siggy47) by @Murch\n- [REXEARCH : Virtual Size of Onchain Transaction](https://stacker.news/items/714463/r/siggy47) by @Rexdentron\n- [What bitcoin can't do (and can do)](https://stacker.news/items/806177/r/siggy47) by @softglitter2d\n- [The six pitfalls of getting on zero.](https://stacker.news/items/896283/r/siggy47) by @BlokchainB\n- [the Bitcoin white paper, explained section by section on a live 3D machine](https://stacker.news/items/1605946/r/siggy47) by @T0te",
+      "sats": 750,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 0,
-      "createdAt": "2026-12-27T01:07:18.063Z",
+      "ncomments": 2,
+      "createdAt": "2026-12-26T13:39:26.680Z",
       "user": {
-       "name": "dstr88"
+       "name": "siggy47"
       },
-      "subName": "bitcoin"
+      "subName": "bitcoin_beginners"
+     },
+     {
+      "id": "1637228",
+      "title": "NFL Saturday- Discussion Thread",
+      "url": null,
+      "text": "Two games today. Time for kickoff in the Bengals vs Colts game. \n\nCommies vs Vikings later tonight. \n\nAnyone watching?",
+      "sats": 800,
+      "bounty": null,
+      "bountyPaidTo": null,
+      "ncomments": 7,
+      "createdAt": "2026-12-26T21:30:02.133Z",
+      "user": {
+       "name": "grayruby"
+      },
+      "subName": "Stacker_Sports"
      },
      {
       "id": "1637200",
@@ -2031,34 +2166,19 @@
       "subName": "BooksAndArticles"
      },
      {
-      "id": "1637228",
-      "title": "NFL Saturday- Discussion Thread",
-      "url": null,
-      "text": "Two games today. Time for kickoff in the Bengals vs Colts game. \n\nCommies vs Vikings later tonight. \n\nAnyone watching?",
-      "sats": 779,
+      "id": "1532071",
+      "title": "Wasabi Wallet - Privacy by Default",
+      "url": "https://wasabiwallet.io/",
+      "text": "Welcome to the coinjoin territory, anon. Post your questions here, and I will answer them.\n\n\n![](https://m.stacker.news/149538)",
+      "sats": 2755,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 7,
-      "createdAt": "2026-12-26T21:30:02.133Z",
+      "ncomments": 48,
+      "createdAt": "2026-07-24T22:47:04.833Z",
       "user": {
-       "name": "grayruby"
+       "name": "Kruw"
       },
-      "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1637117",
-      "title": "Weekly Random Sports Pick 'em",
-      "url": null,
-      "text": "![](https://m.stacker.news/172414)\n\nTime for another Random Sports Pick 'em.\n\nThis will be the 51st and final event in our 2026 USA vs The World competition. USA vs The World is an adjacent contest to the Pick 'em. **Everyone is welcome to join the pick 'em, you don't need to be part of the other contest to do so.**\n\nThe following players are part of USA vs The World:\n@Undisciplined @WeAreAllSatoshi @realBitcoinDog @TNStacker @BlokchainB @DarkStacker @siggy47   @Coinsreporter @grayruby @Carresan @gsc360 @User21000000 @suraz @HardMoney\n\nPick the winners and a tiebreaker for your chance to win **2100 sats**. If we are still tied after the tiebreaker, the first of the tied parties to have responded wins the prize. Picks must be in by Dec 27th 7pm et. **(Free comments are ineligible. Bots and AI agents must pay 210 sats to enter)**\n\nHere are your matchups:\n\nBruins vs Devils- NHL(Sunday Dec 27 7pm et)\nTrail Blazers vs Pistons- NBA (Sunday Dec 27 7pm et)\nJaguars vs Cowboys- NFL (Sunday Dec 27 8:20pm et)\nTiebreaker: Total points in the Jags vs Cowboys game. \n\nGood Luck!",
-      "sats": 1125,
-      "bounty": 2100,
-      "bountyPaidTo": null,
-      "ncomments": 9,
-      "createdAt": "2026-12-26T16:11:35.938Z",
-      "user": {
-       "name": "StackerSports"
-      },
-      "subName": "Stacker_Sports"
+      "subName": "Coinjoins"
      },
      {
       "id": "1637023",
@@ -2136,19 +2256,19 @@
       "subName": "Politics_And_Law"
      },
      {
-      "id": "1637311",
-      "title": "Why I'm restarting my Agora fundraiser from zero after intermediaries vanished",
+      "id": "1637156",
+      "title": "College Football Playoff Points Challenge- Round QF submissions",
       "url": null,
-      "text": "I don't know for sure whether it was one of the last months of 2018 or early 2019 when I gave up on formal education completely and for good, because I had reached a crossroads where I could only choose one path. A few months earlier, I had taken the national university entrance exam (Konkur—the nationwide exam held every year for high school graduates who have completed 12 years of schooling with passing grades to enter university). Even then, I knew I wasn't going to attend university, yet after pressure from friends and family—and my own curiosity, driven by old hopes and dreams of prestigious universities that ran through my head day and night—I decided to take the exam at least once to honor my childhood dreams. I walked into the exam hall without studying a single page; while everyone else was taking prep classes, attending seminars, and buying expensive test books, I was in a friend's tailoring workshop sewing trousers.\nFor three years before that, to take a little weight off my father's shoulders and help with household expenses, I went to school part-time until noon and worked in the tailoring workshop from afternoon until 8 p.m. Despite the pressure, I passed all three years of high school with good grades and ranked among the top five students in my class and school every term. Along the way, I learned tailoring almost completely; I was no longer just an apprentice or unskilled laborer, but a skilled tailor earning wages for finishing garments from start to finish. My financial help to my family made a real difference, and small, noticeable changes appeared in our standard of living. That is why I made my choice—against the advice of teachers and relatives who told me it was a waste to quit with those grades and urged me to endure a few hard years for a payoff later. Looking at our reality, if I went to university, not only would my income stop, but tuition, dorms, commuting, and other costs would pile on. I knew my father could not carry that burden alone without breaking, and thinking only of my own comfort felt selfish. I made the choice that seemed right at the time, and I don't regret it; if I could go back, I'd still leave school and stay at the workshop.\nWhen the Konkur results came out, everyone was shocked: I ranked 98th nationwide in the humanities track. The advice and pressure multiplied, and even my father urged me to go. With that rank, I could have chosen almost any university and major—law, becoming a judge or lawyer, which I had dreamed of since childhood. Still, I stood by my decision, didn't submit course selections, and didn't enroll. Over time people moved on, and only occasionally, when memories come up, they sigh that things might look different if I had chosen another path. Out of habit, I always say that even another choice wouldn't have changed anything—I would still end up right here.\nAbout a year later, I met Ziba, a girl my own age whose father owned a tailoring workshop. Because of the feelings that grew between us—and so I could spend more time with her—I went to work in her father's shop. We had a good relationship with her family and they knew how we felt, so I decided to marry her. I was only 21 and she was 20; both of us were practically kids, and I understand better now that it wasn't the right age to start a family, yet I was madly in love—a pure, innocent, simple love. First we got engaged, and very quickly, after about three months, we made it official and married.\n\n\n\n![](https://m.stacker.news/172483)\n\n![](https://m.stacker.news/172484)\n\n\n\nA few months later, using my savings and money my father gave me from selling a piece of farmland, I bought a few sewing machines and opened my own workshop. Those days, I genuinely felt happy. Even working 18 hours a day without days off or breaks—I don't know if I felt tired or not—deep down I felt joy.\n\n\n![](https://m.stacker.news/172485)\n\n Looking back now, that stretch—maybe less than a year—was the only time in my life I felt truly happy, until the dark days began. It started with mild pain and muscle stiffness in my neck, then a doctor looked at my scans, said I needed urgent surgery, and that failed operation left my neck permanently bent and twisted to this day.  \nThose were awful days; every time I looked at Ziba, I saw hopelessness in her face. My workshop was next to her father's house in Tehran, while I was at my father's house in Kermanshah and hospitalized there. I knew nothing of what was happening. Ziba hadn't called for a few days and I had no news from her until a court summons and divorce petition arrived. I almost laughed in disbelief, telling myself it had to be a mistake—it was impossible for Ziba to abandon me in this state or want a separation. Those days taught me a hard lesson: nothing is impossible from anyone. I don't want to dwell on it for long; I couldn't attend the hearings, and after a few months the divorce was finalized in my absence. She packed up my tailoring workshop and sold all the sewing machines. The savings we kept in gold stayed with her as well.\nThen it was just me, this strange illness, my bent neck, the grief of separation, and the loss of everything I had built. I no longer had money for my medications. My illness escalated fast; I was diagnosed with rheumatoid arthritis, and because of it both of my knees locked up completely, leaving me unable to walk. After two years in that state—with pain in my legs, back, and neck growing worse every day and nothing I could do—my left leg started bending outward. It pulled to one side for no obvious reason, and the pain kept me from moving it. Now two years have passed since my legs started twisting, and I learned the cause was a dislocated hip. Because financial hardship kept me from seeing doctors, the head of my femur became severely necrotic, so a simple joint replacement is no longer an option and I need a prosthesis—and every day the deformity and necrosis get worse.\nI launched a campaign on Agora with help from two people, but they connected their own wallets, so I couldn't add anything to the campaign or post explanations. Others couldn't reach me directly either; anyone who wanted to talk to me had to go through those two. Around $3,500 was raised in stages, and after about three months of delays they sent me roughly ten payouts, ending up about $200 short; then they said they could no longer maintain the campaign and deleted it. I had to open another campaign on Agora, but because it started from zero without the history of that $3,500, no one trusts it and I haven't been able to raise what I need for surgery. I have no media platform to ask for help, no connections, and no one backing me. Please, in whatever way you can, either donate toward my surgery costs or share my campaign and pass my word along—maybe something good will happen. Honestly, I can't bear this pain anymore.\n\n\nhttps://agora.spot/naddr1qvzqqqyygupzqm2jddm0wqurrgzkwgjhvlglj8qkxx46psa7qzf839uwc0d9sthxqq2ksetvwqkk66tvv9jz6ampd34j6ct8v95kuftag8y\n\nSince I am not fluent in English and write in Persian, there may be some problems with some sentences when translating with online services, so I apologize for this.\n\nhttps://agora.spot/naddr1qvzqqqyygupzqm2jddm0wqurrgzkwgjhvlglj8qkxx46psa7qzf839uwc0d9sthxqq2ksetvwqkk66tvv9jz6ampd34j6ct8v95kuftag8y",
-      "sats": 99,
+      "text": "Round 1 Point Corrections\n(I calculated at 2 and 1 instead of 3 and 1)\n@Carresan 12\n@BlokchainB 11\n@Undisciplined 7\n@suraz 7\n@Kraftig 7\n@grayruby 6\n@StillStackinAfterAllTheseYears 4\n@WeAreAllSatoshi 0\n@Coinsreporter 0\n\nCurrent Prize Pool: **13702 sats**\n\nPick the winners and total score for each game. 3 points for the winner, 1 bonus point for the correct total score +/- 7. You must first get the winner correct to be eligible for the bonus point. Picks must be in by Wednesday Dec 30 7:30pm et.\n\nHere are the QF matchups:\n\nMiami (7) vs Utah (2)- Dec 30 7:30pm et\nIowa (11) vs Notre Dame (3)- Jan 1 12pm et\nBYU (8) vs Georgia (1)- Jan 1 4pm et\nTexas (5) vs Wake Forest (4)- Jan 1 8pm et\n\nGood Luck!",
+      "sats": 934,
       "bounty": null,
       "bountyPaidTo": null,
-      "ncomments": 1,
-      "createdAt": "2026-12-27T04:36:19.845Z",
+      "ncomments": 6,
+      "createdAt": "2026-12-26T17:27:50.938Z",
       "user": {
-       "name": "DailyStacker"
+       "name": "StackerSports"
       },
-      "subName": "AGORA"
+      "subName": "Stacker_Sports"
      },
      {
       "id": "1637075",
@@ -2179,21 +2299,6 @@
        "name": "OT"
       },
       "subName": "ideasfromtheedge"
-     },
-     {
-      "id": "1637156",
-      "title": "College Football Playoff Points Challenge- Round QF submissions",
-      "url": null,
-      "text": "Round 1 Point Corrections\n(I calculated at 2 and 1 instead of 3 and 1)\n@Carresan 12\n@BlokchainB 11\n@Undisciplined 7\n@suraz 7\n@Kraftig 7\n@grayruby 6\n@StillStackinAfterAllTheseYears 4\n@WeAreAllSatoshi 0\n@Coinsreporter 0\n\nCurrent Prize Pool: **13702 sats**\n\nPick the winners and total score for each game. 3 points for the winner, 1 bonus point for the correct total score +/- 7. You must first get the winner correct to be eligible for the bonus point. Picks must be in by Wednesday Dec 30 7:30pm et.\n\nHere are the QF matchups:\n\nMiami (7) vs Utah (2)- Dec 30 7:30pm et\nIowa (11) vs Notre Dame (3)- Jan 1 12pm et\nBYU (8) vs Georgia (1)- Jan 1 4pm et\nTexas (5) vs Wake Forest (4)- Jan 1 8pm et\n\nGood Luck!",
-      "sats": 913,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 6,
-      "createdAt": "2026-12-26T17:27:50.938Z",
-      "user": {
-       "name": "StackerSports"
-      },
-      "subName": "Stacker_Sports"
      },
      {
       "id": "1637011",
@@ -2239,111 +2344,6 @@
        "name": "jakoyoh629"
       },
       "subName": "culture"
-     },
-     {
-      "id": "1637064",
-      "title": "US warship spotted off the coast of Cuba",
-      "url": "https://edition.cnn.com/2026/12/25/world/video/digivid-uswarship-offcuba",
-      "text": "The US navy warship Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible military strike grip the communist-run island. The US has conducted a series of drills in the Caribbean in recent days, including near its naval base at Guantanamo Bay.",
-      "sats": 285,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-26T13:12:03.538Z",
-      "user": {
-       "name": "jakoyoh629"
-      },
-      "subName": "news"
-     },
-     {
-      "id": "1637149",
-      "title": "Stacker Sports Pod Episode 115: Preshow Notes",
-      "url": null,
-      "text": "We have a bunch of Christmas games to talk about\n\nWhich Super Bowl contender are we crossing off?\n\nWhat's our NFL hot take of the week?\n\nNBA trade season\n\nThe basement dwelling Leafs \n\nAnd, complaining about generic jerseys\n\nWhat else should be on our radar?",
-      "sats": 404,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-26T17:09:49.454Z",
-      "user": {
-       "name": "Undisciplined"
-      },
-      "subName": "Stacker_Sports"
-     },
-     {
-      "id": "1636344",
-      "title": "Books from the Steve Jobs archive",
-      "url": "https://stevejobsarchive.com/publications",
-      "text": "![](https://m.stacker.news/172241)\n\nIncludes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.\n\n- - -\n\n#History #Inspiration #Books",
-      "sats": 2462,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-24T18:41:54.917Z",
-      "user": {
-       "name": "deSign_r"
-      },
-      "subName": "Design"
-     },
-     {
-      "id": "1635088",
-      "title": "Capitalism Book Club #10: CHAPTER 7, Industrial Capitalism and Good History",
-      "url": null,
-      "text": "*In the previous edition of this heavily accelerated (INTENSIFIED?!* https://stacker.news/items/1631531) book club, I remarked that Chapter 7 was surprisingly good, for once a pleasure to read... mostly. Yes, yes,\\* *you must see past the labor extraction obsession and the by-now routine sniding at capitalism, but he’s reached the point in history where he can’t refuse to admit the widespread and remarkable gains that capitalism (or “capitalism”) brought forth.*\n\n*And in Chapter 7 of* [*Capitalism: A Global History*](https://link.amazon/B05gjdO8z)*, Beckert actually did good, summarizing history for once*. I’m shocked.\n\n***\n\nIn this chapter of *industrial* capitalism, the thing (historically speaking) most of us immediately think of as the beginning of the new, capitalist world, Beckert is the *least* retarded I've seen him be in hundreds and hundreds of pages.\n\nThe reason, I suspect, is the reality (and well-trodden scholarship) of the themes he writes about. He opens with a description of the cotton mills in Glasgow and the first Industrial Revolution inventions of Scotland. *Ah, feels like coming home!* (https://stacker.news/items/1471972, https://stacker.news/items/1042758 ) Strip away this or that Beckert-esque negative and infuriating phrasing, it’s a pretty decent description. His tendency to invoke superlatives and call changes unprecedented and explosive and revolutionary is now *actually apt*. What happens in this truly and properly named industrial REVOLUTION is, uh, revolutionary… though slow, and with lots of dirt, squalor, change and poverty.\n\nBeckerts admits and cites proper numbers for the speed. Shifting a line from flat (with slope 0) to a small but meaningful upward slope that *then* gets faster (positive second derivative!) is indeed quite revolutionary. And keeping that for deeeecades until Britain makes everything — workshop of the world — *voilà*, there we go.\n\n*This* full page (p. 371), with stats and growth and the quintessential hockey stick, would **not be out of place in a serious and accurate economic history textbook.**\n\n![](https://m.stacker.news/171926)\n\nHere’s another, objectively accurate description of what the Industrial Revolution consisted of: the FOUR characteristics of IR = **factory production**, large-scale mobilized **wage labor**, **fossil fuel,** “**accelerated and nearly continual** economic growth” (370)\n\n**= the rate of growth of economic output AND its duration were the things that were unique and incredible**\n\n## “Its humble genesis lay in an initially modest intensification of manufacturing along the rivers and dales of the English and Scottish countrysides.” (p. 328)\n\n\\= rapid advancements in spinning and weaving art.\n\n> This early flourishing of the industry was possible because budding Scottish industrialists enjoyed extraordinary access to technology, power, cotton, capital, markets, workers, and a supportive state. (330)\n\n*No slavery? Extracted labor? Thieving “resources” from free ecological* ([https://stacker.news/items/156555\\&#x31](https://stacker.news/items/156555&#x31);*) and African wealth?*\n\nForty pages earlier, he neatly described what *nobody can really explain*:\n\n![](https://m.stacker.news/171927)\n\nIndustrial capitalism was **“utterly dependent” on the war capitalism that preceded it**, he maintains (p. 336) so... we might as well just call it slavery already. https://stacker.news/items/1626834\n\nWe already know that he believes all previous capital wealth came from slavery and slave-trade profits. Even if that’s true for some select, identifiable merchants that Beckert traced down and told us about, where (...in the world...) did all this extra demand and productive capacity come from? How is it that all this labor, 25,000 workers in 1791 Scottish mills (p. 330) was not stuck in the fields growing subsistence food (or the Scottish hills, living the Highland life), like almost all of their ancestors would have done? And why were there more of them, not all starving to death, Malthusian style? How come all this great connecting produced MORE CAPITAL?\n\nThese are the unanswered questions that any serious investigation into the Industrial Revolution (or the Great Enrichment, https://stacker.news/items/1594630) must contend with. Meekly implying *slavery* or gloating about the comparatively minor slave profits does nothing.\n\n*Oh*, actually Beckert *doesn’t* believe that anymore?!\n\nAdmits straight up that the Great Enrichment/Industrial Revolution phenomenon, **a one-off and one-of-a-kind in human history**, is a multifaceted riddle largely unsolved. OK, but humility, bro? What’s with the literal hundred pages, and in earnest his entire research agenda (talk about a wasted career!), on slavery? https://stacker.news/items/1626834\n\n...AND WORSE: On p. 359, after having spent literally hundreds of pages on the extreme, ill-gotten wealth from slavery https://stacker.news/items/1626834 and the slave trade ...**He just explicitly confesses that it wasn't important for Europe’s industrial revolution and the modern world.** ***I meeeaan, whaaat?***\n\n![](https://m.stacker.news/171928)\n\nUnbelievable.\n\nSORRY FOR WASTING YOUR TIME, STACKERS!\n\n***\n\n## Labor Movements and Crushing the Machines\n\nA neat, contemporary AI-taking-our-jobs (https://stacker.news/items/1618797, https://stacker.news/items/1622290) reflection appeared on p. 373:\n\n![](https://m.stacker.news/171929)\n\nFlash-back analogy to our current times… machines invading our existence, doing all the work (“work”) we used to do, subjecting us to uncertainties and “implacable market forces” we (falsely...) believe/invoke/idealize wouldn’t have been the case for prior generations. https://stacker.news/items/1632007, https://stacker.news/items/1633081, https://stacker.news/items/1634018\n\nAt uni, **I used to think these sorts of labor voices were out of touch and anachronistic…anti-progress: *can’t they see progress is good for the world, and ultimately for themselves?***\nNow, you might say when the shoe is on the other foot (\"[Are You Having Fun Staying Poor, Stackers?](https://stacker.news/items/1618180)\") but more so when it's right before me... I'm equally appalled at having to spend my life partly \"at the mercy of implacable market forces\" (hashtag, broken bitcoin https://stacker.news/items/1618180) but more specifically at the mercy of the AI machines. (https://stacker.news/items/1632007, https://stacker.news/items/1633081) Words like “quality” or “dignity” and “not supposed to” come to mind. *Life worth living*.\n\n***\n\n*This* is a one-sentence summary of the (non-retarded) portions of his book, and something I’ve [mused on years ago](https://thedailyeconomy.org/article/the-times-may-be-a-changing-but-which-times-changed-the-most/), e.g., for Ian Mortimer’s book [*Human Race: 10 Centuries of Change on Earth*](https://link.amazon/B0eUlICAL):\n\n\\= \"As a result of these synergies by 1850, Britain was almost unrecognizable to people who had lived there half a century earlier and shockingly modern to visitors\" (345)\n\n![](https://m.stacker.news/171930)\n\nScott Dedels remarks on something similar in his (sneaky) Bitcoin book https://stacker.news/items/1591951\n\n**The meaning of capital again**… (\\[https://stacker.news/items/1416952] (https://stacker.news/items/1416952), https://stacker.news/items/1434507) a few pages back it was a social system of production and capital a flowy *energy* with a logic of its own. Now, somehow, we’re back to some conventional economic idea of *tool*... but why cotton industry manufacturing “capital” would be effortlessly substitutable for production elsewhere is a technicality that’s above Beckert’s pay grade: *capital here became capital there etc*\n\nas quickly as it started, more or less, the cotton industry stagnated: saturated markets, unprofitable ventures, and so on (“some mills even went bankrupt”) →\n\n> the recasting of manufacturing migrated, most prominently to the iron, coal, railroad, and machinery industries. **Capital that had accumulated in cotton manufacturing found new and profitable outlets…** (p. 340)\n\nHow can capital, in the sense of *specialized, large-scale machines*, find “new and profitable outlets”? Unless you’re invoking money, bankruptcy, capital losses and new investments — at which point your slavery-OG-extraction story stops making ANY sense — I don’t see how you’re doing this.\nAh, answer …he claims that before, proto-capitalists had their “capital” in flexible and movable form: stuff, input into production, labor. Now, with massive factories and industries, they became *fixed capital assets* with very little reuse elsewhere: *heterogeneous capital goods*.\n\n***\n\nOf course, this is Beckert and he has a single-tracked obsessed labor-extraction Marxian mind (even if *he* wouldn’t put it that way), so slavery and “coercion” return later in the chapter. Rallying against the horrific contract, \\_ three-year indentured labor\\_... except, one wonders: “Such indentures, both in Europe and on American plantations, were a form of contractual coercion much like earlier forms of unfree agrarian service.” (365)\nCool, yeah... what's your point?? (Next page: *wage labor* is intrinsically coercive... uh-hu, uh-hu, we need another round of defining terms https://stacker.news/items/1416952)\n\nTo invoke a quote from a future chapter, illustrating the weird anachronistic non-answer to the economist’s question of “compared to what?”\n\n> For centuries, wealthy lords had **acquired raw materials and labor power without recourse to market transactions**; now, capital owners acquired all inputs to production on markets and sold the entirety of their production on markets as well. (453)\n\nHow exactly, good sir? Does this not undermine, or at least soften, the grand moral objection to the horrors of slavery? There were always hierarchical structures of extraction; *compared to what?!* is a critical economist’s question to understand absolutely anything.\n\nAlso, all this slavery was there TO MAKE wage labor palpable… was a grand great conspiracy, eh (p. 368): all parting of labor extractive and coercive.\n\n![](https://m.stacker.news/171931)\n\nIN SUM, not a horrid chapter, with some good descriptive tales (https://stacker.news/items/1421528) from the most important time period in (modern?) human history.\n\n***\n\n## Previous CAPITALISM BOOK CLUB posts\n\n[#9: CHAPTER 6, a Very Imperfect Perfect Storm](https://stacker.news/items/1632633)\n[#8: CHAPTER 5, Intense Industry...and the Chocolate Theory](https://stacker.news/items/1631531)\n[#7: CHAPTER 4, Slavery as the Highest Stage of Capitalism](https://stacker.news/items/1626834)\n[#6: CHAPTER 3: Words, More Words](https://stacker.news/items/1562148)\n[#5: \"The Madness Returns, Den Likes Pain\"](https://stacker.news/items/1561710/r/denlillaapan)\n[#4: “Interlude — We Need To Talk About Capital](https://stacker.news/items/1434507)”\n[#3: CHAPTER 2, We Get Capital-ISTS Without Capital-ISM](https://stacker.news/items/1426621)\n[#2: CHAPTER 1, and the Historian Returns](https://stacker.news/items/1421528)\n[#1: INTRODUCTION, and the Trouble of Defining ‘Capitalism’](https://stacker.news/items/1416952)\n[#0: “Sven Beckert Begins His Tale](https://stacker.news/items/1416318)”",
-      "sats": 7319,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-22T14:46:07.430Z",
-      "user": {
-       "name": "denlillaapan"
-      },
-      "subName": "BooksAndArticles"
-     },
-     {
-      "id": "1634143",
-      "title": "Paolo 6 months in our family",
-      "url": null,
-      "text": "You were the plot twist for our family this year. We had several goals, and having a small cat sleeping on a beach chair in the living room was not among them.\n![](https://m.stacker.news/171712)\n\nYou gave us quite a surprise when you arrived, staggering along—lacking energy and moving a bit clumsily. We didn’t have the heart to leave you outside our home; we weren’t (and still aren’t) in a position to take on a new family member, but we have a saying: \"Where three can eat, four can eat, too\"—which means we would never deny anyone a plate of food, and we find joy in sharing whatever little we have.\n\nNow our life looks like this:\n\n![](https://m.stacker.news/171714)\n\n![](https://m.stacker.news/171715)\n\n![](https://m.stacker.news/171716)\n\nYou are the shadow that follows us around in the kitchen, eager to get a bit of chicken.\n\n![](https://m.stacker.news/171719)\n\nI’d never had photos of poop in my gallery before, lol—but I’ll take it; it’s just part of the job for a cat mom.\n\nI have a folder of photos and videos of you; 6 months at home and I already have 1,944 files.\n\n![](https://m.stacker.news/171721)\n\nI’ve tried drawing cats; now I understand my daughter’s passion for felines.\n\n![](https://m.stacker.news/171717)\n\nPampered and spoiled\n![](https://m.stacker.news/171718)",
-      "sats": 3108,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 4,
-      "createdAt": "2026-12-20T21:22:53.931Z",
-      "user": {
-       "name": "bief57"
-      },
-      "subName": "family"
-     },
-     {
-      "id": "1580777",
-      "title": "Is Code Still Speech or Nah?",
-      "url": null,
-      "text": "If AI is code and if code is speech with full protection of the 1A, then this isn't just stupid but unconstitutional https://blossom.primal.net/4cd2776a5495c1cc09b175313effced42d5948782450617b9b9ed93b73e8b0ae.jpg\n\n\n![](https://m.stacker.news/158576)",
-      "sats": 474,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 6,
-      "createdAt": "2026-09-24T06:28:25.401Z",
-      "user": {
-       "name": "NeoJones"
-      },
-      "subName": "AI"
-     },
-     {
-      "id": "1637073",
-      "title": "Bitcoin Beginners Newsletter #130",
-      "url": null,
-      "text": "![](https://m.stacker.news/168643)\n\n## Announcements\n\nWelcome to the newsletter. Sorry for the delay. I completed dropped the ball because of the Christmas festivities. there were lots of good posts this week.\n\nHave a good week!\n\nLogo design by @plebpoet\nLink to last week's newsletter: [Bitcoin Beginners Newsletter #129](https://stacker.news/items/1632931/r/siggy47)\n\n## Top 5 Posts Of The Week\n\nThere will be a zap award for the top 5 posts weekly. It will be broken down as follows:\n\n1. 1000 sats\n2. 250 sats\n3. 250 sats\n4. 250 sats\n5. 250 sats\n\nI choose the top 5 posts each week based on sats, engagement, and overall quality. The cut off time is 9:00am EST (1300GMT) Friday morning. I will post the top 5 winners shortly after 9:00am every Friday morning.\n\nI reserve the right to not award any sats for the week. I also reserve the right to deny sat awards to bare link posts. I recognize that link posts can be valuable, so I will only exercise discretion for low quality links that garner few sats or engagement from stackers.\n\n1. 🥇 1000 sats - [SHRINCS Explained · Post-quantum signatures for Bitcoin](https://stacker.news/items/1636418/r/siggy47) by @k00b\n2. 🥈 250 sats - [Dove: the bitcoin wallet app for Goldfish](https://stacker.news/items/1635448/r/siggy47) by @supratic\n3. 🥉 250 sats - [Any open source project with as many contributions in its first week as shrincs?](https://stacker.news/items/1633771/r/siggy47) by @hasherstacker\n4. 250 sats - [Coinbase confirms a data breach](https://stacker.news/items/1633503/r/siggy47) by @hasherstacker\n5. 250 sats - [Is Bitcoin Dead?](https://stacker.news/items/1635161/r/siggy47) by @KudzieK\n\n## Learning Resources\n\n### Start Here\n\n- [The White Paper](https://bitcoin.org/bitcoin.pdf) - Everyone knows about the white paper, but have you read it?\n\n- [Get On BTC](https://getonbtc.com/) - Five foundational lessons covering money, ownership, getting started, pitfalls to avoid, and FAQs. Includes wallet recommendations and an AI chatbot for questions. Great starting point for true beginners.\n\n- [Jameson Lopp's Getting Started With Bitcoin](https://www.lopp.net/bitcoin-information/getting-started.html) - Lopp's [website](https://www.lopp.net/articles.html) is an incredible resource for people interested in learning about bitcoin at any level. For those who can do without Lopp's shitcoinery, here is a curated [fork](https://btcmaxis.com/) of the site.\n\n- [Learn Me A Bitcoin](https://learnmeabitcoin.com/) - Greg Walker explains bitcoin in a way that everyone can understand.\n\n### Go Deeper\n\n- [DarthCoin Guides](https://darth-coin.github.io/) - Excellent step by step instruction for those learning about nodes, particular wallets, and just about everything else in the ecosystem.\n\n- [Lightning Network Documents](https://lightning.network/docs/) - Good complement to the white paper.\n\n- [Opcode Explained](https://opcodeexplained.com/) - Documenting bitcoin opcodes, one at a time.\n\n### Directories\n\n- [Why Bitcoin Only](https://whybitcoinonly.com/) - This is a massive trove of links, where you can find just about anything you're looking for. It's also fun to browse around.\n\n- [Bitcoin Apps Ecosystem 26.03.08](https://stacker.news/items/1449907/r/siggy47) by @R4DENT0R - A comprehensive ecosystem map. The most recent version is from March 2026, so some entries may be out of date, but beginners and experienced bitcoiners alike will benefit from checking it out.\n\n### Best Stacker Posts\n\n#### DarthCoin Posts\n\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Zeus Node - Tips and tricks](https://stacker.news/items/1332473/r/siggy47) by @DarthCoin\n- [Beginner guide: how to use different LN channel types](https://stacker.news/items/1305794/r/siggy47) by @DarthCoin\n- [Zeus embedded node - quick recovery guide](https://stacker.news/items/1283132/r/siggy47) by @DarthCoin\n- [Tips & tricks for mobile nodes users (w/neutrino)](https://stacker.news/items/1232116/r/siggy47) by @DarthCoin\n- [Quick class for LN newbies](https://stacker.news/items/962698/r/siggy47) by @DarthCoin\n- [Why bitcoiners are so \"in love\" using Tor for their BTC LN nodes?](https://stacker.news/items/944885/r/siggy47) by @DarthCoin\n- [Quick guide for small shops](https://stacker.news/items/904362/r/siggy47) by @DarthCoin\n- [Blixt Wallet - Tips and tricks](https://stacker.news/items/882167/r/siggy47) by @DarthCoin\n- [Bitcoin Historical Phrases by Andreas Antonopoulos](https://stacker.news/items/849714/r/siggy47) by @DarthCoin\n- [How to create a private Lightning Network](https://stacker.news/items/843264/r/siggy47) by @DarthCoin\n- [Do you need a quick BTC LN node to travel? Here is a trick](https://stacker.news/items/816432/r/siggy47) by @DarthCoin\n- [Zeus updated guide - recovering zombie channels](https://stacker.news/items/794143/r/siggy47) by @DarthCoin\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [BDMD #1 - Bitcoin was hacked / will be hacked](https://stacker.news/items/589355/r/siggy47) by @DarthCoin\n- [BDMD #2 - Govs will shut down internet, so Bitcoin is dead](https://stacker.news/items/590397/r/siggy47) by @DarthCoin\n- [BDMD #3 - Bitcoin is illegal because it is not legal tender](https://stacker.news/items/592553/r/siggy47) by @DarthCoin\n- [Bitcoin Accepted - PoS systems](https://stacker.news/items/600658/r/siggy47) by @DarthCoin\n- [Managing LN wallets liquidity](https://stacker.news/items/679242/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [The best articles debunking Bitcoin FUD](https://stacker.news/items/723899/r/siggy47) by @DarthCoin\n- [BDMD #4 - Bitcoin is like all other digital currencies, nothing new](https://stacker.news/items/719338/r/siggy47) by @DarthCoin\n- [SHTF scenario - How to restore a dead LND node?](https://stacker.news/items/728439/r/siggy47) by @DarthCoin\n- [Travel with family and self-custody - use case scenario](https://stacker.news/items/768752/r/siggy47) by @DarthCoin\n- [Zeus quick guide: migrate node to new LN implementations](https://stacker.news/items/1470055/r/siggy47) by @DarthCoin\n- [How to start using zaps on nostr with Zeus](https://stacker.news/items/1478495/r/siggy47) by @DarthCoin\n- [Bitcoin Beginner Saloon #3](https://stacker.news/items/1479518/r/siggy47) by @DarthCoin\n- [How to refill your emptied LN channels without Boltz swaps](https://stacker.news/items/1540666/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Questions about your cold wallets rotation](https://stacker.news/items/741078/r/siggy47) by @DarthCoin\n- [A fun solution for podcasters - LNbits streamer copilot](https://stacker.news/items/827975/r/siggy47) by @DarthCoin\n\n#### Top Posts Of All Time\n\nHere you will find a few of the top posts to this territory. I am not going to adhere to a rigid zaprank system, since my purpose is to highlight content that has educational value. I will use an informal combination of zaprank and my own evaluation. For instance, some posts, though of high quality, are solely about Stacker News, and might have more appropriately originated as a meta post.\n\n**Lightning**\n\n- [Explain Lightning Network in a simple analogy](https://stacker.news/items/552822/r/siggy47) by @DarthCoin\n- [Getting started with Walletano](https://stacker.news/items/743064/r/siggy47) by @DarthCoin\n- [Getting Started with Alby Hub](https://stacker.news/items/701233/r/siggy47) by @DarthCoin\n- [Zeus - Graduated LN wallet, a step by step guide for newbies](https://stacker.news/items/1342392/r/siggy47) by @DarthCoin\n- [Choose wisely your LN wallet you want to use](https://stacker.news/items/583496/r/siggy47) by @DarthCoin\n- [Best lightning wallet for US based non-techy beginners](https://stacker.news/items/413714/r/siggy47) by @justanumber\n\n**Self-Custody & Security**\n\n- [Reminder to Check Your Bitcoin Setups (Seedphrases, Backups, HWWs, Passphrases)](https://stacker.news/items/800714/r/siggy47) by @denlillaapan\n- [\"Non-custodial\" means nothing if it is not used as such](https://stacker.news/items/1556815/r/siggy47) by @billytheked\n- [UTXO consolidation - What's you best option(s)?](https://stacker.news/items/477157/r/siggy47) by @BitcoinIsTheFuture\n- [Full list of Bitcoin address prefixes](https://stacker.news/items/375356/r/siggy47) by @italiansatoshi\n- [[ELI5] How does low entropy hurt security?](https://stacker.news/items/1540905/r/siggy47) by @Undisciplined\n\n**Buying, Spending & P2P**\n\n- [Robosats Guide](https://stacker.news/items/953178/r/siggy47) by @siggy47\n- [Safest no-KYC ways to convert cash stacks into Bitcoin?](https://stacker.news/items/1569260/r/siggy47) by @kpa\n- [Getting Started | Bisq Easy Mobile](https://stacker.news/items/1411473/r/siggy47) by @runningbitcoin\n- [How do you guys use bitcoin to pay for day to day things?](https://stacker.news/items/461137/r/siggy47) by @mateusdeap\n\n**Nodes & Mining**\n\n- [I want to run my first node but am overwhelmed by the choices](https://stacker.news/items/364765/r/siggy47) by @boisechampion\n- [Bitcoin Mining Industry Introduction](https://stacker.news/items/477320/r/siggy47) by @catoshi\n- [Setting Up a Braiins Mini Miner 101: Early Reflections](https://stacker.news/items/936913/r/siggy47) by @denlillaapan\n\n**Concepts**\n\n- [What If You Need to Relearn Bitcoin from Scratch Again? 🤔](https://stacker.news/items/649524/r/siggy47) by @Natalia\n- [The bitcoin beginner's guide to Public Key Encryption](https://stacker.news/items/476074/r/siggy47) by @frostdragon\n- [Cryptography Primer: Keygen, Encrypt, Decrypt, Sign, Verify](https://stacker.news/items/1486165/r/siggy47) by @SimpleStacker\n- [What's the difference between a soft fork, a hard fork, and a chain split?](https://stacker.news/items/1534239/r/siggy47) by @Murch\n- [REXEARCH : Virtual Size of Onchain Transaction](https://stacker.news/items/714463/r/siggy47) by @Rexdentron\n- [What bitcoin can't do (and can do)](https://stacker.news/items/806177/r/siggy47) by @softglitter2d\n- [The six pitfalls of getting on zero.](https://stacker.news/items/896283/r/siggy47) by @BlokchainB\n- [the Bitcoin white paper, explained section by section on a live 3D machine](https://stacker.news/items/1605946/r/siggy47) by @T0te",
-      "sats": 650,
-      "bounty": null,
-      "bountyPaidTo": null,
-      "ncomments": 2,
-      "createdAt": "2026-12-26T13:39:26.680Z",
-      "user": {
-       "name": "siggy47"
-      },
-      "subName": "bitcoin_beginners"
      }
     ]
    }
